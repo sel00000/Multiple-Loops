@@ -235,7 +235,6 @@ p1은 [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA)의 [양팔 
 ### 데이터 처리와 그림 설계
 
 - **SPHEREx**　[Crill 외, Sky Simulator 그림 1](https://arxiv.org/abs/2505.24856v1)의 입출력 구분, [Bock 외, Satellite Mission 그림 14](https://arxiv.org/abs/2511.02985v2)의 단계별 산출물, [Akeson 외, Processing Pipeline 그림 1](https://arxiv.org/abs/2511.15823v2)의 병렬 보정 경로를 참고했습니다. [L0–L4의 로봇 데이터와 검사 기준](docs/diagrams/ko.md#spherex-설계-참고자료)은 p1에서 정의했습니다.
-- **RLWRLD · RLDX-1**　[초기 README](https://github.com/RLWRLD/RLDX-1/tree/b9f6130e553031bdbfae20d5663782ded01aebd3), [개요도](https://github.com/RLWRLD/RLDX-1/blob/b9f6130e553031bdbfae20d5663782ded01aebd3/assets/rldx_overview.png), [아키텍처도](https://github.com/RLWRLD/RLDX-1/blob/b9f6130e553031bdbfae20d5663782ded01aebd3/assets/overview_architecture.png)의 정보 배치와 흐름 표현을 참고했습니다. p1 그림은 [자체 시뮬레이션 관측과 실행 기록](docs/diagrams/samples/evidence.json)으로 [새로 그렸습니다](docs/diagrams/plates.cjs). RLDX-1 가중치나 평가 수치는 사용하지 않았습니다.
 
 ---
 

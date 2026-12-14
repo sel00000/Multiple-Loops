@@ -235,7 +235,6 @@ p1 builds on the [dual-arm experiments](README_4.0.1.md) in [Assembly-AI-VLA](ht
 ### Data processing and figure design
 
 - **SPHEREx**　[Crill et al., Sky Simulator, Fig. 1](https://arxiv.org/abs/2505.24856v1) informed the separation of inputs and outputs. [Bock et al., Satellite Mission, Fig. 14](https://arxiv.org/abs/2511.02985v2) informed the products retained at each level. [Akeson et al., Processing Pipeline, Fig. 1](https://arxiv.org/abs/2511.15823v2) informed the parallel calibration paths. We defined the [L0–L4 robot records and checks](docs/diagrams/en.md#spherex-design-references) for p1.
-- **RLWRLD · RLDX-1**　The [original README](https://github.com/RLWRLD/RLDX-1/tree/b9f6130e553031bdbfae20d5663782ded01aebd3), [overview](https://github.com/RLWRLD/RLDX-1/blob/b9f6130e553031bdbfae20d5663782ded01aebd3/assets/rldx_overview.png) and [architecture figure](https://github.com/RLWRLD/RLDX-1/blob/b9f6130e553031bdbfae20d5663782ded01aebd3/assets/overview_architecture.png) inspired the page layout and visual grouping. We used [p1 observations and trial logs](docs/diagrams/samples/evidence.json) to [draw the figures](docs/diagrams/plates.cjs). The project uses no RLDX-1 weights or benchmark scores.
 
 ---
 

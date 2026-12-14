@@ -122,8 +122,6 @@ flowchart TD
 
 ## SPHEREx 설계 참고자료
 
-[RLWRLD의 RLDX-1 개요도와 아키텍처도](../../README.md#출처)는 화면 구성의 참고 자료입니다. p1의 그림에는 이 저장소에서 측정한 관측값과 시뮬레이션 장면을 사용했습니다.
-
 세 논문의 도식에서 입력과 출력, 병렬 처리, 보정과 검증의 배치를 참고했습니다. 아래의 [L0–L4 정의](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙)는 p1의 로봇 데이터에 맞춘 것입니다.
 
 - [The SPHEREx Sky Simulator · Fig. 1](https://arxiv.org/abs/2505.24856v1) — 관측 입력, 시뮬레이터 모듈, 산출물을 분리했습니다.

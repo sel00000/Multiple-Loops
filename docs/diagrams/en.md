@@ -122,8 +122,6 @@ flowchart TD
 
 ## SPHEREx design references
 
-The [RLDX-1 overview and architecture figures by RLWRLD](../../README.en.md#sources-and-credits) inspired the layout. The figures here use observations and simulation frames from p1.
-
 Three SPHEREx figures informed the layout of inputs, outputs, parallel paths and calibration. The [L0–L4 definitions](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙) below are specific to p1 robot data.
 
 - [The SPHEREx Sky Simulator · Fig. 1](https://arxiv.org/abs/2505.24856v1) — Separate inputs, simulation modules and outputs.
