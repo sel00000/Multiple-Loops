@@ -426,5 +426,12 @@ module.exports = function plates({lang,samples,table,pair,suite,friction,adapt,f
   }
   architecture()
   pipeline()
-  return head
+  // The README also shows a proposed design and the earlier experiments.
+  // Keep these separate from the four slides reporting the current system.
+  const slideCount = head.length
+  require('./feedback.cjs')({
+    t,narrow,start,finish,group,end,rect,line,circle,text,mid,icon,
+    navy,white,ink,slate,rule,mint,paper,tracks
+  })
+  return {slides:head.slice(0,slideCount),readme:head.slice(slideCount)}
 }

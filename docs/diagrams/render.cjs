@@ -207,17 +207,18 @@ function mermaid(index) {
 async function render(browser,locale) {
   lang=locale
   const evidence={lang,samples,table,pair,suite,friction,adapt,fast}
-  pages=plates(evidence)
+  const desktop=plates(evidence), mobile=plates(evidence,true)
+  pages=desktop.slides
   adaptation()
   evaluation()
-  const sheets = pages.concat(plates(evidence,true))
+  const sheets = pages.concat(mobile.slides,desktop.readme,mobile.readme)
   const paperSizes = pages.map(p=>'@page '+p.name+'{size:'+(p.width||W)+'px '+(p.height||H)+'px;margin:0}').join('')
   fs.mkdirSync(lang,{recursive:true})
   const tab=await browser.newPage()
   await tab.setViewport({width:W,height:H})
   await tab.setContent('<!doctype html><html lang="'+lang+'"><head><title>Multiple Loops · '+tr('조립 시스템 도해','Assembly diagrams')+
-    '</title><style>'+paperSizes+'body{margin:0}section{width:max-content}svg{display:block}@media print{.mobile{display:none}}</style></head><body>'+
-    sheets.map((p,i)=>'<section '+(i<pages.length?'style="page:'+p.name+'"':'class="mobile"')+'>'+p.svg.replaceAll('id="tip"','id="'+p.name+'"').replaceAll('url(#tip)','url(#'+p.name+')')+'</section>').join('')+'</body></html>')
+    '</title><style>'+paperSizes+'body{margin:0}section{width:max-content}svg{display:block}@media print{.screen-only{display:none}}</style></head><body>'+
+    sheets.map((p,i)=>'<section '+(i<pages.length?'style="page:'+p.name+'"':'class="screen-only"')+'>'+p.svg.replaceAll('id="tip"','id="'+p.name+'"').replaceAll('url(#tip)','url(#'+p.name+')')+'</section>').join('')+'</body></html>')
   const layout=await tab.evaluate(async()=>{
     await document.fonts.ready
     const small=[]
@@ -257,7 +258,7 @@ async function render(browser,locale) {
   for(let i=0;i<sheets.length;i++){
     const file=lang+'/'+sheets[i].name
     await sections[i].screenshot({path:file+'.png'})
-    if(i>=pages.length) continue
+    if(sheets[i].name.endsWith('-mobile')) continue
     const output = await sections[i].evaluate(el=>el.firstChild.outerHTML)
     fs.writeFileSync(file+'.svg',output+'\n')
   }
@@ -327,7 +328,8 @@ async function render(browser,locale) {
     },theme,pages.map((_,i)=>mermaid(i)))
     await test.close()
   }
-  console.log(lang,'4 figures, 2 mobile layouts, PDF, SVG and Mermaid verified')
+  console.log(lang,pages.length,'slides,',desktop.readme.length,'README figures,',
+    mobile.slides.length+mobile.readme.length,'mobile layouts, PDF, SVG and Mermaid verified')
 }
 async function main() {
   const browser=await puppeteer.launch({executablePath:process.env.CHROME_BIN,headless:true,

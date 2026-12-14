@@ -258,6 +258,34 @@ ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headle
 
 [벡터 원본](docs/diagrams/ko/architecture.svg) · [세로형](docs/diagrams/ko/architecture-mobile.png) · [제어 경로 상세](docs/diagrams/ko.md#1-모델-아키텍처)
 
+#### 피드백 루프 설계
+
+이 설계 구상에서는 **조립에 실패하면 작업 순서를 다시 짜고, 성공하면 그 절차를 다음 계획에 재사용합니다.** 사람이 UMI로 동작을 바로잡으면 Live Imitation으로 행동 정책을 갱신합니다. 그림의 VLA 1–4는 시각·언어·행동(VLA) 시스템의 네 가지 역할을 나타냅니다.
+
+<p align="center"><a href="docs/diagrams/ko/feedback-loops.png">
+  <picture>
+    <source media="(max-width: 740px)" srcset="docs/diagrams/ko/feedback-loops-mobile.png">
+    <img width="100%" src="docs/diagrams/ko/feedback-loops.png" alt="설계 구상에서 시각 검사 실패와 성공 경험은 VLA 2의 작업 계획에 반영되고, UMI 교정은 Live Imitation을 거쳐 PocketDP3로 전달됩니다.">
+  </picture>
+</a></p>
+
+[벡터 원본](docs/diagrams/ko/feedback-loops.svg) · [기본 시연의 재계획](scripts/goal_assembly.py) · [검증 기록으로 기술 선택](assembly/experience.py)
+
+#### 단팔 실험의 제어와 학습
+
+이전 단팔 실험의 `guided` 모드는 **작업별 PocketDP3와 소형 궤적 모델이 예측한 위치를 비교**했습니다. 두 예측의 차이가 60 mm를 넘으면 팔을 멈췄습니다. 목표 높이가 310 mm보다 낮고 차이가 25 mm 미만일 때는 소형 모델로 위치를 보정했습니다. 그리퍼 개폐는 PocketDP3가 담당했습니다.
+
+<p align="center"><a href="docs/diagrams/ko/single-arm-experiments.png">
+  <picture>
+    <source media="(max-width: 740px)" srcset="docs/diagrams/ko/single-arm-experiments-mobile.png">
+    <img width="100%" src="docs/diagrams/ko/single-arm-experiments.png" alt="승인한 명령은 RGB-D 위치 추정과 두 모델의 궤적 비교를 거쳐 MuJoCo에서 실행합니다. 명령을 보류하면 사람이 UMI로 조작할 수 있습니다.">
+  </picture>
+</a></p>
+
+`operate` 모드에서 OpenDM DM0.5가 명령을 보류하면 사람이 UMI로 조작할 수 있습니다. ACT는 성공한 수동 시연을 학습합니다. 별도의 `live` 모드에서 Live Imitation은 성공한 시연 중 조작자가 개입한 구간만 학습합니다.
+
+[벡터 원본](docs/diagrams/ko/single-arm-experiments.svg) · [위치 보정 코드](assembly/grounded.py) · [UMI 개입과 학습](README_CAMPAIGN.md#사람의-개입과-act)
+
 ### 데이터 파이프라인
 
 두 로봇 구성의 제어 주기가 달라 시연을 두 개의 LeRobot v3 데이터셋으로 저장했습니다. 아래 곡선은 첫 번째 관절의 각도이며, 점은 위쪽 영상의 촬영 시점입니다.

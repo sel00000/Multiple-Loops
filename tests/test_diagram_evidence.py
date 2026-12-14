@@ -44,7 +44,10 @@ def test_bilingual_figures_are_self_contained(lang, readme):
             hashlib.sha256((DOCS / "samples" / name).read_bytes()).hexdigest() == digest
         )
     body = (ROOT / readme).read_text(encoding="utf-8")
-    for name in ("architecture", "pipeline"):
+    names = ("architecture", "feedback-loops", "single-arm-experiments", "pipeline")
+    positions = [body.index(f'src="docs/diagrams/{lang}/{name}.png"') for name in names]
+    assert positions == sorted(positions)
+    for name in names:
         base = DOCS / lang
         for suffix, attribute in ((".png", "src"), ("-mobile.png", "srcset")):
             png = base / (name + suffix)
@@ -54,6 +57,10 @@ def test_bilingual_figures_are_self_contained(lang, readme):
                 image.verify()
         svg = ET.parse(base / (name + ".svg")).getroot()
         assert svg.get("lang") == lang and svg.findtext("{*}desc")
+        if name in ("feedback-loops", "single-arm-experiments"):
+            assert f"(docs/diagrams/{lang}/{name}.svg)" in body
+            assert not svg.findall(".//{*}image")  # Pure vector schematics
+            continue
         embedded = set()
         for element in svg.findall(".//{*}image"):
             prefix, data = element.attrib["href"].split(",", 1)

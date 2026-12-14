@@ -248,6 +248,34 @@ The default demo runs without an external API, teleoperation or AprilTags. [Open
 
 [Vector figure](docs/diagrams/en/architecture.svg) · [Portrait view](docs/diagrams/en/architecture-mobile.png) · [Controller details](docs/diagrams/en.md#1-model-architecture)
 
+#### Feedback loop design
+
+In the proposed design, **a failed placement triggers replanning and a successful one gives the planner a procedure to reuse.** When an operator corrects a motion through UMI, Live Imitation updates the action policy. VLA 1–4 label four roles in the vision-language-action system.
+
+<p align="center"><a href="docs/diagrams/en/feedback-loops.png">
+  <picture>
+    <source media="(max-width: 740px)" srcset="docs/diagrams/en/feedback-loops-mobile.png">
+    <img width="100%" src="docs/diagrams/en/feedback-loops.png" alt="Proposed feedback paths. Visual failures and stored successes inform planning at VLA 2. UMI corrections reach PocketDP3 through Live Imitation.">
+  </picture>
+</a></p>
+
+[Vector figure](docs/diagrams/en/feedback-loops.svg) · [Replanning in the demo](scripts/goal_assembly.py) · [Skill selection on validation trials](assembly/experience.py)
+
+#### Single-arm control and training
+
+In the earlier single-arm experiments, `guided` mode **compared the positions predicted by a task-specific PocketDP3 policy and a small trajectory model**. The arm stopped if the predictions differed by more than 60 mm. When the target height was below 310 mm and the predictions were less than 25 mm apart, the smaller model refined the position. PocketDP3 controlled the gripper opening throughout.
+
+<p align="center"><a href="docs/diagrams/en/single-arm-experiments.png">
+  <picture>
+    <source media="(max-width: 740px)" srcset="docs/diagrams/en/single-arm-experiments-mobile.png">
+    <img width="100%" src="docs/diagrams/en/single-arm-experiments.png" alt="Approved commands use RGB-D localisation and two motion predictions before execution in MuJoCo. An operator can take over through UMI when the system abstains.">
+  </picture>
+</a></p>
+
+In `operate` mode, an operator can take over through UMI if OpenDM DM0.5 abstains. ACT learns from successful manual demonstrations. In a separate `live` session, Live Imitation learns only from the intervals when an operator took over during a successful episode.
+
+[Vector figure](docs/diagrams/en/single-arm-experiments.svg) · [Position correction](assembly/grounded.py) · [UMI and training instructions](README_CAMPAIGN.md#사람의-개입과-act)
+
 ### Data pipeline
 
 The two setups use different control rates, so each has its own LeRobot v3 dataset. The curves show the measured angle of the first joint. Each dot marks the capture time of a frame shown above it.
