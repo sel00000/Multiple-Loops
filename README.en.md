@@ -7,30 +7,29 @@
 
 <h1>Multiple Loops</h1>
 
-<p><strong>Satellite assembly and dual-arm insertion<br>from Korean instructions</strong></p>
-<p>Doosan A0912 · Robotiq 2F-85 · MuJoCo 4.1.0</p>
+<p><strong>Robotic satellite assembly<br>from Korean instructions</strong></p>
+<p>A0912 · 2F-85 · MuJoCo 4.1.0</p>
 
 <p>
   <a href="https://github.com/sel00000">Kyung-Bo Kim</a>
-  &nbsp;&middot;&nbsp; TelePIX Co., Ltd. Fellowship
+  &middot; TelePIX Fellowship
 </p>
 
 <p>
-  <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" alt="Hugging Face Model"></a>
-  <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" alt="Hugging Face Dataset"></a>
-  <a href="docs/tasks/en.md"><img src="docs/badges/tasks.svg" alt="26 task replays"></a>
-  <a href="results/autonomy/A0912-autonomy.pdf"><img src="docs/badges/report.svg" alt="Results PDF"></a>
+  <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" width="130" alt="Hugging Face Model"></a>
+  <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" width="143" alt="Hugging Face Dataset"></a>
+  <a href="docs/tasks/en.md"><img src="docs/badges/tasks.svg" width="72" alt="26 task replays"></a>
+  <a href="results/autonomy/A0912-autonomy.pdf"><img src="docs/badges/report.svg" width="89" alt="Results PDF"></a>
 </p>
 
 <p>
   <a href="#demo">Demo</a> &middot;
-  <a href="#installation"><strong>Installation</strong></a> &middot;
+  <a href="#installation"><strong>Install</strong></a> &middot;
   <a href="#data">Data</a> &middot;
-  <a href="#training">Training</a> &middot;
-  <a href="#evaluation">Evaluation</a><br>
+  <a href="#training">Train</a><br>
+  <a href="#evaluation">Evaluate</a> &middot;
   <a href="#method">Method</a> &middot;
   <a href="#results">Results</a> &middot;
-  <a href="#sources-and-credits">Sources</a> &middot;
   <a href="README.md">한국어</a>
 </p>
 
@@ -55,7 +54,7 @@
 >
 > “Fit the satellite body, mount the solar panel, then insert the connector.”
 
-In the first scene, one arm places the three parts into separate fixtures on the same worktable. In the second, two arms in a V frame each lift a block and insert them simultaneously. The preview shows accelerated simulation footage.
+In the first scene, a Doosan A0912 arm with a Robotiq 2F-85 gripper places the three parts into separate fixtures on the same worktable. In the second, two arms in a V frame each lift a block and insert them simultaneously. The preview shows accelerated simulation footage.
 
 ## Why Multiple Loops?
 
@@ -81,7 +80,7 @@ When the instruction specifies only a count, such as “assemble all three parts
 
 ## Implementation and reproduction
 
-<a name="quick-start"></a>
+<a id="quick-start"></a>
 
 ### Installation
 
@@ -140,7 +139,7 @@ bash scripts/offline_autonomy.sh -m scripts.assemble \
 
 `--world` specifies the parts on the worktable and `--index` selects the layout. Expect `satellite_join → panel_mount → part_fit` in the first plan and `case:08` in the second. Append `--out trial.json` to save observations and actions to a new file. See the [instruction set](Benchmark/challenge.json) for more examples.
 
-<a name="reproduce-training"></a>
+<a id="reproduce-training"></a>
 
 ### Training
 
@@ -191,7 +190,7 @@ bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 
 `--verify` checks the saved records. `--replay` runs the simulation again and can expose differences in floating-point arithmetic. [Success criteria](AUTONOMY.md) · [A0912 adaptation](Benchmark/autodex/README.md)
 
-<a name="checkpoints"></a>
+<a id="checkpoints"></a>
 
 ### Model checkpoints and datasets
 
@@ -345,7 +344,7 @@ Layout `0` is the baseline, `8167` was used in development, and `39205` is an ad
 
 The controller assumes calibrated cameras, known part colours and shapes, and a limited Korean grammar. The single arm places parts in separate fixtures on the same table. The experiments do not test mechanical fastening or electrical contact on a flight unit, physical A0912 performance or generalisation to unknown parts.
 
-- [System diagrams](docs/diagrams/en.md) · [English PDF](docs/diagrams/p1-en.pdf) · [한국어 PDF](docs/diagrams/p1-ko.pdf)
+- [Sources and credits](#sources-and-credits) · [System diagrams](docs/diagrams/en.md) · [English PDF](docs/diagrams/p1-en.pdf) · [한국어 PDF](docs/diagrams/p1-ko.pdf)
 - [Isolated execution and failure analysis](AUTONOMY.md) · [Experiment design](architecture/autonomy-spec.md)
 - [Earlier experiments](README_CAMPAIGN.md) · [Hardware transfer notes](CAMPAIGN.md)
 

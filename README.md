@@ -7,19 +7,19 @@
 
 <h1>Multiple Loops</h1>
 
-<p><strong>한국어로 지시하는 위성 부품 조립과 양팔 삽입</strong></p>
-<p>두산 A0912 · Robotiq 2F-85 · MuJoCo 4.1.0</p>
+<p><strong>한국어로 지시하는 위성 부품 조립</strong></p>
+<p>A0912 · 2F-85 · MuJoCo 4.1.0</p>
 
 <p>
   <a href="https://github.com/sel00000">Kyung-Bo Kim</a>
-  &nbsp;&middot;&nbsp; TelePIX Co., Ltd. Fellowship
+  &middot; TelePIX Fellowship
 </p>
 
 <p>
-  <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" alt="Hugging Face Model"></a>
-  <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" alt="Hugging Face Dataset"></a>
-  <a href="docs/tasks/ko.md"><img src="docs/badges/tasks.svg" alt="26개 과제"></a>
-  <a href="results/autonomy/A0912-autonomy.pdf"><img src="docs/badges/report.svg" alt="결과 보고서 PDF"></a>
+  <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" width="130" alt="Hugging Face Model"></a>
+  <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" width="143" alt="Hugging Face Dataset"></a>
+  <a href="docs/tasks/ko.md"><img src="docs/badges/tasks.svg" width="72" alt="26개 과제"></a>
+  <a href="results/autonomy/A0912-autonomy.pdf"><img src="docs/badges/report.svg" width="89" alt="결과 보고서 PDF"></a>
 </p>
 
 <p>
@@ -40,7 +40,7 @@
 
 - **2026-12-15**　[모델 가중치](https://huggingface.co/sel0000/Multiple-Loops), [LeRobot 시연 144개](https://huggingface.co/datasets/sel0000/Multiple-Loops), [평가용 원본 영상 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task)를 공개했습니다.
 
-<a name="demo"></a>
+<a id="demo"></a>
 
 ## 시연 영상
 
@@ -55,7 +55,7 @@
 
 > **“위성 본체를 결합하고 태양광 패널을 장착한 다음 커넥터를 끼워 줘.”**
 
-첫 장면에서 로봇팔 한 대가 같은 작업대에서 세 부품을 각각의 고정 장치에 차례로 놓습니다. 다음 장면에서는 V자로 배치한 두 팔이 블록을 하나씩 들어 동시에 소켓에 끼웁니다. 위 미리보기는 시뮬레이션을 빠르게 재생한 장면입니다.
+첫 장면에서는 두산 A0912 로봇팔이 Robotiq 2F-85 그리퍼로 세 부품을 집어 각각의 고정 장치에 차례로 놓습니다. 다음 장면에서는 V자로 배치한 두 팔이 블록을 하나씩 들어 동시에 소켓에 끼웁니다. 위 미리보기는 시뮬레이션을 빠르게 재생한 장면입니다.
 
 ## 왜 Multiple Loops인가요?
 
@@ -81,8 +81,8 @@
 
 ## 구현과 재현
 
-<a name="빠른-시작"></a>
-<a name="installation"></a>
+<a id="빠른-시작"></a>
+<a id="installation"></a>
 
 ### 설치
 
@@ -107,7 +107,7 @@ bash scripts/autonomous_demo.sh --headless
 
 기본 다운로드는 `unified.npz`와 `unified.json` 두 파일입니다. 설치가 끝나면 오프라인으로 실행할 수 있습니다. 데스크톱이나 WSLg에서 동작을 직접 보려면 `bash scripts/autonomous_demo.sh view`를 실행하세요.
 
-<a name="data"></a>
+<a id="data"></a>
 
 ### 데이터
 
@@ -130,7 +130,7 @@ VLA/                       PocketDP3, OpenDM
 | [저장된 평가 검증](#evaluation) | `training task` | 보정 전 모델과 원본 영상 26개 |
 | [전체 복원](#checkpoints) | `all` | 공개 파일 399개와 이전 실험 소스 85개 |
 
-<a name="smoke-tests"></a>
+<a id="smoke-tests"></a>
 
 ### 실행 확인
 
@@ -145,7 +145,7 @@ bash scripts/offline_autonomy.sh -m scripts.assemble \
 
 `--world`는 작업대의 부품 목록을, `--index`는 배치를 지정합니다. 첫 명령의 `plan`은 `satellite_join → panel_mount → part_fit`, 두 번째는 `case:08`입니다. 끝에 `--out trial.json`을 붙이면 관측과 행동을 새 파일에 저장합니다. [지원하는 지시문](Benchmark/challenge.json)에서 다른 예시를 볼 수 있습니다.
 
-<a name="training"></a>
+<a id="training"></a>
 
 ### 학습 재현
 
@@ -174,7 +174,7 @@ cmp rerun/unified.npz runs/autonomy/unified.npz
 
 `cmp`가 출력 없이 종료 코드 0을 반환하면 다시 만든 가중치가 배포본과 바이트 단위로 일치합니다. [학습 코드](assembly/unified_train.py) · [보정 코드](assembly/adapt.py) · [보정 결과](docs/diagrams/ko/adaptation.png)
 
-<a name="evaluation"></a>
+<a id="evaluation"></a>
 
 ### 평가
 
@@ -198,7 +198,7 @@ bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 
 `--verify`는 저장된 기록을 다시 검사합니다. 시뮬레이션까지 다시 실행하는 `--replay`에서는 부동소수점 연산 환경의 차이가 결과에 나타날 수 있습니다. [시험별 판정 기준](AUTONOMY.md) · [A0912 변환 명세](Benchmark/autodex/README.md)
 
-<a name="checkpoints"></a>
+<a id="checkpoints"></a>
 
 ### 모델 가중치와 데이터셋
 
@@ -233,7 +233,7 @@ ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headle
 
 </details>
 
-<a name="method"></a>
+<a id="method"></a>
 
 ## 제어 방식
 
@@ -278,7 +278,7 @@ ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headle
 
 [벡터 원본](docs/diagrams/ko/pipeline.svg) · [세로형](docs/diagrams/ko/pipeline-mobile.png) · [관측 기록](docs/diagrams/samples/evidence.json) · [L0–L4 처리 단계](docs/diagrams/ko.md#spherex-설계-참고자료)
 
-<a name="results"></a>
+<a id="results"></a>
 
 ## 결과
 
