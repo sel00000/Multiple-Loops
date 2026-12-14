@@ -42,10 +42,17 @@ def test_bad_manifest_paths(tmp_path, bad):
 def test_download_without_replacing_local_data(tmp_path, monkeypatch):
     source = tmp_path / "download"
     source.write_bytes(b"known")
-    sdk = SimpleNamespace(hf_hub_download=lambda *a, **kw: str(source))
-    monkeypatch.setitem(sys.modules, "huggingface_hub", sdk)
     row, target, revision = fetch.plan(tmp_path, manifest(), [])[0]
     row.update(bytes=5, sha256=hashlib.sha256(b"known").hexdigest())
+
+    def download(repo_id, filename, *, repo_type, revision, token=None):
+        assert (repo_id, filename, repo_type) == (fetch.REPO, row["path"], row["type"])
+        assert revision == manifest()["revisions"][repo_type]
+        assert token is None
+        return str(source)
+
+    sdk = SimpleNamespace(hf_hub_download=download)
+    monkeypatch.setitem(sys.modules, "huggingface_hub", sdk)
     job = row, target, revision
     fetch.restore(job)
     target.write_bytes(b"local")

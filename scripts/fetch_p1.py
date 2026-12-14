@@ -135,11 +135,11 @@ def restore(job):
     item, target, revision = job
     try:
         cached = hf_hub_download(
-            REPO, item["path"], repo_type=item["type"], revision=revision, token=True
+            REPO, item["path"], repo_type=item["type"], revision=revision
         )
     except Exception:
         raise OSError(
-            f"Could not fetch {item['path']} from {REPO}. Check Hub access, login and network."
+            f"Could not fetch {item['path']} from {REPO}. Check the network and repository access."
         ) from None
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.resolve() != target:

@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/banners/telepix-en-mobile.webp">
+  <img src="docs/banners/telepix-en.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship Project (Robotics &amp; Physical AI Engineer)">
+</picture>
+
 # p1
 
 [한국어](README.md) · [English](README.en.md)
@@ -142,15 +147,13 @@ GitHub hosts code and evidence. Hugging Face hosts the weights and data. The [ma
 
 ## Quick start
 
-Use Linux x86-64 or WSL Ubuntu with Python 3.11, `uv`, GitHub CLI, EGL and `libseccomp.so.2`. Both services require read access to these private repositories. Skip login steps when already authenticated.
+Use Linux x86-64 or WSL Ubuntu with Python 3.11, `uv`, Git, EGL and `libseccomp.so.2`. You can download the code and run the default demo without signing in to GitHub or Hugging Face.
 
 ```bash
-gh auth login
-gh repo clone sel00000/p1
+git clone https://github.com/sel00000/p1.git
 cd p1
 uv venv --python 3.11 .venv
 uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
-uvx --from huggingface_hub==1.33.0 hf auth login
 uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
 bash scripts/autonomous_demo.sh --headless
 ```

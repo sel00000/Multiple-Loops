@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/banners/telepix-ko-mobile.webp">
+  <img src="docs/banners/telepix-ko.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship 과제 (로봇 Physical AI 엔지니어)">
+</picture>
+
 # p1
 
 [한국어](README.md) · [English](README.en.md)
@@ -142,15 +147,13 @@ GitHub에는 코드와 검증 기록을, Hugging Face에는 학습 가중치와 
 
 ## 빠른 시작
 
-Linux x86-64 또는 WSL Ubuntu에서 Python 3.11, `uv`, GitHub CLI, EGL과 `libseccomp.so.2`를 준비합니다. 비공개 저장소이므로 두 서비스의 읽기 권한이 필요합니다. 이미 로그인했다면 로그인 단계는 건너뜁니다.
+Linux x86-64 또는 WSL Ubuntu에서 Python 3.11, `uv`, Git, EGL과 `libseccomp.so.2`를 준비합니다. GitHub와 Hugging Face에 로그인하지 않고도 코드를 받고 기본 시연을 실행할 수 있습니다.
 
 ```bash
-gh auth login
-gh repo clone sel00000/p1
+git clone https://github.com/sel00000/p1.git
 cd p1
 uv venv --python 3.11 .venv
 uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
-uvx --from huggingface_hub==1.33.0 hf auth login
 uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
 bash scripts/autonomous_demo.sh --headless
 ```
