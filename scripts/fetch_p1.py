@@ -1,18 +1,27 @@
-"""Restore selected p1 files from pinned Hub commits. Never replace different files."""
+"""Restore pinned p1 artifacts and, for legacy/all, the two upstream source trees."""
 
 import argparse
 import hashlib
+import io
 import json
 import os
 import re
 import shutil
 import sys
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "sel0000/p1"
+VLA = {
+    "jhz1192/PocketDP3": ("Diffusion_Policy-PocketDP3-main", 39),
+    "dexmal/opendm": ("VLA-opendm-main", 46),
+}
+MAX_ARCHIVE = 32 * 1024 * 1024
+SAFE_PATH = re.compile(r"[A-Za-z0-9_][\w.-]*(?:/[A-Za-z0-9_][\w.-]*)*")
 GROUPS = {
     "runtime": ("model", ("runs/autonomy/",)),
     "training": ("model", ("runs/autonomy/", "results/earth_dual/")),
@@ -36,7 +45,7 @@ def plan(root, manifest, requested):
         if (
             kind != expected_kind
             or not name.startswith(prefixes)
-            or not re.fullmatch(r"[A-Za-z0-9_][\w.-]*(?:/[A-Za-z0-9_][\w.-]*)*", name)
+            or not SAFE_PATH.fullmatch(name)
             or not re.fullmatch("[a-f0-9]{40}", revision)
             or not re.fullmatch("[a-f0-9]{64}", item["sha256"])
             or item["bytes"] <= 0
@@ -62,6 +71,62 @@ def verify(path, item):
     with path.open("rb") as f:
         if hashlib.file_digest(f, "sha256").hexdigest() != item["sha256"]:
             raise ValueError(f"SHA-256 mismatch at {path}")
+
+
+def source_plan(root, lock):
+    """Allow only paths from the two campaign archives, including empty __init__.py."""
+    if lock.keys() != VLA.keys():
+        raise ValueError("Unexpected upstream repositories")
+    jobs = {}
+    for repo, (folder, count) in VLA.items():
+        entry = lock[repo]
+        revision = entry["revision"]
+        if not re.fullmatch("[a-f0-9]{40}", revision) or len(entry["files"]) != count:
+            raise ValueError(f"Invalid source revision or file count for {repo}")
+        files = {}
+        for item in entry["files"]:
+            name = item["path"]
+            target = root.parent / "VLA" / folder / name
+            if (
+                not SAFE_PATH.fullmatch(name)
+                or target in files
+                or not re.fullmatch("[a-f0-9]{64}", item["sha256"])
+                or not 0 <= item["bytes"] <= MAX_ARCHIVE
+                or target.resolve() != target
+                or target.is_symlink()
+            ):
+                raise ValueError(f"Invalid VLA source path or metadata for {name}")
+            files[target] = item
+        jobs[repo, revision] = files
+    return jobs
+
+
+def restore_sources(repo, revision, missing):
+    """Check all selected bytes before installing any source from this archive."""
+    url = f"https://codeload.github.com/{repo}/zip/{revision}"
+    with urlopen(url, timeout=90) as response:
+        data = response.read(MAX_ARCHIVE + 1)
+    if len(data) > MAX_ARCHIVE:
+        raise ValueError(f"Oversized source archive for {repo}")
+    prefix = f"{repo.split('/')[1]}-{revision}/"
+    with zipfile.ZipFile(io.BytesIO(data)) as archive:
+        staged = {}
+        for target, item in missing.items():
+            member = prefix + item["path"]
+            if member not in archive.namelist() or archive.getinfo(member).file_size != item["bytes"]:
+                raise ValueError(f"Missing source or size mismatch at {member}")
+            payload = archive.read(member)
+            if hashlib.sha256(payload).hexdigest() != item["sha256"]:
+                raise ValueError(f"SHA-256 mismatch at {member}")
+            staged[target] = payload
+    for target, payload in staged.items():
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if target.resolve() != target:
+            raise ValueError(f"Refusing linked path {target}")
+        with TemporaryDirectory(dir=target.parent) as tmp:
+            copy = Path(tmp) / "source"
+            copy.write_bytes(payload)
+            os.link(copy, target)
 
 
 def restore(job):
@@ -97,6 +162,17 @@ def main():
         parser.error("Unknown group")
     manifest = json.loads((ROOT / "release/p1.json").read_bytes())
     jobs = plan(ROOT, manifest, args.groups)
+    sources = {}
+    if {"legacy", "all"}.intersection(args.groups):
+        sources = source_plan(ROOT, json.loads((ROOT / "release/vla.json").read_bytes()))
+    downloads = {}
+    for key, files in sources.items():
+        downloads[key] = {}
+        for target, item in files.items():
+            if target.exists() or args.check:
+                verify(target, item)
+            else:
+                downloads[key][target] = item
     pending = []
     for job in jobs:
         item, target, _ = job
@@ -111,10 +187,15 @@ def main():
                 if i % 25 == 0:
                     print(f"{i}/{len(pending)}", flush=True)
     print(f"SHA-256 verified for {len(jobs)} files ({sum(j[0]['bytes'] for j in jobs):,} bytes)")
+    for (repo, revision), missing in downloads.items():
+        if missing:
+            print(f"Fetching {len(missing)} sources from {repo}@{revision}", flush=True)
+            restore_sources(repo, revision, missing)
+        print(f"SHA-256 verified for {len(sources[repo, revision])} files from {repo}")
 
 
 if __name__ == "__main__":
     try:
         main()
-    except (OSError, ValueError, ImportError) as exc:
+    except (OSError, ValueError, ImportError, zipfile.BadZipFile) as exc:
         sys.exit(str(exc))

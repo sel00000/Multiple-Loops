@@ -11,7 +11,7 @@
 
 <a href="results/autonomy/A0912-autonomous.mp4"><img src="docs/overview.webp" width="100%" alt="p1 assembles satellite parts and inserts two blocks with a pair of arms"></a>
 
-[39-second video](results/autonomy/A0912-autonomous.mp4) · [Model architecture](#model-architecture) · [Data pipeline](#data-pipeline) · [PDF](docs/diagrams/p1-en.pdf) · [All task replays](docs/tasks/en.md)
+[39-second video](results/autonomy/A0912-autonomous.mp4) · [Model architecture](#model-architecture) · [Data pipeline](#data-pipeline) · [PDF](docs/diagrams/p1-en.pdf) · [All task replays](docs/tasks/en.md) · [Sources](#sources-and-credits)
 
 </div>
 
@@ -167,7 +167,7 @@ bash scripts/offline_autonomy.sh -m scripts.assemble '외력으로 흐트러진 
 bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
 ```
 
-A full restore downloads about 1.01 GB and writes the reference clips to `../task` beside the checkout. A conflicting local file stops the restore. The following commands check all files and the archived suite.
+A full restore retrieves about 1.01 GB from Hugging Face and the earlier experiment sources from GitHub. Clips go to `../task` and external code to `../VLA` beside the checkout. A conflicting local file stops the restore. The following commands check all files and the archived suite.
 
 ```bash
 uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py all
@@ -187,6 +187,16 @@ bash scripts/offline_autonomy.sh -m assembly.adapt --source rerun/base.npz --out
 cmp rerun/unified.npz runs/autonomy/unified.npz
 ```
 
+## Restore the earlier experiments
+
+`all` and `legacy` also restore 85 [pinned PocketDP3 and OpenDM files](release/vla.json) from GitHub into `../VLA`. Use `--check` to verify each file offline. With the training environment above, run both earlier demos using the following command.
+
+```bash
+ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headless
+```
+
+These two demos use AprilTag. The optional [OpenDM instruction check](README_CAMPAIGN.md) needs a BF16-capable CUDA GPU and about 11 GB of [Dexmal DM0.5 weights](https://huggingface.co/Dexmal/DM05/tree/5cd18734814abb075a9ccfd9ad6d16777b5cf10e). Download them separately with `.venv-train/bin/python -m assembly.dm05`.
+
 ## Documentation and limitations
 
 The controller assumes calibrated cameras, known part colours and shapes, and a limited Korean grammar. Hardware performance and arbitrary unseen assembly tasks remain untested. Real deployment requires measuring lighting, friction, occlusion, control timing and camera latency.
@@ -195,9 +205,37 @@ The controller assumes calibrated cameras, known part colours and shapes, and a 
 - [Runtime, success criteria and failure analysis in Korean](AUTONOMY.md) · [Design criteria](architecture/autonomy-spec.md)
 - [Earlier experiments](README_CAMPAIGN.md) · [PocketDP3, OpenDM, ACT, UMI and sim-to-real notes](CAMPAIGN.md)
 
-## Acknowledgments
+## Sources and credits
 
-See the component notices for [Doosan](models/doosan-robot2/LICENSE), [Robotiq 2F-85](models/mujoco_menagerie/robotiq_2f85/LICENSE), [OreSat](models/oresat_1u/README.md) and [DexBench](Benchmark/DexBench-main/NOTICE).
+p1 builds on the [dual-arm experiments](README_4.0.1.md) in [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA). The p1 implementation covers [planning from Korean instructions](assembly/mission.py), [unified policy training](assembly/unified_train.py), [sensor offset correction](assembly/adapt.py) and [evaluation in simulation](assembly/autonomy_eval.py).
+
+### Simulation and data
+
+| Source | How p1 uses it |
+|---|---|
+| [Google DeepMind · MuJoCo](https://github.com/google-deepmind/mujoco) | [Physics simulation and camera rendering](assembly/workcell.py) |
+| [Doosan Robotics · A0912](https://github.com/DoosanRobotics/doosan-robot2/tree/8a17c43590f30ed21b229fa9beb0047e66def641/dsr_description2) · [License](models/doosan-robot2/LICENSE) | The [robot builder](assembly/robot_model.py) combines the manufacturer's URDF and STL meshes with the gripper. |
+| [MuJoCo Menagerie · Robotiq 2F-85](https://github.com/google-deepmind/mujoco_menagerie/tree/c78175e250ba36b0c131b8886bdce64eb77bb22a/robotiq_2f85) · [License](models/mujoco_menagerie/robotiq_2f85/LICENSE) | Gripper geometry, joints and actuation in the [assembled model](models/a0912_2f85_from_urdf.xml). |
+| Portland State Aerospace Society · [OreSat Structure](https://github.com/oresat/oresat-structure/tree/4c02299f908e8b60afd23ca562b4ec418d51ce56) · [Solar Hardware](https://github.com/oresat/oresat-solar-hardware/tree/2be97dc431706d57386c4c4c96ae98f98445a45f/solar-module-1u-gaas) | The 1U frame and panel geometry come from these designs. See the [original files, physical assumptions and license](models/oresat_1u/README.md). |
+| [Hugging Face · LeRobotDataset v3](https://huggingface.co/docs/lerobot/en/lerobot-dataset-v3) | We wrote and read back [48 single-arm](assembly/lerobot_data.py) and [96 dual-arm](assembly/fit_lerobot.py) expert episodes generated in MuJoCo. |
+| [26 project reference clips](https://huggingface.co/datasets/sel0000/p1/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | We transcribed colours and spatial goals into [evaluation tasks](assembly/transfer_cases.py). Motion training excluded these clips. |
+| [RLWRLD · DexBench](https://github.com/RLWRLD/DexBench/tree/dd7630f87bf8ab34a16ee1ab12bf738836060ff8) · [Notice](Benchmark/DexBench-main/NOTICE) · [License](Benchmark/DexBench-main/source/dexbench_arena/LICENSE) | We used the v1 scoring code and transformed m1 and m2 spatial conditions. The 240 trials measure local performance under the [A0912 adaptation](Benchmark/autodex/README.md). |
+
+### Learning methods and optional experiments
+
+| Paper or implementation | What we adapted |
+|---|---|
+| [Experience-time Scaling and the Dawn of Post-weight Robotics](https://experience-time-scaling.github.io/) | [Three candidate policies](assembly/experience.py) share validation layouts. The first failed stage and full-task outcome inform skill reuse. See the [practice records](results/campaign/records). |
+| Muppidi et al. · [Live Imitation](https://arxiv.org/abs/2612.16126v1) · [Code](https://github.com/Aneeshers/live-imitation) | [Learning from interventions](assembly/live_model.py) and [updating weights during execution](assembly/live_learning.py). A script supplied the interventions in the [square-peg experiment](results/campaign/live-test.json). |
+| Ze et al. · [DP3](https://arxiv.org/abs/2403.03954v7) · Zhang et al. · [PocketDP3](https://arxiv.org/abs/2601.22018) · [Code](https://github.com/jhz1192/PocketDP3/tree/5e20a58f102848daf6014e64df6517787b464ee2) | The earlier single-arm experiment [trained PocketDP3](assembly/learning.py) on 3D point clouds. |
+| Dexmal · [OpenDM](https://github.com/dexmal/opendm/tree/03f799120d425ead51d9482bb1da950b6dabade9) · [DM0.5 weights](https://huggingface.co/Dexmal/DM05/tree/5cd18734814abb075a9ccfd9ad6d16777b5cf10e) | We trained an [intent classifier](assembly/dm05_intent.py) on frozen image and language features. The optional `--dm05` flag [checks requests for six skills](assembly/mission_dm.py). |
+| Zhao et al. · [ACT](https://arxiv.org/abs/2304.13705) · Chi et al. · [UMI](https://arxiv.org/abs/2402.10329) | We implemented a [compact ACT-style action chunk predictor](assembly/learning.py) and a [pose and grip interface for simulation](assembly/remote.py). A physical UMI needs a device driver. |
+| [AprilRobotics · AprilTag](https://github.com/AprilRobotics/apriltag#pose-estimation) · [OpenCV](https://github.com/opencv/opencv) | An [earlier ranging experiment](assembly/apriltag.py) combined 36h11 tags with depth images. The default demo runs without markers. |
+
+### Data processing and figure design
+
+- **SPHEREx**　[Crill et al., Sky Simulator, Fig. 1](https://arxiv.org/abs/2505.24856v1) informed the separation of inputs and outputs. [Bock et al., Satellite Mission, Fig. 14](https://arxiv.org/abs/2511.02985v2) informed the products retained at each level. [Akeson et al., Processing Pipeline, Fig. 1](https://arxiv.org/abs/2511.15823v2) informed the parallel calibration paths. We defined the [L0–L4 robot records and checks](docs/diagrams/en.md#spherex-design-references) for p1.
+- **RLWRLD · RLDX-1**　The [original README](https://github.com/RLWRLD/RLDX-1/tree/b9f6130e553031bdbfae20d5663782ded01aebd3), [overview](https://github.com/RLWRLD/RLDX-1/blob/b9f6130e553031bdbfae20d5663782ded01aebd3/assets/rldx_overview.png) and [architecture figure](https://github.com/RLWRLD/RLDX-1/blob/b9f6130e553031bdbfae20d5663782ded01aebd3/assets/overview_architecture.png) inspired the page layout and visual grouping. We used [p1 observations and trial logs](docs/diagrams/samples/evidence.json) to [draw the figures](docs/diagrams/plates.cjs). The project uses no RLDX-1 weights or benchmark scores.
 
 ---
 

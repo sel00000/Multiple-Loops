@@ -1,0 +1,711 @@
+{
+  "satellite_join": {
+    "summary": {
+      "attempts": 8,
+      "successes": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "stages": {
+        "grasp": 8,
+        "lift": 8,
+        "aligned": 8,
+        "seated": 8
+      },
+      "failures": {},
+      "median_xy_mm": 1.1873134266245602
+    },
+    "trials": [
+      {
+        "schema": 1,
+        "task": "satellite_join",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "spec": {
+          "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+          "x": 0.0555,
+          "y": 0.0555,
+          "base": 0.1135,
+          "rim": 0.018,
+          "gap": 0.005,
+          "xy_tol": 0.005,
+          "angle_deg": 4
+        },
+        "split": "train",
+        "index": 0,
+        "layout": [
+          [
+            0.582093566348822,
+            -0.13298774202887717,
+            0.12
+          ],
+          [
+            0.6224529430948158,
+            0.14315464207154432,
+            0.12
+          ]
+        ],
+        "source": "expert",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.079,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 118.42978578844348,
+          "xy_mm": 1.3601544540194672,
+          "z_mm": -0.009848927706918031,
+          "angle_deg": 0.00622169946252239
+        },
+        "steps": 89,
+        "wall_s": 1.5349802959826775,
+        "frames_sha256": "cefe61dd1c621045047622627d0266a5ee3e56cc9982ee28de2342820e0b1f68"
+      },
+      {
+        "schema": 1,
+        "task": "satellite_join",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "spec": {
+          "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+          "x": 0.0555,
+          "y": 0.0555,
+          "base": 0.1135,
+          "rim": 0.018,
+          "gap": 0.005,
+          "xy_tol": 0.005,
+          "angle_deg": 4
+        },
+        "split": "train",
+        "index": 1,
+        "layout": [
+          [
+            0.5784793200053941,
+            -0.15511650622587345,
+            0.12
+          ],
+          [
+            0.5789551118027917,
+            0.16961212629143071,
+            0.12
+          ]
+        ],
+        "source": "expert",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.079,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 118.3806152312771,
+          "xy_mm": 0.601839726994115,
+          "z_mm": -0.009848927706945787,
+          "angle_deg": 0.01618662411903697
+        },
+        "steps": 89,
+        "wall_s": 1.3032375600014348,
+        "frames_sha256": "0424e582b64477fbb8a2e39d0a6ff1d2b7514adfdea65293410034be95ada9f0"
+      },
+      {
+        "schema": 1,
+        "task": "satellite_join",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "spec": {
+          "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+          "x": 0.0555,
+          "y": 0.0555,
+          "base": 0.1135,
+          "rim": 0.018,
+          "gap": 0.005,
+          "xy_tol": 0.005,
+          "angle_deg": 4
+        },
+        "split": "train",
+        "index": 2,
+        "layout": [
+          [
+            0.6014093251045133,
+            -0.13470456997792202,
+            0.12
+          ],
+          [
+            0.5849991624915445,
+            0.14319400923610862,
+            0.12
+          ]
+        ],
+        "source": "expert",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.079,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 118.33560676248476,
+          "xy_mm": 1.160219406850309,
+          "z_mm": -0.009848927706918031,
+          "angle_deg": 0.00424485541705661
+        },
+        "steps": 89,
+        "wall_s": 1.3988800839870237,
+        "frames_sha256": "cdfc134baa2f32607d3a3abd8f873857dcc6fabd8117d0b4a8365d1eacb948e4"
+      },
+      {
+        "schema": 1,
+        "task": "satellite_join",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "spec": {
+          "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+          "x": 0.0555,
+          "y": 0.0555,
+          "base": 0.1135,
+          "rim": 0.018,
+          "gap": 0.005,
+          "xy_tol": 0.005,
+          "angle_deg": 4
+        },
+        "split": "train",
+        "index": 3,
+        "layout": [
+          [
+            0.5860586915216427,
+            -0.14366706414839486,
+            0.12
+          ],
+          [
+            0.5942528654303004,
+            0.16296550644364383,
+            0.12
+          ]
+        ],
+        "source": "expert",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.079,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 118.38395831612236,
+          "xy_mm": 0.8639389505398357,
+          "z_mm": -0.009848927706918031,
+          "angle_deg": 0.010227814743855071
+        },
+        "steps": 89,
+        "wall_s": 1.3212357879965566,
+        "frames_sha256": "4fd8eff6edc05241d1f3c46347b340db7936b9ebb8c0e73e0266db676b6a5d58"
+      },
+      {
+        "schema": 1,
+        "task": "satellite_join",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "spec": {
+          "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+          "x": 0.0555,
+          "y": 0.0555,
+          "base": 0.1135,
+          "rim": 0.018,
+          "gap": 0.005,
+          "xy_tol": 0.005,
+          "angle_deg": 4
+        },
+        "split": "train",
+        "index": 4,
+        "layout": [
+          [
+            0.6193525845591472,
+            -0.12970019112683545,
+            0.12
+          ],
+          [
+            0.6114780727978455,
+            0.14547360381322882,
+            0.12
+          ]
+        ],
+        "source": "expert",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.079,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 118.31515976211496,
+          "xy_mm": 1.2500611396314103,
+          "z_mm": -0.009848927706918031,
+          "angle_deg": 0.003964088968398184
+        },
+        "steps": 89,
+        "wall_s": 1.4461294819775503,
+        "frames_sha256": "b5bd0456c99fa0c114b202bb7a6a9bb91edbec81ec851ab100d29b989524b929"
+      },
+      {
+        "schema": 1,
+        "task": "satellite_join",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "spec": {
+          "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+          "x": 0.0555,
+          "y": 0.0555,
+          "base": 0.1135,
+          "rim": 0.018,
+          "gap": 0.005,
+          "xy_tol": 0.005,
+          "angle_deg": 4
+        },
+        "split": "train",
+        "index": 5,
+        "layout": [
+          [
+            0.5957021736606409,
+            -0.12565633521509184,
+            0.12
+          ],
+          [
+            0.6037896717055208,
+            0.12387374758001653,
+            0.12
+          ]
+        ],
+        "source": "expert",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.079,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 118.38801562627677,
+          "xy_mm": 1.379804236738231,
+          "z_mm": -0.009848927706918031,
+          "angle_deg": 0.004421816940105902
+        },
+        "steps": 89,
+        "wall_s": 1.4514743580075447,
+        "frames_sha256": "ab03c5d4a20b6433bf214360fe5b01dc6042d8e50014fa20434c77f8dd6d4fd4"
+      },
+      {
+        "schema": 1,
+        "task": "satellite_join",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "spec": {
+          "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+          "x": 0.0555,
+          "y": 0.0555,
+          "base": 0.1135,
+          "rim": 0.018,
+          "gap": 0.005,
+          "xy_tol": 0.005,
+          "angle_deg": 4
+        },
+        "split": "train",
+        "index": 6,
+        "layout": [
+          [
+            0.5807561553414513,
+            -0.13298579284278964,
+            0.12
+          ],
+          [
+            0.6084598292118084,
+            0.16107180762119816,
+            0.12
+          ]
+        ],
+        "source": "expert",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.079,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 118.41748435764995,
+          "xy_mm": 1.2134848602269694,
+          "z_mm": -0.00984892770693191,
+          "angle_deg": 0.0063633939532226885
+        },
+        "steps": 89,
+        "wall_s": 1.3546199640259147,
+        "frames_sha256": "ddb4429f7f3064256890719f93739de5c69a242a141d8e21d5ec886e5b2fcf7e"
+      },
+      {
+        "schema": 1,
+        "task": "satellite_join",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "spec": {
+          "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+          "x": 0.0555,
+          "y": 0.0555,
+          "base": 0.1135,
+          "rim": 0.018,
+          "gap": 0.005,
+          "xy_tol": 0.005,
+          "angle_deg": 4
+        },
+        "split": "train",
+        "index": 7,
+        "layout": [
+          [
+            0.600058004481434,
+            -0.12117446217947456,
+            0.12
+          ],
+          [
+            0.5827063003500176,
+            0.15044461540190468,
+            0.12
+          ]
+        ],
+        "source": "expert",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.079,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 118.35406017800887,
+          "xy_mm": 1.161141993022151,
+          "z_mm": -0.009848927706918031,
+          "angle_deg": 0.004951626593625168
+        },
+        "steps": 89,
+        "wall_s": 1.1960303380037658,
+        "frames_sha256": "1a41077002fb2aea84411003f3f2a0f1f4b181785b28166bf0cacf5d35ba9cf0"
+      }
+    ]
+  }
+}

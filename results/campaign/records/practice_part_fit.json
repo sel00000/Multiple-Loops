@@ -1,0 +1,958 @@
+{
+  "pocket": {
+    "summary": {
+      "attempts": 3,
+      "successes": 2,
+      "rate": 0.6666666666666666,
+      "wilson95": [
+        0.20765495512648788,
+        0.9385096847238393
+      ],
+      "stages": {
+        "grasp": 3,
+        "lift": 3,
+        "aligned": 3,
+        "seated": 2
+      },
+      "failures": {
+        "seat_miss": 1
+      },
+      "median_xy_mm": 2.098849471303116
+    },
+    "trials": [
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 0,
+        "layout": [
+          [
+            0.6285509854226599,
+            -0.13357546506939413,
+            0.12
+          ],
+          [
+            0.6290876850155366,
+            0.16195296565179915,
+            0.12
+          ]
+        ],
+        "source": "pocket",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 121.77650818712479,
+          "xy_mm": 2.098849471303116,
+          "z_mm": -0.00437200896981349,
+          "angle_deg": 0.191076123110408
+        },
+        "steps": 89,
+        "wall_s": 1.7665560460009146,
+        "command_ms_p50_p95": [
+          3.838645003270358,
+          13.342054607346652
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 1,
+        "layout": [
+          [
+            0.6271313614762647,
+            -0.12142922247790885,
+            0.12
+          ],
+          [
+            0.5716732265327168,
+            0.1346091960248539,
+            0.12
+          ]
+        ],
+        "source": "pocket",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": false,
+          "reason": "seat_miss",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": false,
+          "stable_steps": 0,
+          "max_lift_mm": 122.57947283508524,
+          "xy_mm": 9.753032962695304,
+          "z_mm": 14.707163087841895,
+          "angle_deg": 47.76330429420053
+        },
+        "steps": 89,
+        "wall_s": 1.6935637870046776,
+        "command_ms_p50_p95": [
+          3.8379040197469294,
+          12.797390995547174
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 2,
+        "layout": [
+          [
+            0.6287501874261887,
+            -0.14421362132447266,
+            0.12
+          ],
+          [
+            0.572082985221077,
+            0.13755300958773914,
+            0.12
+          ]
+        ],
+        "source": "pocket",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 123.8136444136038,
+          "xy_mm": 1.9876956847935234,
+          "z_mm": -0.004372008969702468,
+          "angle_deg": 0.0735556795614264
+        },
+        "steps": 89,
+        "wall_s": 1.6643940639914945,
+        "command_ms_p50_p95": [
+          3.970309015130624,
+          10.968625382520258
+        ]
+      }
+    ]
+  },
+  "aligned": {
+    "summary": {
+      "attempts": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "wilson95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "stages": {
+        "grasp": 3,
+        "lift": 3,
+        "aligned": 3,
+        "seated": 3
+      },
+      "failures": {},
+      "median_xy_mm": 0.6516861883754057
+    },
+    "trials": [
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 0,
+        "layout": [
+          [
+            0.6285509854226599,
+            -0.13357546506939413,
+            0.12
+          ],
+          [
+            0.6290876850155366,
+            0.16195296565179915,
+            0.12
+          ]
+        ],
+        "source": "aligned",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 121.0664830118301,
+          "xy_mm": 0.5742006241948873,
+          "z_mm": -0.004372008969757979,
+          "angle_deg": 0.0062243014932669115
+        },
+        "steps": 89,
+        "wall_s": 1.5415005570102949,
+        "command_ms_p50_p95": [
+          3.4575419849716127,
+          11.033257807139307
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 1,
+        "layout": [
+          [
+            0.6271313614762647,
+            -0.12142922247790885,
+            0.12
+          ],
+          [
+            0.5716732265327168,
+            0.1346091960248539,
+            0.12
+          ]
+        ],
+        "source": "aligned",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 121.5092219071919,
+          "xy_mm": 0.742616459051752,
+          "z_mm": -0.004372008969702468,
+          "angle_deg": 0.0029664554240804346
+        },
+        "steps": 89,
+        "wall_s": 1.433192422002321,
+        "command_ms_p50_p95": [
+          3.2124729768838733,
+          10.276460199384017
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 2,
+        "layout": [
+          [
+            0.6287501874261887,
+            -0.14421362132447266,
+            0.12
+          ],
+          [
+            0.572082985221077,
+            0.13755300958773914,
+            0.12
+          ]
+        ],
+        "source": "aligned",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 123.66452755515695,
+          "xy_mm": 0.6516861883754057,
+          "z_mm": -0.004372008969730223,
+          "angle_deg": 0.0005358869967052462
+        },
+        "steps": 89,
+        "wall_s": 1.417751519009471,
+        "command_ms_p50_p95": [
+          3.056417015613988,
+          9.725435421569273
+        ]
+      }
+    ]
+  },
+  "guided": {
+    "summary": {
+      "attempts": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "wilson95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "stages": {
+        "grasp": 3,
+        "lift": 3,
+        "aligned": 3,
+        "seated": 3
+      },
+      "failures": {},
+      "median_xy_mm": 1.642510106854484
+    },
+    "trials": [
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 0,
+        "layout": [
+          [
+            0.6285509854226599,
+            -0.13357546506939413,
+            0.12
+          ],
+          [
+            0.6290876850155366,
+            0.16195296565179915,
+            0.12
+          ]
+        ],
+        "source": "guided",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "pocket": {
+            "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "guide": {
+            "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+            "language_head": "part_fit",
+            "score": 0.9336082607969894,
+            "gap": 0.9136970281739893
+          },
+          "corrected_ticks": 83
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 120.03687435077526,
+          "xy_mm": 2.0316858209630815,
+          "z_mm": -0.004372008969730223,
+          "angle_deg": 0.0013126719139973384
+        },
+        "steps": 89,
+        "wall_s": 1.4449563050002325,
+        "command_ms_p50_p95": [
+          3.4176699991803616,
+          9.228221391094847
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 1,
+        "layout": [
+          [
+            0.6271313614762647,
+            -0.12142922247790885,
+            0.12
+          ],
+          [
+            0.5716732265327168,
+            0.1346091960248539,
+            0.12
+          ]
+        ],
+        "source": "guided",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "pocket": {
+            "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "guide": {
+            "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+            "language_head": "part_fit",
+            "score": 0.9336082607969894,
+            "gap": 0.9136970281739893
+          },
+          "corrected_ticks": 83
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 119.87949391980368,
+          "xy_mm": 1.040663586846929,
+          "z_mm": -0.004372008969744101,
+          "angle_deg": 0.0013437822211501299
+        },
+        "steps": 89,
+        "wall_s": 1.4505697840068024,
+        "command_ms_p50_p95": [
+          3.7528499960899353,
+          9.301082999445496
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "part_fit",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "spec": {
+          "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+          "x": 0.025,
+          "y": 0.01,
+          "base": 0.024,
+          "rim": 0.019,
+          "gap": 0.0035,
+          "xy_tol": 0.0035,
+          "angle_deg": 4
+        },
+        "split": "val",
+        "index": 2,
+        "layout": [
+          [
+            0.6287501874261887,
+            -0.14421362132447266,
+            0.12
+          ],
+          [
+            0.572082985221077,
+            0.13755300958773914,
+            0.12
+          ]
+        ],
+        "source": "guided",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "pocket": {
+            "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "guide": {
+            "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+            "language_head": "part_fit",
+            "score": 0.9336082607969894,
+            "gap": 0.9136970281739893
+          },
+          "corrected_ticks": 83
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 120.07873993850446,
+          "xy_mm": 1.642510106854484,
+          "z_mm": -0.004372008969757979,
+          "angle_deg": 0.0002613551604101275
+        },
+        "steps": 89,
+        "wall_s": 1.4635274420143105,
+        "command_ms_p50_p95": [
+          3.5971860052086413,
+          10.027398017700762
+        ]
+      }
+    ]
+  }
+}

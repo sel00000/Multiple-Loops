@@ -1,0 +1,437 @@
+{
+  "jhz1192/PocketDP3": {
+    "revision": "5e20a58f102848daf6014e64df6517787b464ee2",
+    "files": [
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/common/checkpoint_util.py",
+        "bytes": 1694,
+        "sha256": "41bc1e81aa2f988eb0aaf134baea592e5c7fa9486330b2db85307de91cf48a77"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/common/logger_util.py",
+        "bytes": 1345,
+        "sha256": "cfca32675b1ffd3bc773a1c8ac20f7ae821c53cfe22fb71c1228d3f5966b9cb6"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/common/model_util.py",
+        "bytes": 880,
+        "sha256": "aca984520ac502fd046adef738914c48d649921a0c7faaa9ed10a03440e80a43"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/common/pytorch_util.py",
+        "bytes": 1444,
+        "sha256": "1cdbad37576a885cf274ca26a8402f184a18695b823dc4bc01e03745f1920e2b"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/common/replay_buffer.py",
+        "bytes": 21064,
+        "sha256": "aa6cd7bd5042d8316db49a33f307955f5c82d735d73300428a4c17454264b916"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/common/sampler.py",
+        "bytes": 6087,
+        "sha256": "61103f7f0446b6bf77c174426c6dc22a5cb6fe0a4cdfe0526b9552ae7277e395"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/common/sampler_old.py",
+        "bytes": 6002,
+        "sha256": "eec870bb6b75ce360685dd9e15eb2a58e8fe9d8be147e2772fa41c0ba776469d"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/config/dp3.yaml",
+        "bytes": 2988,
+        "sha256": "c4be476fc2f27ba03a060cbb69a334b96b167073ca9bdc88ba0ba2cd076d4cea"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/config/pocket_dp3.yaml",
+        "bytes": 2999,
+        "sha256": "623b614ab95fff152fdcf2f370a456b4c870742cbc4138a25ac71e938eb1176b"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/config/robot_dp3.yaml",
+        "bytes": 3093,
+        "sha256": "32bb66ba449f95069f08d4bd238bfc2ccce8b1d198dc5949f01a0d3fb9161a90"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/config/task/demo_task.yaml",
+        "bytes": 739,
+        "sha256": "4c7ebb52f34756231ff6980e8b7ed726031c132f8c15180c0ee2193995a13c68"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/dataset/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/dataset/base_dataset.py",
+        "bytes": 750,
+        "sha256": "b8c98c7b6e0075271c4c8f0f6ac877cce7727ca887c7abda102e26f66bf1f484"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/dataset/robot_dataset.py",
+        "bytes": 3609,
+        "sha256": "f4ee57384b8a1ef4a6c875e14aff21ff882abad462dcf6819d5f24e62cd1fbbd"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/env_runner/base_runner.py",
+        "bytes": 271,
+        "sha256": "4c5c2e9705d288631dff7234490c9b3ef0e359c8c4e80392f432c543ea32249c"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/env_runner/robot_runner.py",
+        "bytes": 3742,
+        "sha256": "c5bd349e40c9d577b97756240ea95855e7ba3ecfb7ba354a95ef765799a55fe4"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/common/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/common/dict_of_tensor_mixin.py",
+        "bytes": 1442,
+        "sha256": "ff3be833276dda9d395f6204aec6769f30317a68c8634ab37d7f375e274be1f0"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/common/lr_scheduler.py",
+        "bytes": 2022,
+        "sha256": "3e91c244c0be4a4d758388e6db5882b9d616467239f5eef99a2d2d0e2a5636eb"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/common/module_attr_mixin.py",
+        "bytes": 332,
+        "sha256": "37bb26e0ac9bcba6161dba613929d9d3f475f2bba683885fcb49df323d6dade7"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/common/normalizer.py",
+        "bytes": 11937,
+        "sha256": "b40edf58e128e76d5f4948aba4db9661f2616d4ce4e03e0f70bf630d14508e8a"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/common/shape_util.py",
+        "bytes": 618,
+        "sha256": "9751d6dc7342877a455a36fbccb4df6fb515cdb3b5ecbd2873e6d5c8fc876d3a"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/common/tensor_util.py",
+        "bytes": 30431,
+        "sha256": "3a00f0a6bada6490944f31502cfa3ed515515b91145d1d4146f11c4eb0e510dd"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/common/utils.py",
+        "bytes": 5896,
+        "sha256": "8c274e2e508dacb3c217bd69f059a55ee17a5f0262be25ddf78f3fbf9b37dc26"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/diffusion/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/diffusion/conditional_unet1d.py",
+        "bytes": 13586,
+        "sha256": "c55be5ee93f7bb08c02d84bf9037fdf56b431500927cadbd5b3b502f59e84312"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/diffusion/conv1d_components.py",
+        "bytes": 1226,
+        "sha256": "4342ecb9391ffd053aadf38d4c833b5a7d68b79b442572fd1d786c07f1a9f12e"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/diffusion/diffusion_mixer.py",
+        "bytes": 5719,
+        "sha256": "c1cbe3a9042e2d2c8101a0ad4c07ca1375120860ca1d5b4e9f414abc22336482"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/diffusion/ema_model.py",
+        "bytes": 3276,
+        "sha256": "c6f1ae757bb2b10e5d20d5875d9c8c7a1c620aa4ecea6424a87b4b1bea76bd1a"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/diffusion/mask_generator.py",
+        "bytes": 7923,
+        "sha256": "8989d7870282c70d1e91fef625042aa5bd2bf204229ba5b6e8a1fadde7af1c10"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/diffusion/positional_embedding.py",
+        "bytes": 482,
+        "sha256": "87eaca54c0037e6084c6401425e9548b141366be3e5ab1544a6fdd24ae7d4e59"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/diffusion/simple_conditional_unet1d.py",
+        "bytes": 11608,
+        "sha256": "25cb26ba4fac77103cf4de850fc3f902e9c9152accfa1fcca1308e9bb567d96b"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/model/vision/pointnet_extractor.py",
+        "bytes": 9879,
+        "sha256": "91c4d446dbff22fe3c0feac345930b1c76fac19d22d090afeae041b3f2919440"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/policy/base_policy.py",
+        "bytes": 831,
+        "sha256": "b9a984c25c4621708be9fa4031c6f7683630593877eca18830a1bee5ca979471"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/policy/dp3.py",
+        "bytes": 13713,
+        "sha256": "4fe62d5e234a3eeef9d90a6df880768b256c11c4123356717d79dd6624e8f786"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/policy/pocket_dp3.py",
+        "bytes": 11070,
+        "sha256": "4a9c652519177b71c6723924878bb0243f3fdd2cc26dc8539377aefd070bb875"
+      },
+      {
+        "path": "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d/sde_lib.py",
+        "bytes": 3358,
+        "sha256": "41f467e45299f76f487dbace9a0bdbecc5997b4caf1707b47b3b9c0613b64147"
+      },
+      {
+        "path": "README.md",
+        "bytes": 6675,
+        "sha256": "19f0e54f484a17afbab271e747164e42b86bf493e4b654a5e56cb426b64919fd"
+      }
+    ]
+  },
+  "dexmal/opendm": {
+    "revision": "03f799120d425ead51d9482bb1da950b6dabade9",
+    "files": [
+      {
+        "path": "LICENSE",
+        "bytes": 11336,
+        "sha256": "71816671f1537b7e616c5ff005fa4696adae4323549437913a45132e9c3f19c4"
+      },
+      {
+        "path": "README.md",
+        "bytes": 23318,
+        "sha256": "c09cf3e781e9f999e69a02cefd83d6e6866fa9ba6867f8058d20b1dd7e406bc3"
+      },
+      {
+        "path": "opendm/__init__.py",
+        "bytes": 45,
+        "sha256": "44cc2c755103645cc2763d5db72d227f1f2a9ecaa5ba48f597f2e8bd3e4d016a"
+      },
+      {
+        "path": "opendm/constants/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "opendm/constants/precision.py",
+        "bytes": 262,
+        "sha256": "610d87cef7083425bc3ea3d02b71af29521855cd2aadc5a69f39158f7074717c"
+      },
+      {
+        "path": "opendm/constants/robot.py",
+        "bytes": 1398,
+        "sha256": "f6102bd1d5ba4c4dc0efd84c523253acec75f1e3fab1bb55bbecda45de6e7215"
+      },
+      {
+        "path": "opendm/data/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "opendm/data/augmentations.py",
+        "bytes": 3228,
+        "sha256": "961e6ad52715ce04bba1920292e78f51922c7e63c67775466cf3f262a22a229c"
+      },
+      {
+        "path": "opendm/data/collator.py",
+        "bytes": 6526,
+        "sha256": "222f612bcae6fb48117c32f6a87a7a21a61ba6aec2723ba622096f41b8a08778"
+      },
+      {
+        "path": "opendm/data/dataset.py",
+        "bytes": 5048,
+        "sha256": "931cf93ae8a78a3012c405bc2eff9a858dfdf8c794e69aa965551056d50514e3"
+      },
+      {
+        "path": "opendm/data/normalize.py",
+        "bytes": 14430,
+        "sha256": "d9cb35f180c30b0278540566d1029f6b12a5d414ed0dae8f2389dbb772a82d7c"
+      },
+      {
+        "path": "opendm/data/sampler.py",
+        "bytes": 2894,
+        "sha256": "95f57f2d01b99f0e25af6c6e12877245e61213b44c38b65512a291817fc44aa3"
+      },
+      {
+        "path": "opendm/data/transforms.py",
+        "bytes": 38264,
+        "sha256": "f6dd850dc0ea3e71272be503ebac3b9cf928a7ad649f1c3c3962283ebfc54fcd"
+      },
+      {
+        "path": "opendm/dataset/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "opendm/dataset/demo.py",
+        "bytes": 930,
+        "sha256": "201022f42553a4a06b587e4bf2d79109df5f4c43345c4cc5840a67436bb5ef95"
+      },
+      {
+        "path": "opendm/dataset/libero.py",
+        "bytes": 2082,
+        "sha256": "3a361cba1a79b4cacf65451b8a82b09223294c574ec077d47f2759fef728e8c3"
+      },
+      {
+        "path": "opendm/dataset/register.py",
+        "bytes": 904,
+        "sha256": "2328027a30677a0163a6f6ba8a1e4c22d65ccb808f1968410577422cfd9eb40a"
+      },
+      {
+        "path": "opendm/dataset/robodojo.py",
+        "bytes": 666,
+        "sha256": "64e5346e8505d4c656608e1ed52edbb82b512d33ad8d7cd514416234d5bff150"
+      },
+      {
+        "path": "opendm/dataset/robotwin2.py",
+        "bytes": 2896,
+        "sha256": "03f63b67968567aa850008c9669a13f18403771a0c24b6f502a5aa22153b1ee5"
+      },
+      {
+        "path": "opendm/dataset/so101.py",
+        "bytes": 566,
+        "sha256": "8d1d50c2cea3d2698f68e4709b3271f20372c34cd16fcb23a1146aaca2fbcc50"
+      },
+      {
+        "path": "opendm/dataset/vla_arena.py",
+        "bytes": 657,
+        "sha256": "5bc80e9b5d751bffe5c75ea067ae352253ff0ecc7569e2a91966d7f376b3d02c"
+      },
+      {
+        "path": "opendm/exp/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "opendm/exp/dm05_exp.py",
+        "bytes": 75163,
+        "sha256": "15cc82dc14e4237f199130ecfdf95c6177e81126e4f9ba1bc8bbca9a24b4c93f"
+      },
+      {
+        "path": "opendm/infer/__init__.py",
+        "bytes": 51,
+        "sha256": "a7674772b0a528dd2643e6c2bb9ff286b1b8cae4c56ffc2b4d4d1eed215d8c97"
+      },
+      {
+        "path": "opendm/infer/build_prefix_mlp_fp8_trt.py",
+        "bytes": 13894,
+        "sha256": "b9534b734aa9bd35603c575d162d2321d103f97486f85e9bbe292f183e8037a8"
+      },
+      {
+        "path": "opendm/infer/build_vision_trt.py",
+        "bytes": 6929,
+        "sha256": "ad6225af0ee88c07f785a4de227bb1c23b26a761a99850efcb2b1690f24f47df"
+      },
+      {
+        "path": "opendm/infer/collect_prefix_mlp_calibration.py",
+        "bytes": 13361,
+        "sha256": "62f8599c69f76ea9f54377097f8715b32da42332de531e310d477a785cc26680"
+      },
+      {
+        "path": "opendm/infer/dm05_bigkernel.py",
+        "bytes": 46703,
+        "sha256": "5c490c1f01a4d58db53b030783365507c38d975dc36f946704162652cf9ff06b"
+      },
+      {
+        "path": "opendm/infer/dm05_infer.py",
+        "bytes": 38313,
+        "sha256": "bed299e8625764e3bdc267f7241bb9641c3d5f4e0ea62d5c6fc35476a09e7925"
+      },
+      {
+        "path": "opendm/infer/dm05_infer_arch.py",
+        "bytes": 54091,
+        "sha256": "c2cb67d2e830197251b9918bb1319431d02f1a5381cca8993a5b0eda216ed9e7"
+      },
+      {
+        "path": "opendm/infer/dm05_prefix_mlp_trt.py",
+        "bytes": 8518,
+        "sha256": "4a2a4c8791bc13dad8e8e7fb0f2ce30dcdf39f35dbf6c958671345d6c99d3f07"
+      },
+      {
+        "path": "opendm/infer/dm05_trt_utils.py",
+        "bytes": 22066,
+        "sha256": "3e1fc31d03d81e83aadd9de1642bba4b8bb93907245ebd2443ef37b692e24a02"
+      },
+      {
+        "path": "opendm/infer/fast_fp8_prepared.py",
+        "bytes": 11299,
+        "sha256": "64d001040afdac4fe90a89adce2a1be29e9bba05820bf536f6217d787efb7d7e"
+      },
+      {
+        "path": "opendm/infer/prefix_mlp_fp8_contract.py",
+        "bytes": 20154,
+        "sha256": "5b9c17cff6a00fe26ff8585a6e959c0d62fdf060402de5ad939beb13a786ed75"
+      },
+      {
+        "path": "opendm/infer/prepare_fast.py",
+        "bytes": 34523,
+        "sha256": "01f3995560b0c4331bc1e1db9b58696a21fb9e030a17f11b3ad849b5adc831eb"
+      },
+      {
+        "path": "opendm/infer/prepare_fast_fp8.py",
+        "bytes": 641,
+        "sha256": "cb528154ad84f4acf41034ce0b02a69bf15e2f82bae60e976d4272aef6028dad"
+      },
+      {
+        "path": "opendm/model/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "opendm/model/base.py",
+        "bytes": 321,
+        "sha256": "6f3f6d6b21caca174512e3ab6e27b7c522b8471cb3019264ada475caea9639cd"
+      },
+      {
+        "path": "opendm/model/dm05/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "opendm/model/dm05/dm05_arch.py",
+        "bytes": 65914,
+        "sha256": "14c176ada4fc06919a6492a4f2700cf74a594f87891617c4c32df84baa5dcac3"
+      },
+      {
+        "path": "opendm/model/dm05/dm05_lora.py",
+        "bytes": 13324,
+        "sha256": "a019a3a7bda08e4369ca7e42293d1d49a514b132c75649b4ef06e589955d62ac"
+      },
+      {
+        "path": "opendm/model/dm05/dm05_utils.py",
+        "bytes": 10938,
+        "sha256": "3e3e172bea6285b4526972a966de64134a53507334f10a33dd296c88e30d4c99"
+      },
+      {
+        "path": "opendm/optimizer/__init__.py",
+        "bytes": 121,
+        "sha256": "53c6f9902517fe485ce3ccaba1804d8b100d79c7396dd063bc2a9d2d3ff77d7c"
+      },
+      {
+        "path": "opendm/optimizer/muon_adamw.py",
+        "bytes": 18703,
+        "sha256": "7b804a7293adeb1f31eeabadf4b258a9f2721a1eb21b7718d96899e9ee0ca57f"
+      },
+      {
+        "path": "opendm/trainer/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "opendm/trainer/trainer.py",
+        "bytes": 11850,
+        "sha256": "34c15a6c4635fbb55078de0058e34e75fffedc69bb6187b2b1cbb809f6ce4aab"
+      }
+    ]
+  }
+}

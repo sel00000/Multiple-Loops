@@ -21,6 +21,21 @@ bash scripts/offline_autonomy.sh -m scripts.assemble '작업대의 부품 세 �
 | [![단팔](results/campaign/table_tagged.png)](results/campaign/table_tagged.mp4) | [![양팔](results/campaign/pair_tagged.png)](results/campaign/pair_tagged.mp4) |
 | 8.90초, 10 Hz, PocketDP3 + 시연 궤적 보정 | 17.96초, 25 Hz, 양팔 행동복제 |
 
+## GitHub에서 이전 실험 복원하기
+
+[빠른 시작](README.md#빠른-시작)에 따라 로그인한 뒤 저장소 루트에서 실행합니다. `legacy`는 시연 가중치와 [PocketDP3·OpenDM의 버전별 파일](release/vla.json)을 복원합니다. 전체 학습 데이터와 `task` 영상도 필요하면 `legacy` 대신 `all`을 사용합니다.
+
+```bash
+uv venv --python 3.11 .venv-train
+uv pip install --python .venv-train/bin/python -r scripts/requirements-dm05.txt
+export ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python"
+"$ASSEMBLY_PYTHON" scripts/fetch_p1.py legacy
+"$ASSEMBLY_PYTHON" scripts/fetch_p1.py --check legacy
+bash scripts/demo.sh both --headless
+```
+
+새로 받은 소스는 저장소 옆의 `../VLA`에 둡니다. 기존 파일의 해시가 다르면 덮어쓰지 않고 중단합니다. OpenDM을 사용한 한국어 지시 검사에는 아래의 별도 DM0.5 가중치가 필요합니다. [논문과 코드 출처](README.md#출처) · [전문가 시연과 검증 기록](results/campaign/records)
+
 ## 이 PC에서 바로 시연하기
 
 Windows에서 **`A0912-demo.cmd`**를 실행한다. WSL의 Ubuntu와 WSLg, 설치해 둔 `~/.venvs/assembly-campaign41`을 사용한다. 아래 두 명령은 각각 창을 띄우는 시연과 창 없는 순차 검증이다. 시연에는 사전에 지정한 작업과 학습된 가중치를 사용한다. 한국어 인식은 다음 절에서 별도로 실행한다.
@@ -107,7 +122,7 @@ python -m assembly.fit_lerobot verify runs/fit/lerobot
 python -m pytest -q
 ```
 
-검증한 전문가 데이터는 [단팔 48편](runs/table/lerobot/meta/info.json)과 [양팔 96편](runs/fit/lerobot/meta/info.json)이다. 양팔은 기존 배포본에서 SHA-256으로 대조한 데이터를 사용했다. 해당 배포본의 파일이 없는 경우 `python scripts/fetch_artifacts.py`가 기존 Hub 경로에서 복원하며 저장소에 따라 접근 권한이 필요할 수 있다. `python scripts/fetch_artifacts.py --check`는 내려받지 않고 검사한다.
+검증한 전문가 데이터는 [단팔 48편](results/campaign/lerobot.json)과 [양팔 96편](results/campaign/lerobot_pair.json)입니다. `python scripts/fetch_p1.py all`로 복원하고 `python scripts/fetch_p1.py --check all`로 내려받은 파일을 검사합니다.
 
 ## 처음부터 전문가 시연 생성과 학습
 

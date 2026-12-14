@@ -106,7 +106,7 @@ V자 양팔에서는 팔별 시작점과 소켓의 $x,y$ 네 수를 표준화한
 
 ## 7. 근거와 검증 파일
 
-- 로컬 `../live-imitation-master/Live Imitation Robot Learning in Minutes.pdf`와 함께 제공된 구현을 대조했다. [개입 손실](../assembly/live_model.py), [학습과 공개](../assembly/live_learning.py), [실행과 거부](../assembly/live_policy.py)에서 확인할 수 있다.
-- `../아키텍처 데이터파이프라인 참고/`에 있는 SPHEREx 세 논문의 관측·보정·검증 개념을 차용했다. L0~L4의 로봇 항목과 검사법은 이 프로젝트에서 정의했다.
-- [Experience-time Scaling](https://experience-time-scaling.github.io/)의 연습과 기술 재사용 원리를 [검증 프로그램](../assembly/experience.py)과 [작업별 기술 기록](../runs/table/skills)에 적용했다. 이 실험의 연습 범위는 고정된 세 후보의 선택까지다.
+- [Live Imitation 논문](https://arxiv.org/abs/2612.16126v1)과 [저자들의 구현](https://github.com/Aneeshers/live-imitation)을 대조했다. [개입 손실](../assembly/live_model.py), [학습과 공개](../assembly/live_learning.py), [실행과 거부](../assembly/live_policy.py)에서 확인할 수 있다.
+- [SPHEREx 세 논문](../docs/diagrams/ko.md#spherex-설계-참고자료)의 관측·보정·검증 개념을 차용했다. L0~L4의 로봇 항목과 검사법은 이 프로젝트에서 정의했다.
+- [Experience-time Scaling](https://experience-time-scaling.github.io/)의 연습과 기술 재사용 원리를 [검증 프로그램](../assembly/experience.py)과 [작업별 검증 기록](../results/campaign/records)에 적용했다. 이 실험의 연습 범위는 고정된 세 후보의 선택까지다.
 - [거리 추정](../assembly/apriltag.py), [독립 오차와 정책 평가](../assembly/tag_eval.py), [실제 평가 결과](../CAMPAIGN.md)에서 입력과 판정을 추적할 수 있다.

@@ -1,0 +1,956 @@
+{
+  "pocket": {
+    "summary": {
+      "attempts": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "wilson95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "stages": {
+        "grasp": 3,
+        "lift": 3,
+        "aligned": 3,
+        "seated": 3
+      },
+      "failures": {},
+      "median_xy_mm": 6.341531622896295
+    },
+    "trials": [
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 0,
+        "layout": [
+          [
+            0.6285509854226599,
+            -0.13357546506939413,
+            0.12
+          ],
+          [
+            0.6290876850155366,
+            0.16195296565179915,
+            0.12
+          ]
+        ],
+        "source": "pocket",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 121.36485279287452,
+          "xy_mm": 2.7174655372127803,
+          "z_mm": -0.004372008969799612,
+          "angle_deg": 0.03626140208749061
+        },
+        "steps": 89,
+        "wall_s": 1.6669711639988236,
+        "command_ms_p50_p95": [
+          3.687972988700494,
+          11.36033260263502
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 1,
+        "layout": [
+          [
+            0.6271313614762647,
+            -0.12142922247790885,
+            0.12
+          ],
+          [
+            0.5716732265327168,
+            0.1346091960248539,
+            0.12
+          ]
+        ],
+        "source": "pocket",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 122.28470388212214,
+          "xy_mm": 6.483710267021688,
+          "z_mm": -0.004372008969799612,
+          "angle_deg": 0.40674510378773293
+        },
+        "steps": 89,
+        "wall_s": 1.7467619329981972,
+        "command_ms_p50_p95": [
+          4.2103310115635395,
+          16.508612997131415
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 2,
+        "layout": [
+          [
+            0.6287501874261887,
+            -0.14421362132447266,
+            0.12
+          ],
+          [
+            0.572082985221077,
+            0.13755300958773914,
+            0.12
+          ]
+        ],
+        "source": "pocket",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 124.5040313059623,
+          "xy_mm": 6.341531622896295,
+          "z_mm": -0.004372008969757979,
+          "angle_deg": 0.3674274279339177
+        },
+        "steps": 89,
+        "wall_s": 1.5681387829827145,
+        "command_ms_p50_p95": [
+          3.2964300189632922,
+          10.311789216939358
+        ]
+      }
+    ]
+  },
+  "aligned": {
+    "summary": {
+      "attempts": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "wilson95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "stages": {
+        "grasp": 3,
+        "lift": 3,
+        "aligned": 3,
+        "seated": 3
+      },
+      "failures": {},
+      "median_xy_mm": 0.6086897509567559
+    },
+    "trials": [
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 0,
+        "layout": [
+          [
+            0.6285509854226599,
+            -0.13357546506939413,
+            0.12
+          ],
+          [
+            0.6290876850155366,
+            0.16195296565179915,
+            0.12
+          ]
+        ],
+        "source": "aligned",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 121.14703689146796,
+          "xy_mm": 0.6086897509567559,
+          "z_mm": -0.004372008969674712,
+          "angle_deg": 0.00021323840743857082
+        },
+        "steps": 89,
+        "wall_s": 1.4830561410053633,
+        "command_ms_p50_p95": [
+          3.347863006638363,
+          9.934191999491304
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 1,
+        "layout": [
+          [
+            0.6271313614762647,
+            -0.12142922247790885,
+            0.12
+          ],
+          [
+            0.5716732265327168,
+            0.1346091960248539,
+            0.12
+          ]
+        ],
+        "source": "aligned",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 122.84279491586165,
+          "xy_mm": 1.0491017030806697,
+          "z_mm": -0.00437200896968859,
+          "angle_deg": 0.005781364290181356
+        },
+        "steps": 89,
+        "wall_s": 1.4383133669907693,
+        "command_ms_p50_p95": [
+          3.4911050170194358,
+          10.52301541203633
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 2,
+        "layout": [
+          [
+            0.6287501874261887,
+            -0.14421362132447266,
+            0.12
+          ],
+          [
+            0.572082985221077,
+            0.13755300958773914,
+            0.12
+          ]
+        ],
+        "source": "aligned",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 124.25470660747875,
+          "xy_mm": 0.3769411427569919,
+          "z_mm": -0.004372008969730223,
+          "angle_deg": 0.004644855067320106
+        },
+        "steps": 89,
+        "wall_s": 1.4087034779950045,
+        "command_ms_p50_p95": [
+          2.9089059971738607,
+          9.681022987933828
+        ]
+      }
+    ]
+  },
+  "guided": {
+    "summary": {
+      "attempts": 3,
+      "successes": 3,
+      "rate": 1.0,
+      "wilson95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "stages": {
+        "grasp": 3,
+        "lift": 3,
+        "aligned": 3,
+        "seated": 3
+      },
+      "failures": {},
+      "median_xy_mm": 1.7301007226038543
+    },
+    "trials": [
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 0,
+        "layout": [
+          [
+            0.6285509854226599,
+            -0.13357546506939413,
+            0.12
+          ],
+          [
+            0.6290876850155366,
+            0.16195296565179915,
+            0.12
+          ]
+        ],
+        "source": "guided",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "pocket": {
+            "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "guide": {
+            "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+            "language_head": "pick_place",
+            "score": 0.9341533083139126,
+            "gap": 0.9161703817139616
+          },
+          "corrected_ticks": 84
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 119.99883538583298,
+          "xy_mm": 2.1984526533616444,
+          "z_mm": -0.004372008969674712,
+          "angle_deg": 0.001253196633476127
+        },
+        "steps": 89,
+        "wall_s": 1.4349327449745033,
+        "command_ms_p50_p95": [
+          3.130739991320297,
+          9.800498210825022
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 1,
+        "layout": [
+          [
+            0.6271313614762647,
+            -0.12142922247790885,
+            0.12
+          ],
+          [
+            0.5716732265327168,
+            0.1346091960248539,
+            0.12
+          ]
+        ],
+        "source": "guided",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "pocket": {
+            "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "guide": {
+            "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+            "language_head": "pick_place",
+            "score": 0.9341533083139126,
+            "gap": 0.9161703817139616
+          },
+          "corrected_ticks": 84
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 119.88329116860264,
+          "xy_mm": 1.0396139248624063,
+          "z_mm": -0.004372008969702468,
+          "angle_deg": 0.0010358354005764682
+        },
+        "steps": 89,
+        "wall_s": 1.4269587140006479,
+        "command_ms_p50_p95": [
+          3.2006200053729117,
+          9.370194398798047
+        ]
+      },
+      {
+        "schema": 1,
+        "task": "pick_place",
+        "gravity": "earth",
+        "gravity_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "spec": {
+          "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+          "x": 0.021,
+          "y": 0.021,
+          "base": 0.021,
+          "rim": 0,
+          "gap": 0,
+          "xy_tol": 0.015,
+          "angle_deg": 12
+        },
+        "split": "val",
+        "index": 2,
+        "layout": [
+          [
+            0.6287501874261887,
+            -0.14421362132447266,
+            0.12
+          ],
+          [
+            0.572082985221077,
+            0.13755300958773914,
+            0.12
+          ]
+        ],
+        "source": "guided",
+        "dt": 0.1,
+        "mujoco": "4.1.0",
+        "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+        "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+        "camera": {
+          "marker_offset": 0.069,
+          "origin": [
+            0.95,
+            0.0,
+            0.87
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.9061831399952656,
+              0.4228854653311238
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4228854653311238,
+              0.9061831399952656
+            ]
+          ],
+          "fovy": 36.0,
+          "resolution": [
+            256,
+            320
+          ]
+        },
+        "policy_info": {
+          "pocket": {
+            "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "guide": {
+            "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+            "language_head": "pick_place",
+            "score": 0.9341533083139126,
+            "gap": 0.9161703817139616
+          },
+          "corrected_ticks": 84
+        },
+        "outcome": {
+          "success": true,
+          "reason": "success",
+          "grasp": true,
+          "lift": true,
+          "aligned": true,
+          "seated": true,
+          "stable_steps": 9,
+          "max_lift_mm": 119.92777912820698,
+          "xy_mm": 1.7301007226038543,
+          "z_mm": -0.004372008969730223,
+          "angle_deg": 0.001086993008548799
+        },
+        "steps": 89,
+        "wall_s": 1.405204100010451,
+        "command_ms_p50_p95": [
+          3.2822420180309564,
+          8.773272798862308
+        ]
+      }
+    ]
+  }
+}

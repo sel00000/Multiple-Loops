@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import json
 import zipfile
 from pathlib import Path
 
@@ -9,11 +10,22 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT.parent
 TABLE = ROOT / "runs/table"
 FIT = ROOT / "runs/fit"
-VLA = BASE / "VLA"
-DP3 = VLA / "Diffusion_Policy-PocketDP3-main"
-DM = VLA / "VLA-opendm-main"
 NAME = "Assembly-AI-VLA-main"
-IGNORE = {"__pycache__", ".pytest_cache", ".git", ".cache", ".ruff_cache"}
+IGNORE = {"__pycache__", ".pytest_cache", ".git", ".cache", ".ruff_cache", "node_modules"}
+
+
+def campaign_sources():
+    """Only package verified upstream files, even when a full local checkout exists."""
+    if __package__:
+        from .fetch_p1 import source_plan, verify
+    else:
+        from fetch_p1 import source_plan, verify
+
+    lock = json.loads((ROOT / "release/vla.json").read_bytes())
+    for group in source_plan(ROOT, lock).values():
+        for path, item in group.items():
+            verify(path, item)
+            yield path
 
 
 def files(paths):
@@ -66,6 +78,7 @@ def main():
                 for d in (
                     "Benchmark",
                     "design",
+                    "docs",
                     "models",
                     "assembly",
                     "scripts",
@@ -78,15 +91,10 @@ def main():
             ),
             TABLE / "checkpoints",
             TABLE / "skills",
-            *(TABLE / "reports").glob("practice_*.json"),
             TABLE / "live/peg_in_hole-1797278428215536226/live.pt",
             TABLE / "live/peg_in_hole-1797278428215536226/queries.csv",
             TABLE / "live/peg_in_hole-1797278428215536226/session.json",
-            DP3 / "README.md",
-            DP3 / "PocketDP3/Pocket-3D-Diffusion-Policy/pocket_diffusion_policy_3d",
-            DM / "opendm",
-            DM / "LICENSE",
-            DM / "README.md",
+            *campaign_sources(),
         ]
         package(a.output, "demo", paths)
     if a.group in ("data", "both"):
