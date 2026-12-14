@@ -391,6 +391,6 @@ Multiple Loops는 [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA)
 
 - **SPHEREx**　[Crill 외, Sky Simulator 그림 1](https://arxiv.org/abs/2505.24856v1)의 입출력 구분, [Bock 외, Satellite Mission 그림 14](https://arxiv.org/abs/2511.02985v2)의 단계별 산출물, [Akeson 외, Processing Pipeline 그림 1](https://arxiv.org/abs/2511.15823v2)의 병렬 보정 경로를 참고했습니다. [L0–L4의 로봇 데이터와 검사 기준](docs/diagrams/ko.md#spherex-설계-참고자료)은 이 프로젝트에서 정의했습니다.
 
-## 저자
+## Author
 
 **[Kyung-Bo Kim](https://github.com/sel00000)**
