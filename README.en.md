@@ -378,3 +378,7 @@ Multiple Loops builds on the [dual-arm experiments](README_4.0.1.md) in [Assembl
 ### Data processing and figure design
 
 - **SPHEREx**　[Crill et al., Sky Simulator, Fig. 1](https://arxiv.org/abs/2505.24856v1) informed the separation of inputs and outputs. [Bock et al., Satellite Mission, Fig. 14](https://arxiv.org/abs/2511.02985v2) informed the products retained at each level. [Akeson et al., Processing Pipeline, Fig. 1](https://arxiv.org/abs/2511.15823v2) informed the parallel calibration paths. We defined the [L0–L4 robot records and checks](docs/diagrams/en.md#spherex-design-references) for Multiple Loops.
+
+## Author
+
+**[Kyung-Bo Kim](https://github.com/sel00000)**
