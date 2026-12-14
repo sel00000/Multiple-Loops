@@ -136,6 +136,8 @@
 
 GitHub에는 코드와 검증 기록을, Hugging Face에는 학습 가중치와 데이터를 저장합니다. [파일 목록과 SHA-256](release/p1.json)에 두 저장소의 버전을 고정했습니다.
 
+`runtime`, `training`, `legacy`는 로그인 없이 받을 수 있습니다. 데이터셋이 비공개인 동안에는 `demos`, `task`, `extra` 또는 `all`을 받기 전에 읽기 권한이 있는 계정으로 `uvx --from huggingface_hub==1.33.0 hf auth login`을 실행하세요.
+
 | 다운로드 그룹 | 내용 | 용량 |
 |---|---|---:|
 | [`runtime`](https://huggingface.co/sel0000/p1/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 기본 추론용 `unified.npz`와 JSON | 0.93 MB |

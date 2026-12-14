@@ -136,6 +136,8 @@ Some tasks appear in multiple experiments. Results are reported separately.
 
 GitHub hosts code and evidence. Hugging Face hosts the weights and data. The [manifest](release/p1.json) pins both revisions and the SHA-256 of each file.
 
+You can download `runtime`, `training` and `legacy` without signing in. While the dataset is private, run `uvx --from huggingface_hub==1.33.0 hf auth login` with an account that has read access before fetching `demos`, `task`, `extra` or `all`.
+
 | Download group | Contents | Size |
 |---|---|---:|
 | [`runtime`](https://huggingface.co/sel0000/p1/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | Runtime `unified.npz` and JSON | 0.93 MB |
