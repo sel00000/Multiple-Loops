@@ -28,7 +28,7 @@ video-rebuilt/
 !results/autonomy/novel/reference_*.npz
 exports/
 
-# Files restored separately from the p1 model and dataset repositories
+# Files restored separately from the Multiple Loops model and dataset repositories
 /node_modules/
 /docs/diagrams/node_modules/
 /rerun/

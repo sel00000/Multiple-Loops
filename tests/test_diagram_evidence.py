@@ -1,4 +1,4 @@
-"""The README must embed the measured samples from this p1 release, even offline."""
+"""The README must embed the measured samples from this Multiple Loops release, even offline."""
 
 import base64
 import hashlib
@@ -16,7 +16,7 @@ DOCS = ROOT / "docs/diagrams"
 
 def test_training_samples_match_release():
     samples = json.loads((DOCS / "samples/evidence.json").read_bytes())
-    files = json.loads((ROOT / "release/p1.json").read_bytes())["files"]
+    files = json.loads((ROOT / "release/multiple-loops.json").read_bytes())["files"]
     digests = {f["path"]: f["sha256"] for f in files}
     assert samples["model"] == digests["runs/autonomy/unified.npz"]
     for key, source in (("table", "lerobot"), ("pair", "lerobot_pair")):

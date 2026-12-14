@@ -1,6 +1,6 @@
 # Multiple Loops · 시스템 도해
 
-[English](en.md) · [발표용 PDF](p1-ko.pdf) · [처음으로](../../README.md)
+[English](en.md) · [발표용 PDF](Multiple-Loops-ko.pdf) · [처음으로](../../README.md)
 
 ## 1. 모델 아키텍처
 
@@ -52,11 +52,11 @@ flowchart TD
     accTitle: 데이터 파이프라인
     accDescr: 단팔과 양팔의 시연을 서로 다른 주기로 기록해 각각 학습합니다. 센서 보정을 검증하고 가중치를 고정한 뒤 정해진 배치에서 평가합니다.
     single["L0 · 단팔 시연 48개"] --> t1["L1 · 10 Hz"]
-    dual["L0 · 양팔 시연 96개"] --> p1["L1 · 25 Hz"]
+    dual["L0 · 양팔 시연 96개"] --> pairFrames["L1 · 25 Hz"]
     t1 --> t2["L2 · 깊이와 관절 한계"]
-    p1 --> p2["L2 · 시드와 첫 영상 중복 검사"]
+    pairFrames --> pairChecks["L2 · 시드와 첫 영상 중복 검사"]
     t2 --> table["L3 · LeRobot v3 · 4,272 × 7D"]
-    p2 --> pair["L3 · LeRobot v3 · 43,104 × 14D"]
+    pairChecks --> pair["L3 · LeRobot v3 · 43,104 × 14D"]
     table --> basis["공통 궤적 기저"]
     pair --> poly["팔별 다항 회귀"]
     basis --> base["base.npz"]

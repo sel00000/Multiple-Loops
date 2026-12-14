@@ -160,7 +160,7 @@ def main():
     args = parser.parse_args()
     if set(args.groups) - GROUPS.keys() - {"all"}:
         parser.error("Unknown group")
-    manifest = json.loads((ROOT / "release/p1.json").read_bytes())
+    manifest = json.loads((ROOT / "release/multiple-loops.json").read_bytes())
     jobs = plan(ROOT, manifest, args.groups)
     sources = {}
     if {"legacy", "all"}.intersection(args.groups):

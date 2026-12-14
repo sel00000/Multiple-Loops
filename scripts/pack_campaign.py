@@ -17,9 +17,9 @@ IGNORE = {"__pycache__", ".pytest_cache", ".git", ".cache", ".ruff_cache", "node
 def campaign_sources():
     """Only package verified upstream files, even when a full local checkout exists."""
     if __package__:
-        from .fetch_p1 import source_plan, verify
+        from .fetch_multiple_loops import source_plan, verify
     else:
-        from fetch_p1 import source_plan, verify
+        from fetch_multiple_loops import source_plan, verify
 
     lock = json.loads((ROOT / "release/vla.json").read_bytes())
     for group in source_plan(ROOT, lock).values():

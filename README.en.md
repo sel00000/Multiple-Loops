@@ -47,7 +47,7 @@
 <p align="center">
   <a href="results/autonomy/A0912-autonomous.mp4">39-second video</a> &nbsp;&middot;&nbsp;
   <a href="docs/tasks/en.md">All 26 task replays</a> &nbsp;&middot;&nbsp;
-  <a href="docs/diagrams/p1-en.pdf">System diagrams PDF</a>
+  <a href="docs/diagrams/Multiple-Loops-en.pdf">System diagrams PDF</a>
 </p>
 
 > **“위성 본체를 결합하고 태양광 패널을 장착한 다음 커넥터를 끼워 줘.”**
@@ -91,8 +91,8 @@ git clone https://github.com/sel00000/Multiple-Loops.git
 cd Multiple-Loops
 uv venv --python 3.11 .venv
 uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
-.venv/bin/python scripts/fetch_p1.py --check
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py
+.venv/bin/python scripts/fetch_multiple_loops.py --check
 bash scripts/autonomous_demo.sh --headless
 ```
 
@@ -107,7 +107,7 @@ The default download contains `unified.npz` and `unified.json`. The demos run of
 
 ### Data
 
-Run the remaining commands from `Multiple-Loops/`. The [downloader](scripts/fetch_p1.py) fetches missing files and verifies the [pinned revisions and SHA-256 digests](release/p1.json). It stops if an existing file has different contents.
+Run the remaining commands from `Multiple-Loops/`. The [downloader](scripts/fetch_multiple_loops.py) fetches missing files and verifies the [pinned revisions and SHA-256 digests](release/multiple-loops.json). It stops if an existing file has different contents.
 
 ```text
 Multiple-Loops/
@@ -119,7 +119,7 @@ task/                      26 reference clips
 VLA/                       PocketDP3, OpenDM
 ```
 
-| Goal | `fetch_p1.py` arguments | Files |
+| Goal | `fetch_multiple_loops.py` arguments | Files |
 |---|---|---|
 | [Run the demos](#installation) | None | Runtime weights and metadata |
 | [Reproduce training](#training) | `training demos` | Base model, timing curves and LeRobot demonstrations |
@@ -148,8 +148,8 @@ bash scripts/offline_autonomy.sh -m scripts.assemble \
 Fetch 48 single-arm and 96 dual-arm demonstrations. Install the training dependencies in a separate environment. Choose unused output filenames under `rerun/`.
 
 ```bash
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py training demos
-.venv/bin/python scripts/fetch_p1.py --check training demos
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py training demos
+.venv/bin/python scripts/fetch_multiple_loops.py --check training demos
 uv venv --python 3.11 .venv-train
 uv pip install --python .venv-train/bin/python -r scripts/requirements-dm05.txt
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
@@ -184,7 +184,7 @@ bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
 bash scripts/offline_autonomy.sh -m Benchmark.autodex --replay --jobs 4
 
 # Check the main suite and reference clips
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py training task
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py training task
 bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 ```
 
@@ -208,8 +208,8 @@ Every download includes `runtime`. Each size below counts only the files assigne
 A full restore downloads about 1.01 GB from Hugging Face and the [pinned PocketDP3 and OpenDM sources](release/vla.json) from GitHub. The second command checks all files offline.
 
 ```bash
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py all
-.venv/bin/python scripts/fetch_p1.py --check all
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py all
+.venv/bin/python scripts/fetch_multiple_loops.py --check all
 ```
 
 <details>
@@ -344,7 +344,7 @@ Layout `0` is the baseline, `8167` was used in development, and `39205` is an ad
 
 The controller assumes calibrated cameras, known part colours and shapes, and a limited Korean grammar. The single arm places parts in separate fixtures on the same table. The experiments do not test mechanical fastening or electrical contact on a flight unit, physical A0912 performance or generalisation to unknown parts.
 
-- [Sources and credits](#sources-and-credits) · [System diagrams](docs/diagrams/en.md) · [English PDF](docs/diagrams/p1-en.pdf) · [한국어 PDF](docs/diagrams/p1-ko.pdf)
+- [Sources and credits](#sources-and-credits) · [System diagrams](docs/diagrams/en.md) · [English PDF](docs/diagrams/Multiple-Loops-en.pdf) · [한국어 PDF](docs/diagrams/Multiple-Loops-ko.pdf)
 - [Isolated execution and failure analysis](AUTONOMY.md) · [Experiment design](architecture/autonomy-spec.md)
 - [Earlier experiments](README_CAMPAIGN.md) · [Hardware transfer notes](CAMPAIGN.md)
 

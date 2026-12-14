@@ -29,8 +29,8 @@ bash scripts/offline_autonomy.sh -m scripts.assemble '작업대의 부품 세 �
 uv venv --python 3.11 .venv-train
 uv pip install --python .venv-train/bin/python -r scripts/requirements-dm05.txt
 export ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python"
-"$ASSEMBLY_PYTHON" scripts/fetch_p1.py legacy
-"$ASSEMBLY_PYTHON" scripts/fetch_p1.py --check legacy
+"$ASSEMBLY_PYTHON" scripts/fetch_multiple_loops.py legacy
+"$ASSEMBLY_PYTHON" scripts/fetch_multiple_loops.py --check legacy
 bash scripts/demo.sh both --headless
 ```
 
@@ -122,7 +122,7 @@ python -m assembly.fit_lerobot verify runs/fit/lerobot
 python -m pytest -q
 ```
 
-검증한 전문가 데이터는 [단팔 48편](results/campaign/lerobot.json)과 [양팔 96편](results/campaign/lerobot_pair.json)입니다. `python scripts/fetch_p1.py all`로 복원하고 `python scripts/fetch_p1.py --check all`로 내려받은 파일을 검사합니다.
+검증한 전문가 데이터는 [단팔 48편](results/campaign/lerobot.json)과 [양팔 96편](results/campaign/lerobot_pair.json)입니다. `python scripts/fetch_multiple_loops.py all`로 복원하고 `python scripts/fetch_multiple_loops.py --check all`로 내려받은 파일을 검사합니다.
 
 ## 처음부터 전문가 시연 생성과 학습
 

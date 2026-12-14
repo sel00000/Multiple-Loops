@@ -9,7 +9,7 @@ const log = p => read('results/autonomy/' + p + '.json')
 const adapt = log('adapt'), suite = log('suite/report'), friction = log('friction')
 const plates = require('./plates.cjs')
 const samples = read('docs/diagrams/samples/evidence.json')
-const release = read('release/p1.json')
+const release = read('release/multiple-loops.json')
 const independent = log('independent')
 const meta = release.files.find(r => r.path==='runs/autonomy/unified.npz')
 assert.equal(meta.sha256,samples.model)
@@ -169,11 +169,11 @@ function mermaid(index) {
     plan -.-> cases`,
     `flowchart TD
     single["L0 · ${tr("단팔 시연 48개","48 single-arm demos")}"] --> t1["L1 · 10 Hz"]
-    dual["L0 · ${tr("양팔 시연 96개","96 dual-arm demos")}"] --> p1["L1 · 25 Hz"]
+    dual["L0 · ${tr("양팔 시연 96개","96 dual-arm demos")}"] --> pairFrames["L1 · 25 Hz"]
     t1 --> t2["L2 · ${tr("깊이와 관절 한계","Depth and joint limits")}"]
-    p1 --> p2["L2 · ${tr("시드와 첫 영상 중복 검사","Check for duplicate seeds and frames")}"]
+    pairFrames --> pairChecks["L2 · ${tr("시드와 첫 영상 중복 검사","Check for duplicate seeds and frames")}"]
     t2 --> table["L3 · LeRobot v3 · 4,272 × 7D"]
-    p2 --> pair["L3 · LeRobot v3 · 43,104 × 14D"]
+    pairChecks --> pair["L3 · LeRobot v3 · 43,104 × 14D"]
     table --> basis["${tr("공통 궤적 기저","Trajectory basis")}"]
     pair --> poly["${tr("팔별 다항 회귀","Per-arm regressors")}"]
     basis --> base["base.npz"]
@@ -261,11 +261,11 @@ async function render(browser,locale) {
     const output = await sections[i].evaluate(el=>el.firstChild.outerHTML)
     fs.writeFileSync(file+'.svg',output+'\n')
   }
-  await tab.pdf({path:'p1-'+lang+'.pdf',preferCSSPageSize:true,printBackground:true})
+  await tab.pdf({path:'Multiple-Loops-'+lang+'.pdf',preferCSSPageSize:true,printBackground:true})
   await tab.close()
   const md = ['# Multiple Loops · '+tr('시스템 도해','System diagrams'),
-    tr('[English](en.md) · [발표용 PDF](p1-ko.pdf) · [처음으로](../../README.md)',
-       '[한국어](ko.md) · [Presentation PDF](p1-en.pdf) · [Home](../../README.en.md)')]
+    tr('[English](en.md) · [발표용 PDF](Multiple-Loops-ko.pdf) · [처음으로](../../README.md)',
+       '[한국어](ko.md) · [Presentation PDF](Multiple-Loops-en.pdf) · [Home](../../README.en.md)')]
   const refs = [
     ['scripts/assemble.py','assembly/autonomous.py','assembly/unified_model.py','scripts/friction.py'],
     ['assembly/unified_train.py','runs/autonomy/unified.json','results/campaign/lerobot.json','results/campaign/lerobot_pair.json'],

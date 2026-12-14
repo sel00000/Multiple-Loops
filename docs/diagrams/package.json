@@ -1,5 +1,5 @@
 {
-  "name": "p1-diagrams",
+  "name": "multiple-loops-diagrams",
   "private": true,
   "dependencies": {
     "mermaid": "11.12.2",

@@ -1,6 +1,6 @@
 # Multiple Loops · System diagrams
 
-[한국어](ko.md) · [Presentation PDF](p1-en.pdf) · [Home](../../README.en.md)
+[한국어](ko.md) · [Presentation PDF](Multiple-Loops-en.pdf) · [Home](../../README.en.md)
 
 ## 1. Model architecture
 
@@ -52,11 +52,11 @@ flowchart TD
     accTitle: Data pipeline
     accDescr: Each rig retains its own sampling rate. The system combines the fitted policies, validates a sensor correction and freezes the weights for evaluation.
     single["L0 · 48 single-arm demos"] --> t1["L1 · 10 Hz"]
-    dual["L0 · 96 dual-arm demos"] --> p1["L1 · 25 Hz"]
+    dual["L0 · 96 dual-arm demos"] --> pairFrames["L1 · 25 Hz"]
     t1 --> t2["L2 · Depth and joint limits"]
-    p1 --> p2["L2 · Check for duplicate seeds and frames"]
+    pairFrames --> pairChecks["L2 · Check for duplicate seeds and frames"]
     t2 --> table["L3 · LeRobot v3 · 4,272 × 7D"]
-    p2 --> pair["L3 · LeRobot v3 · 43,104 × 14D"]
+    pairChecks --> pair["L3 · LeRobot v3 · 43,104 × 14D"]
     table --> basis["Trajectory basis"]
     pair --> poly["Per-arm regressors"]
     basis --> base["base.npz"]

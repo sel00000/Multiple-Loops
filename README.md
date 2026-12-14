@@ -50,7 +50,7 @@
 <p align="center">
   <a href="results/autonomy/A0912-autonomous.mp4">39초 영상</a> &nbsp;&middot;&nbsp;
   <a href="docs/tasks/ko.md">26개 과제 다시 보기</a> &nbsp;&middot;&nbsp;
-  <a href="docs/diagrams/p1-ko.pdf">시스템 도해 PDF</a>
+  <a href="docs/diagrams/Multiple-Loops-ko.pdf">시스템 도해 PDF</a>
 </p>
 
 > **“위성 본체를 결합하고 태양광 패널을 장착한 다음 커넥터를 끼워 줘.”**
@@ -93,8 +93,8 @@ git clone https://github.com/sel00000/Multiple-Loops.git
 cd Multiple-Loops
 uv venv --python 3.11 .venv
 uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
-.venv/bin/python scripts/fetch_p1.py --check
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py
+.venv/bin/python scripts/fetch_multiple_loops.py --check
 bash scripts/autonomous_demo.sh --headless
 ```
 
@@ -111,7 +111,7 @@ bash scripts/autonomous_demo.sh --headless
 
 ### 데이터
 
-아래 명령은 모두 `Multiple-Loops/`에서 실행합니다. [다운로드 스크립트](scripts/fetch_p1.py)는 필요한 파일만 받고 [버전과 SHA-256](release/p1.json)을 대조합니다. 같은 경로에 내용이 다른 파일이 있으면 덮어쓰기 전에 중단합니다.
+아래 명령은 모두 `Multiple-Loops/`에서 실행합니다. [다운로드 스크립트](scripts/fetch_multiple_loops.py)는 필요한 파일만 받고 [버전과 SHA-256](release/multiple-loops.json)을 대조합니다. 같은 경로에 내용이 다른 파일이 있으면 덮어쓰기 전에 중단합니다.
 
 ```text
 Multiple-Loops/
@@ -123,7 +123,7 @@ task/                      원본 영상 26개
 VLA/                       PocketDP3, OpenDM
 ```
 
-| 목적 | `fetch_p1.py` 인수 | 필요한 자료 |
+| 목적 | `fetch_multiple_loops.py` 인수 | 필요한 자료 |
 |---|---|---|
 | [기본 시연](#installation) | 생략 | 실행 가중치와 메타데이터 |
 | [학습 재현](#training) | `training demos` | 보정 전 모델, 동작 시간 곡선, LeRobot 시연 |
@@ -154,8 +154,8 @@ bash scripts/offline_autonomy.sh -m scripts.assemble \
 단팔 시연 48개와 양팔 시연 96개를 받습니다. 학습 패키지는 별도 환경에 설치합니다. `rerun/` 아래의 출력 파일은 새 이름이어야 합니다.
 
 ```bash
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py training demos
-.venv/bin/python scripts/fetch_p1.py --check training demos
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py training demos
+.venv/bin/python scripts/fetch_multiple_loops.py --check training demos
 uv venv --python 3.11 .venv-train
 uv pip install --python .venv-train/bin/python -r scripts/requirements-dm05.txt
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
@@ -192,7 +192,7 @@ bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
 bash scripts/offline_autonomy.sh -m Benchmark.autodex --replay --jobs 4
 
 # 기본 시험 기록과 원본 영상 대조
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py training task
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py training task
 bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 ```
 
@@ -216,8 +216,8 @@ bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 전체 복원은 Hugging Face에서 약 1.01 GB를 받고 GitHub에서 [고정 버전의 PocketDP3와 OpenDM 소스](release/vla.json)도 가져옵니다. 두 번째 명령은 네트워크 없이 로컬 파일을 검사합니다.
 
 ```bash
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py all
-.venv/bin/python scripts/fetch_p1.py --check all
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py all
+.venv/bin/python scripts/fetch_multiple_loops.py --check all
 ```
 
 <details>
@@ -356,7 +356,7 @@ ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headle
 
 카메라 보정값과 부품의 색상·형상을 알고 있으며, 지원하는 한국어 문법 안에서 지시한다고 가정합니다. 단팔은 부품별로 분리된 고정 장치를 사용합니다. 실제 위성의 체결과 전기 접촉, 실물 A0912의 성능, 미등록 부품에 대한 일반화는 검증하지 않았습니다.
 
-- [시스템 도해](docs/diagrams/ko.md) · [한국어 PDF](docs/diagrams/p1-ko.pdf) · [English PDF](docs/diagrams/p1-en.pdf)
+- [시스템 도해](docs/diagrams/ko.md) · [한국어 PDF](docs/diagrams/Multiple-Loops-ko.pdf) · [English PDF](docs/diagrams/Multiple-Loops-en.pdf)
 - [독립 실행과 실패 분석](AUTONOMY.md) · [실험 설계](architecture/autonomy-spec.md)
 - [이전 실험 실행법](README_CAMPAIGN.md) · [실물 이전 검토](CAMPAIGN.md)
 
