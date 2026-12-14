@@ -1,0 +1,148 @@
+{
+  "seed": 62000,
+  "checkpoint_sha256": "fe42205913da46a63cd07b80107192198d78c9f7537d0072716595fe0577e708",
+  "mp4_sha256": "a2efc03360540886c003a00779b0892729d89153ddf349f8af1699d32975fd7c",
+  "fps": 25,
+  "frames": 729,
+  "duration_s": 29.16,
+  "intro_s": 2.4,
+  "end_card_s": 4.0,
+  "slow_frames_inclusive": [
+    108,
+    167
+  ],
+  "slow_speed": 0.3333333333333333,
+  "runs": {
+    "baseline": {
+      "result": {
+        "seed": 62000,
+        "layout": [
+          [
+            0.4722875234044051,
+            -0.2086159125469478
+          ],
+          [
+            0.4627661926276701,
+            0.15447892468914726
+          ],
+          [
+            0.6945432125212853,
+            -0.13849060090632953
+          ],
+          [
+            0.7306230914331575,
+            0.156605577994693
+          ]
+        ],
+        "peak_speed_fraction": 0.8614342659711838,
+        "success": true,
+        "reason": "success",
+        "failures": [],
+        "max_xy_mm": 0.22706040223155166,
+        "max_deg": 0.042676479268004365,
+        "min_depth_mm": 18.00983608678576,
+        "min_margin_mm": 1.7579095338470796,
+        "lift_mm": [
+          132.93523512690086,
+          132.84246083373864
+        ],
+        "paired_lift_s": 5.2,
+        "hold_samples": 26,
+        "camera_mm": 0.16075102490620263,
+        "initial_rgb_sha256": "a4171234b56a4f574d0c5ed680b42b5be092399d33f0827ca45354d8505c82a9",
+        "mode": "bc"
+      },
+      "command_sha256": "4ff87885db29bfe0373b637616e2d6ab2dd345f8ce1aef441a3fed2a56077ee6"
+    },
+    "shifted": {
+      "result": {
+        "seed": 62000,
+        "layout": [
+          [
+            0.4722875234044051,
+            -0.2086159125469478
+          ],
+          [
+            0.4627661926276701,
+            0.15447892468914726
+          ],
+          [
+            0.6945432125212853,
+            -0.13849060090632953
+          ],
+          [
+            0.7306230914331575,
+            0.156605577994693
+          ]
+        ],
+        "peak_speed_fraction": 0.8681993931531906,
+        "success": false,
+        "reason": "no_paired_lift",
+        "failures": [
+          "no_paired_lift",
+          "position",
+          "rim_overlap"
+        ],
+        "max_xy_mm": 267.13984375816705,
+        "max_deg": 0.30214600273134196,
+        "min_depth_mm": 18.009836086785413,
+        "min_margin_mm": -265.3198833892727,
+        "lift_mm": [
+          4.31044089310717e-11,
+          4.31044089310717e-11
+        ],
+        "paired_lift_s": 0.0,
+        "hold_samples": 26,
+        "camera_mm": 5.105116980596921,
+        "initial_rgb_sha256": "5bc1ae57221da20b063d72d447306da9961a9c5b287f1711e18ac5830b173f17",
+        "mode": "pixel"
+      },
+      "command_sha256": "812f4b9bd6198aeb8fc4a7f48cb8c33472b8afbe764ef3c8f4ffc86c2b47ab8b"
+    },
+    "aligned": {
+      "result": {
+        "seed": 62000,
+        "layout": [
+          [
+            0.4722875234044051,
+            -0.2086159125469478
+          ],
+          [
+            0.4627661926276701,
+            0.15447892468914726
+          ],
+          [
+            0.6945432125212853,
+            -0.13849060090632953
+          ],
+          [
+            0.7306230914331575,
+            0.156605577994693
+          ]
+        ],
+        "peak_speed_fraction": 0.8614342659711838,
+        "success": true,
+        "reason": "success",
+        "failures": [],
+        "max_xy_mm": 0.22706040223155166,
+        "max_deg": 0.042676479268004365,
+        "min_depth_mm": 18.00983608678576,
+        "min_margin_mm": 1.7579095338470796,
+        "lift_mm": [
+          132.93523512690086,
+          132.84246083373864
+        ],
+        "paired_lift_s": 5.2,
+        "hold_samples": 26,
+        "detected_shift_px": [
+          1,
+          0
+        ],
+        "camera_mm": 0.16075102490620263,
+        "initial_rgb_sha256": "bca4743162734c7ac15216b06f7b58e0e476fb8a6b3e77be0cc969aeec3d07fb",
+        "mode": "pixel"
+      },
+      "command_sha256": "4ff87885db29bfe0373b637616e2d6ab2dd345f8ce1aef441a3fed2a56077ee6"
+    }
+  }
+}

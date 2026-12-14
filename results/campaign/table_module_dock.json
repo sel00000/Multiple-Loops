@@ -1,0 +1,3670 @@
+{
+  "selection": {
+    "task": "module_dock",
+    "split": "val",
+    "mujoco": "4.1.0",
+    "device": "cpu",
+    "attempts": 3,
+    "weights": {
+      "pocket_module_dock.pt": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+      "grounded.npz": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb"
+    },
+    "policy": "aligned",
+    "practice": {
+      "pocket": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 2,
+          "success": 1
+        },
+        "first_miss": {
+          "success": 1,
+          "seated": 1
+        }
+      },
+      "aligned": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 3,
+          "success": 3
+        },
+        "first_miss": {}
+      },
+      "guided": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 3,
+          "success": 3
+        },
+        "first_miss": {}
+      }
+    },
+    "next_practice": null
+  },
+  "results": {
+    "expert": {
+      "summary": {
+        "attempts": 10,
+        "successes": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 10
+        },
+        "failures": {},
+        "median_xy_mm": 0.4282622722017745
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.76809418645453,
+            "xy_mm": 0.44067718113608095,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.0027870660977167864
+          },
+          "steps": 89,
+          "wall_s": 0.7647710889868904
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.8247571021234,
+            "xy_mm": 0.4443153513602466,
+            "z_mm": -0.004372008969799612,
+            "angle_deg": 0.0022126670326713936
+          },
+          "steps": 89,
+          "wall_s": 0.7407048699969891
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.77290584359257,
+            "xy_mm": 0.3658955160781102,
+            "z_mm": -0.004372008969771857,
+            "angle_deg": 0.0019954361422885487
+          },
+          "steps": 89,
+          "wall_s": 0.7663593670004047
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.80174908291694,
+            "xy_mm": 0.40686412626232915,
+            "z_mm": -0.004372008969799612,
+            "angle_deg": 0.002196517183731124
+          },
+          "steps": 89,
+          "wall_s": 0.7369746830081567
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.76684116007819,
+            "xy_mm": 0.4282710256214751,
+            "z_mm": -0.004372008969799612,
+            "angle_deg": 0.0016154651826209702
+          },
+          "steps": 89,
+          "wall_s": 0.73230934899766
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.81678310067026,
+            "xy_mm": 0.5172265772214996,
+            "z_mm": -0.004372008969757979,
+            "angle_deg": 0.00359428483993166
+          },
+          "steps": 89,
+          "wall_s": 0.7200581699726172
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.80036001071603,
+            "xy_mm": 0.4126969780985084,
+            "z_mm": -0.004372008969771857,
+            "angle_deg": 0.0023176940148971316
+          },
+          "steps": 89,
+          "wall_s": 0.642343901010463
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.83976218732725,
+            "xy_mm": 0.4282535187820738,
+            "z_mm": -0.004372008969841246,
+            "angle_deg": 0.0014868756682567695
+          },
+          "steps": 89,
+          "wall_s": 0.6818202960130293
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.78948478315019,
+            "xy_mm": 0.3893488474434532,
+            "z_mm": -0.004372008969799612,
+            "angle_deg": 0.0020827996650899685
+          },
+          "steps": 89,
+          "wall_s": 0.6751033949840348
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.80135072052204,
+            "xy_mm": 0.4955782508558157,
+            "z_mm": -0.004372008969744101,
+            "angle_deg": 0.0036669147740016695
+          },
+          "steps": 89,
+          "wall_s": 0.8921054409875069
+        }
+      ]
+    },
+    "pocket": {
+      "summary": {
+        "attempts": 10,
+        "successes": 1,
+        "rate": 0.1,
+        "wilson95": [
+          0.01787574951572113,
+          0.4041563854975721
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 1
+        },
+        "failures": {
+          "seat_miss": 9
+        },
+        "median_xy_mm": 9.090303997363918
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 123.68713703908674,
+            "xy_mm": 9.809151965926398,
+            "z_mm": 7.235601015593119,
+            "angle_deg": 9.2593349402429
+          },
+          "steps": 89,
+          "wall_s": 2.29352017401834,
+          "command_ms_p50_p95": [
+            4.273647995432839,
+            16.157251590630036
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 125.3785855918442,
+            "xy_mm": 8.20731077330447,
+            "z_mm": 7.190502562443829,
+            "angle_deg": 9.201801803900151
+          },
+          "steps": 89,
+          "wall_s": 2.4116927679860964,
+          "command_ms_p50_p95": [
+            4.938598023727536,
+            16.566637210780755
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 122.7003183498111,
+            "xy_mm": 9.934944995048033,
+            "z_mm": 7.319126005311011,
+            "angle_deg": 9.367430433636315
+          },
+          "steps": 89,
+          "wall_s": 2.0671576110180467,
+          "command_ms_p50_p95": [
+            4.233607993228361,
+            13.429332606028757
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 126.8901242897161,
+            "xy_mm": 12.695969886043432,
+            "z_mm": 7.56353016568273,
+            "angle_deg": 9.682489065131964
+          },
+          "steps": 89,
+          "wall_s": 1.9864778589981142,
+          "command_ms_p50_p95": [
+            4.19998200959526,
+            12.063933594617993
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 126.00365806290655,
+            "xy_mm": 13.665872784363915,
+            "z_mm": 14.743734469356507,
+            "angle_deg": 13.401178705058179
+          },
+          "steps": 89,
+          "wall_s": 1.9532426840160042,
+          "command_ms_p50_p95": [
+            3.930234001018107,
+            14.104924601269882
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 122.56366324209023,
+            "xy_mm": 5.793605857042599,
+            "z_mm": -0.00437200896981349,
+            "angle_deg": 0.046462110062151674
+          },
+          "steps": 89,
+          "wall_s": 1.9395091100013815,
+          "command_ms_p50_p95": [
+            3.6933569936081767,
+            11.751254013506692
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 121.46912735447765,
+            "xy_mm": 4.781941618823893,
+            "z_mm": -0.004372008969744101,
+            "angle_deg": 0.010488977125073786
+          },
+          "steps": 89,
+          "wall_s": 1.9939583940140437,
+          "command_ms_p50_p95": [
+            4.3674530170392245,
+            14.022631401894607
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 123.13807826699355,
+            "xy_mm": 7.612705996433695,
+            "z_mm": 7.186444517987583,
+            "angle_deg": 9.20976185146686
+          },
+          "steps": 89,
+          "wall_s": 1.999402777000796,
+          "command_ms_p50_p95": [
+            3.9723700028844178,
+            14.563678193371738
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 123.75842489783159,
+            "xy_mm": 11.530030803178507,
+            "z_mm": 7.475668510448813,
+            "angle_deg": 9.570600615916774
+          },
+          "steps": 89,
+          "wall_s": 2.0334509880049154,
+          "command_ms_p50_p95": [
+            4.232834005961195,
+            13.477892801165579
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 124.14088009119506,
+            "xy_mm": 8.371456028801436,
+            "z_mm": 7.184462451390178,
+            "angle_deg": 9.19360325284029
+          },
+          "steps": 89,
+          "wall_s": 1.9210014099953696,
+          "command_ms_p50_p95": [
+            3.9707780233584344,
+            12.132466590264812
+          ]
+        }
+      ]
+    },
+    "guided": {
+      "summary": {
+        "attempts": 10,
+        "successes": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 10
+        },
+        "failures": {},
+        "median_xy_mm": 1.5699417932263322
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.7314788319192,
+            "xy_mm": 1.844941036413918,
+            "z_mm": -0.004372008969744101,
+            "angle_deg": 0.0020034856929813023
+          },
+          "steps": 89,
+          "wall_s": 2.059033391997218,
+          "command_ms_p50_p95": [
+            4.626700974768028,
+            14.858615788398309
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 125.8509587394712,
+            "xy_mm": 0.6964838857945503,
+            "z_mm": -0.004372008969799612,
+            "angle_deg": 0.007294284688206019
+          },
+          "steps": 89,
+          "wall_s": 2.243282868003007,
+          "command_ms_p50_p95": [
+            4.847563977818936,
+            15.924715605797243
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.95141176348315,
+            "xy_mm": 1.456900185800183,
+            "z_mm": -0.004372008969841246,
+            "angle_deg": 0.005396761500584337
+          },
+          "steps": 89,
+          "wall_s": 2.0483581600128673,
+          "command_ms_p50_p95": [
+            4.502735013375059,
+            11.713877803413196
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 127.36128297971139,
+            "xy_mm": 1.4198345200908449,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.007016342162005941
+          },
+          "steps": 89,
+          "wall_s": 2.0672309870133176,
+          "command_ms_p50_p95": [
+            4.617521015461534,
+            13.014870998449622
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 126.50083314188545,
+            "xy_mm": 1.1151224937408646,
+            "z_mm": -0.004372008969757979,
+            "angle_deg": 0.0050686751690223525
+          },
+          "steps": 89,
+          "wall_s": 2.414336897985777,
+          "command_ms_p50_p95": [
+            5.581673001870513,
+            17.361027002334595
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.85849253414366,
+            "xy_mm": 1.9507931611707603,
+            "z_mm": -0.0043720089698551234,
+            "angle_deg": 0.002048283940146701
+          },
+          "steps": 89,
+          "wall_s": 2.471487431001151,
+          "command_ms_p50_p95": [
+            6.088697002269328,
+            18.00325799267739
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.67568569485945,
+            "xy_mm": 1.6829834006524813,
+            "z_mm": -0.0043720089698551234,
+            "angle_deg": 0.00627649302262894
+          },
+          "steps": 89,
+          "wall_s": 2.432626583991805,
+          "command_ms_p50_p95": [
+            6.046246999176219,
+            19.50016099144704
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 121.72106398137522,
+            "xy_mm": 1.859551400781066,
+            "z_mm": -0.004372008969744101,
+            "angle_deg": 0.0029907207028187052
+          },
+          "steps": 89,
+          "wall_s": 1.8253343639953528,
+          "command_ms_p50_p95": [
+            4.164395009865984,
+            12.760727212298656
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 124.04666319490612,
+            "xy_mm": 1.2978046486506682,
+            "z_mm": -0.004372008969827368,
+            "angle_deg": 0.007034436249213412
+          },
+          "steps": 89,
+          "wall_s": 1.8394753680040594,
+          "command_ms_p50_p95": [
+            3.88349499553442,
+            11.700645182281733
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "module_dock",
+              "score": 0.9269490776751207,
+              "gap": 0.8737282158496096
+            },
+            "corrected_ticks": 45
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 123.0230403197644,
+            "xy_mm": 2.628713222147719,
+            "z_mm": -0.004372008969771857,
+            "angle_deg": 0.0024002126840490406
+          },
+          "steps": 89,
+          "wall_s": 1.8147073030122556,
+          "command_ms_p50_p95": [
+            3.7140969943720847,
+            11.099930590717122
+          ]
+        }
+      ]
+    },
+    "aligned": {
+      "summary": {
+        "attempts": 10,
+        "successes": 8,
+        "rate": 0.8,
+        "wilson95": [
+          0.49015684672072346,
+          0.9433190520193067
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 8
+        },
+        "failures": {
+          "seat_miss": 2
+        },
+        "median_xy_mm": 0.1526964328042592
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.35433960093583,
+            "xy_mm": 0.08599087811569457,
+            "z_mm": -0.004372008969771857,
+            "angle_deg": 0.0017137438373323371
+          },
+          "steps": 89,
+          "wall_s": 1.7094945199787617,
+          "command_ms_p50_p95": [
+            3.7414839898701757,
+            11.215674405684688
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 125.6973318531257,
+            "xy_mm": 0.14796813118340618,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.00030318943533329246
+          },
+          "steps": 89,
+          "wall_s": 1.6930745849967934,
+          "command_ms_p50_p95": [
+            3.414808976231143,
+            12.275287613738326
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.39195467828442,
+            "xy_mm": 0.16143348757631837,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.0003802850049458576
+          },
+          "steps": 89,
+          "wall_s": 1.6673889700032305,
+          "command_ms_p50_p95": [
+            3.726026974618435,
+            10.204440390225498
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 127.33910905558079,
+            "xy_mm": 8.563334977771227,
+            "z_mm": 7.238736259467748,
+            "angle_deg": 9.28832486420062
+          },
+          "steps": 89,
+          "wall_s": 1.6546132410003338,
+          "command_ms_p50_p95": [
+            3.2886459957808256,
+            10.65902199479751
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 126.27817346463455,
+            "xy_mm": 13.105459414472891,
+            "z_mm": 13.99323526393495,
+            "angle_deg": 0.0603231716389943
+          },
+          "steps": 89,
+          "wall_s": 1.6175565680023283,
+          "command_ms_p50_p95": [
+            3.515917982440442,
+            11.007619986776259
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.48177228654275,
+            "xy_mm": 0.07414855130538017,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.0004632837310600271
+          },
+          "steps": 89,
+          "wall_s": 1.5885562949988525,
+          "command_ms_p50_p95": [
+            3.0650050030089915,
+            10.213534586364403
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.21369876222526,
+            "xy_mm": 0.15467417194987879,
+            "z_mm": -0.0043720089698551234,
+            "angle_deg": 0.003997608909792063
+          },
+          "steps": 89,
+          "wall_s": 1.6861064360127784,
+          "command_ms_p50_p95": [
+            3.5660360008478165,
+            10.821834811940787
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 121.29177443522288,
+            "xy_mm": 0.09334124707740256,
+            "z_mm": -0.004372008969757979,
+            "angle_deg": 0.001003532386176166
+          },
+          "steps": 89,
+          "wall_s": 1.6143865860067308,
+          "command_ms_p50_p95": [
+            3.4866229980252683,
+            11.14687998779118
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 123.52263642831186,
+            "xy_mm": 0.1507186936586396,
+            "z_mm": -0.004372008969744101,
+            "angle_deg": 0.0015686896002195354
+          },
+          "steps": 89,
+          "wall_s": 1.5927674809936434,
+          "command_ms_p50_p95": [
+            3.198813006747514,
+            9.449952404247597
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "module_dock",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+          "spec": {
+            "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+            "x": 0.045,
+            "y": 0.045,
+            "base": 0.075,
+            "rim": 0.014,
+            "gap": 0.005,
+            "xy_tol": 0.005,
+            "angle_deg": 4
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.44648681493925,
+            "xy_mm": 0.7096358847786741,
+            "z_mm": -0.004372008969744101,
+            "angle_deg": 0.0009410041997538507
+          },
+          "steps": 89,
+          "wall_s": 1.4579767769901082,
+          "command_ms_p50_p95": [
+            2.778527996269986,
+            9.195070184068754
+          ]
+        }
+      ]
+    }
+  }
+}

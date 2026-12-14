@@ -1,0 +1,51 @@
+{
+  "archive": "A0912-Assembly.zip",
+  "bytes": 344629799,
+  "archive_sha256": "71971f72e6b728873dca66393b7dc1e70def697702968c7d71ed6501f7c88661",
+  "entries_verified": 306,
+  "identical_repack": true,
+  "environment": {
+    "system": "WSL2 Ubuntu 26.04",
+    "runtime": "Python 3.11.18",
+    "writer": "Python 3.12.16",
+    "mujoco": "4.0.1",
+    "lerobot": "0.7.1"
+  },
+  "tests_passed": 83,
+  "regenerated_data": {
+    "episodes": 96,
+    "frames": 43104,
+    "equal_fields": [
+      "timestamp",
+      "state",
+      "action",
+      "rgb"
+    ],
+    "matching_episode_provenance": true,
+    "matching_statistics": true,
+    "reference_manifest_sha256": "dd4882d4f62430f4a3e724b9deb544a8ab422271345638b505a730b0860d0ed5",
+    "regenerated_manifest_sha256": "9aaa0e288c55e044594e687eb9fbecc4cdb4015e14817c93115ea1ed22dc0044",
+    "different_file_bytes": [
+      "data/chunk-000/file-000.parquet",
+      "data/chunk-000/file-001.parquet",
+      "data/chunk-000/file-002.parquet",
+      "meta/fit.json",
+      "meta/stats.json",
+      "meta/verification.json"
+    ]
+  },
+  "retrained": {
+    "scope": "full",
+    "episodes": 96,
+    "frames": 43104,
+    "physics_runs": 228,
+    "checkpoint_sha256": "fe42205913da46a63cd07b80107192198d78c9f7537d0072716595fe0577e708",
+    "checkpoint_matches": true,
+    "same_verdicts": true,
+    "changed_verdicts": [],
+    "different_measurements": [],
+    "exact_match": true
+  },
+  "video_sha256": "a2efc03360540886c003a00779b0892729d89153ddf349f8af1699d32975fd7c",
+  "identical_video_rebuild": true
+}

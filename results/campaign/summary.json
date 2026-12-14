@@ -1,0 +1,237 @@
+{
+  "expert": {
+    "k": 60,
+    "n": 60,
+    "rate": 1.0,
+    "wilson95": [
+      0.939828,
+      1.0
+    ],
+    "failures": {}
+  },
+  "pocket": {
+    "k": 22,
+    "n": 60,
+    "rate": 0.36666666666666664,
+    "wilson95": [
+      0.256209,
+      0.49317
+    ],
+    "failures": {
+      "seat_miss": 37,
+      "unstable_or_not_clear": 1
+    }
+  },
+  "guided": {
+    "k": 58,
+    "n": 60,
+    "rate": 0.9666666666666667,
+    "wilson95": [
+      0.886362,
+      0.990811
+    ],
+    "failures": {
+      "ValueError: trajectory_disagreement": 2
+    }
+  },
+  "aligned": {
+    "k": 33,
+    "n": 40,
+    "rate": 0.825,
+    "wilson95": [
+      0.6805,
+      0.912546
+    ],
+    "failures": {
+      "seat_miss": 7
+    }
+  },
+  "validated": {
+    "k": 49,
+    "n": 60,
+    "rate": 0.8166666666666667,
+    "wilson95": [
+      0.700802,
+      0.894422
+    ],
+    "failures": {
+      "seat_miss": 11
+    }
+  },
+  "tags_table": {
+    "k": 57,
+    "n": 60,
+    "rate": 0.95,
+    "wilson95": [
+      0.862995,
+      0.98285
+    ],
+    "failures": {
+      "ValueError: trajectory_disagreement": 3
+    }
+  },
+  "tags_pair": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "wilson95": [
+      0.722467,
+      1.0
+    ],
+    "failures": {}
+  },
+  "pair_bc": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "wilson95": [
+      0.722467,
+      1.0
+    ],
+    "failures": {}
+  },
+  "pair_expert": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "wilson95": [
+      0.722467,
+      1.0
+    ],
+    "failures": {}
+  },
+  "pair_blind": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.277533
+    ],
+    "failures": {
+      "no_paired_lift": 10
+    }
+  },
+  "pair_pixel": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.277533
+    ],
+    "failures": {
+      "no_paired_lift": 10
+    }
+  },
+  "pair_buffered": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "wilson95": [
+      0.722467,
+      1.0
+    ],
+    "failures": {}
+  },
+  "live": {
+    "k": 6,
+    "n": 10,
+    "rate": 0.6,
+    "wilson95": [
+      0.312674,
+      0.83182
+    ],
+    "failures": {
+      "unstable_or_not_clear": 1,
+      "ValueError: live_chunk_rejected": 2,
+      "seat_miss": 1
+    }
+  },
+  "act": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "wilson95": [
+      0.722467,
+      1.0
+    ],
+    "failures": {}
+  },
+  "opendm": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.793451
+    ],
+    "failures": {
+      "no_grasp": 1
+    }
+  },
+  "language": {
+    "k": 30,
+    "n": 36,
+    "rate": 0.8333333333333334,
+    "wilson95": [
+      0.681092,
+      0.921296
+    ],
+    "failures": {
+      "ValueError: trajectory_disagreement": 6
+    }
+  },
+  "language_hold": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "wilson95": [
+      0.824121,
+      1.0
+    ],
+    "failures": {}
+  },
+  "language_tags": {
+    "k": 32,
+    "n": 36,
+    "rate": 0.8888888888888888,
+    "wilson95": [
+      0.746852,
+      0.955934
+    ],
+    "failures": {
+      "ValueError: trajectory_disagreement": 4
+    }
+  },
+  "language_tags_hold": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "wilson95": [
+      0.824121,
+      1.0
+    ],
+    "failures": {}
+  },
+  "video_0": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "wilson95": [
+      0.862024,
+      1.0
+    ],
+    "failures": {}
+  },
+  "video_8801": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "wilson95": [
+      0.862024,
+      1.0
+    ],
+    "failures": {}
+  }
+}

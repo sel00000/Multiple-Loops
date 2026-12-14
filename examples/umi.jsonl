@@ -1,0 +1,7 @@
+{"enable":false}
+{"enable":true,"tracked":true,"position_m":[0,0,0],"quaternion_xyzw":[0,0,0,1],"width_m":0.085}
+{"enable":true,"tracked":true,"position_m":[0,-0.01,-0.01],"quaternion_xyzw":[0,0,0,1],"width_m":0.08}
+{"enable":true,"tracked":true,"position_m":[0,-0.02,-0.02],"quaternion_xyzw":[0,0,0,1],"width_m":0.065}
+{"enable":true,"tracked":true,"position_m":[0,-0.03,-0.03],"quaternion_xyzw":[0,0,0,1],"width_m":0.05}
+{"enable":false}
+{"event":"stop"}

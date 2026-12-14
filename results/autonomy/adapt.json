@@ -1,0 +1,463 @@
+{
+  "parent": "9f4f685f12f2cfad819f170f139580528b65ecfd092dc37aa0956b00aad450e7",
+  "prompt": "센서 모듈을 장착해",
+  "key": "sensor_insert",
+  "promoted": true,
+  "train": [
+    {
+      "index": 31,
+      "handle_x": 0.009,
+      "gain": 0.0,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.009568140839839256,
+        -6.515291035563697e-05
+      ],
+      "trajectory": "063b4cda5a4b0bcaf52269f3fbb18b23978d7018a00ae54540be0cb5211a81f2"
+    },
+    {
+      "index": 32,
+      "handle_x": -0.009,
+      "gain": 0.0,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.009238748258505458,
+        -6.844603896857815e-05
+      ],
+      "trajectory": "10d0ea61d450d0b3deaa983568a5fd7062ac2b3f5fb9c3b3d1b7121ca0b8d386"
+    },
+    {
+      "index": 33,
+      "handle_x": 0.012,
+      "gain": 0.0,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.011531326169389011,
+        0.00015444144579299102
+      ],
+      "trajectory": "d86c97a3b41dc12343ae4809ead4d1c8893dccb66e78761cf2c21416ee5b9880"
+    },
+    {
+      "index": 34,
+      "handle_x": -0.012,
+      "gain": 0.0,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.011671136789496606,
+        -0.00037295356055760953
+      ],
+      "trajectory": "f683c8f5d2d91d524d862090c36640f15ac3e385901607cd21ec6ccf9c74ac23"
+    },
+    {
+      "index": 31,
+      "handle_x": 0.009,
+      "gain": -1.0,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.009568140839839256,
+        -6.515291035563697e-05
+      ],
+      "trajectory": "b6e2d509a13191d7abab4b687d740715ab8172732c36c1bece0fdbd538278a37"
+    },
+    {
+      "index": 32,
+      "handle_x": -0.009,
+      "gain": -1.0,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.009238748258505458,
+        -6.844603896857815e-05
+      ],
+      "trajectory": "9ad9eaf4a4c04546d4fe5e037014386a04395419c97a178e07933f19af5f3fc8"
+    },
+    {
+      "index": 33,
+      "handle_x": 0.012,
+      "gain": -1.0,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.011531326169389011,
+        0.00015444144579299102
+      ],
+      "trajectory": "96381b54683a70edbea11957cc6cbfaebd6222a2e2156c0de2bc3101098e90f9"
+    },
+    {
+      "index": 34,
+      "handle_x": -0.012,
+      "gain": -1.0,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.011671136789496606,
+        -0.00037295356055760953
+      ],
+      "trajectory": "5596912401cbc56ee6fdd49d5cbfdcb5579d1188d0bc948753f022bdfe8e0e97"
+    },
+    {
+      "index": 31,
+      "handle_x": 0.009,
+      "gain": -0.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.009568140839839256,
+        -6.515291035563697e-05
+      ],
+      "trajectory": "624a468b3539fd9426321f11553607d0a6ec1b7f1eccdf86ad706b3c14b8b0fe"
+    },
+    {
+      "index": 32,
+      "handle_x": -0.009,
+      "gain": -0.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.009238748258505458,
+        -6.844603896857815e-05
+      ],
+      "trajectory": "fd5a08588041ace6dbc92e08cae44d248ef6c28717d476c512e50e986b564239"
+    },
+    {
+      "index": 33,
+      "handle_x": 0.012,
+      "gain": -0.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.011531326169389011,
+        0.00015444144579299102
+      ],
+      "trajectory": "5bff400dcf4ca2ccf95a7d441ee848036a64dd60722cec56fccaf5447534b768"
+    },
+    {
+      "index": 34,
+      "handle_x": -0.012,
+      "gain": -0.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.011671136789496606,
+        -0.00037295356055760953
+      ],
+      "trajectory": "d68e2c829499f669047fd94837bdd7c62392a8fbf10203630f9b5bf3b51300bf"
+    },
+    {
+      "index": 31,
+      "handle_x": 0.009,
+      "gain": 0.5,
+      "split": "train",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        0.009568140839839256,
+        -6.515291035563697e-05
+      ],
+      "trajectory": "da8983c2cdf8c07501d8ef41f08b338c509b24b52a94be2f37b7b5674bf3670f"
+    },
+    {
+      "index": 32,
+      "handle_x": -0.009,
+      "gain": 0.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.009238748258505458,
+        -6.844603896857815e-05
+      ],
+      "trajectory": "cc7f5a50f32c646f26ab5d0036ca7019069ae32f6b83b74e10adb142acbc4b20"
+    },
+    {
+      "index": 33,
+      "handle_x": 0.012,
+      "gain": 0.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.011531326169389011,
+        0.00015444144579299102
+      ],
+      "trajectory": "49d30b15880a7d6389dad49538b9a3b25a41379fa139751763f516b15c577c63"
+    },
+    {
+      "index": 34,
+      "handle_x": -0.012,
+      "gain": 0.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.011671136789496606,
+        -0.00037295356055760953
+      ],
+      "trajectory": "00446b6f9dd4b45e8d672910e86611e0c456ce6a3a179a1492ee5c63773f52fc"
+    },
+    {
+      "index": 31,
+      "handle_x": 0.009,
+      "gain": 1.0,
+      "split": "train",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        0.009568140839839256,
+        -6.515291035563697e-05
+      ],
+      "trajectory": "2ebc7238523212f6f3d20315afcb2f36e902a8e58ea9983dbf3fda99ec115b9c"
+    },
+    {
+      "index": 32,
+      "handle_x": -0.009,
+      "gain": 1.0,
+      "split": "train",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        -0.009238748258505458,
+        -6.844603896857815e-05
+      ],
+      "trajectory": "f105d5b4e30b777f473255a9d63ad253ff6c1693489dc7017ada53b9db783db7"
+    },
+    {
+      "index": 33,
+      "handle_x": 0.012,
+      "gain": 1.0,
+      "split": "train",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        0.011531326169389011,
+        0.00015444144579299102
+      ],
+      "trajectory": "39fa50403f473fd5ad622ef766b1a568ebcbab53ec0d583b3d174d6518ffa609"
+    },
+    {
+      "index": 34,
+      "handle_x": -0.012,
+      "gain": 1.0,
+      "split": "train",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        -0.011671136789496606,
+        -0.00037295356055760953
+      ],
+      "trajectory": "dfaeb97837c17065241c1ee6a8c2cedbb62f8fbfa90351313fc974fd8f89b0cf"
+    },
+    {
+      "index": 31,
+      "handle_x": 0.009,
+      "gain": 1.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.009568140839839256,
+        -6.515291035563697e-05
+      ],
+      "trajectory": "63020c558099f08a849da8c1db3eac3fa85f599e099bf5f2062021abd085c1bd"
+    },
+    {
+      "index": 32,
+      "handle_x": -0.009,
+      "gain": 1.5,
+      "split": "train",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        -0.009238748258505458,
+        -6.844603896857815e-05
+      ],
+      "trajectory": "df242c66ac9cfdd06c8287cadf193cd8e7bf689156e5fe907ddbab7d1fc4d9f0"
+    },
+    {
+      "index": 33,
+      "handle_x": 0.012,
+      "gain": 1.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.011531326169389011,
+        0.00015444144579299102
+      ],
+      "trajectory": "2cca0a75bd350edba3ba74326120e5759b74ab509fd3a098e95ac5060ca3396f"
+    },
+    {
+      "index": 34,
+      "handle_x": -0.012,
+      "gain": 1.5,
+      "split": "train",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.011671136789496606,
+        -0.00037295356055760953
+      ],
+      "trajectory": "60f4b89457e3b78ce4d491333987d5ee9cb14fdc6c7e4949b13d0d594b1c72cc"
+    }
+  ],
+  "gain": 1.0,
+  "before": [
+    {
+      "index": 41,
+      "handle_x": 0.008,
+      "gain": 0.0,
+      "split": "val",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.007693162676935095,
+        -2.8553734651853846e-05
+      ],
+      "trajectory": "e2c58c82f5dd2fdee2a7b85e4d334aeb34440fe9ab9c639ced4ab6ece47b27bb"
+    },
+    {
+      "index": 42,
+      "handle_x": -0.008,
+      "gain": 0.0,
+      "split": "val",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.008166388424383886,
+        2.6345028903751455e-05
+      ],
+      "trajectory": "5a503fb2faeeec53e160a0147838e1b28f9400c3088521faf579d5c6c7447d8d"
+    },
+    {
+      "index": 43,
+      "handle_x": 0.011,
+      "gain": 0.0,
+      "split": "val",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        0.010652945952499215,
+        4.751701624283733e-06
+      ],
+      "trajectory": "dfd97f04ebc80a07a7bddbd940b921df7f4b989f25591ccfc9fd0ab8ab461fc1"
+    },
+    {
+      "index": 44,
+      "handle_x": -0.011,
+      "gain": 0.0,
+      "split": "val",
+      "success": false,
+      "reason": "seat_miss",
+      "steps": 107,
+      "measured_offset": [
+        -0.011071272761873807,
+        -0.00019325072339260174
+      ],
+      "trajectory": "b0cc52814e0884bee13fe919f4ba8e6db7ad8f7da538397c2c6bd94c511da388"
+    }
+  ],
+  "after": [
+    {
+      "index": 41,
+      "handle_x": 0.008,
+      "gain": 1.0,
+      "split": "val",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        0.007693162676935095,
+        -2.8553734651853846e-05
+      ],
+      "trajectory": "7c69e61706fd53048e012975f9b950ec62ba2e4cd1ef999721c3fe649656e7fb"
+    },
+    {
+      "index": 42,
+      "handle_x": -0.008,
+      "gain": 1.0,
+      "split": "val",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        -0.008166388424383886,
+        2.6345028903751455e-05
+      ],
+      "trajectory": "6879d0773f6111447d1bed003cd84fe64905f447740a326df867f7ea15f613c5"
+    },
+    {
+      "index": 43,
+      "handle_x": 0.011,
+      "gain": 1.0,
+      "split": "val",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        0.010652945952499215,
+        4.751701624283733e-06
+      ],
+      "trajectory": "06cbd297d35f67c0dd5b18ddca23ecf0fbe362b0f284df4aaba8466f4cdbc890"
+    },
+    {
+      "index": 44,
+      "handle_x": -0.011,
+      "gain": 1.0,
+      "split": "val",
+      "success": true,
+      "reason": "success",
+      "steps": 107,
+      "measured_offset": [
+        -0.011071272761873807,
+        -0.00019325072339260174
+      ],
+      "trajectory": "e81cc872abc8c7201fa58b11a41b64abf216b37213bf87a16cf77ea66274502b"
+    }
+  ],
+  "sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+  "reason": "approved"
+}

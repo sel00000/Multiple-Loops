@@ -1,0 +1,408 @@
+<mujoco model="Doosan A0912 + Robotiq 2F-85">
+  <compiler angle="radian" autolimits="true" meshdir="." />
+  <option cone="elliptic" impratio="10" timestep=".0005" integrator="implicitfast" gravity="0.0 0.0 -9.81" />
+  <asset>
+    <material name="silicone" rgba="0.1882 0.1882 0.1882 1" />
+    <material name="gray" rgba="0.4627 0.4627 0.4627 1" />
+    <material name="black" rgba="0.149 0.149 0.149 1" />
+    <mesh class="2f85" file="mujoco_menagerie/robotiq_2f85/assets/base_mount.stl" />
+    <mesh class="2f85" file="mujoco_menagerie/robotiq_2f85/assets/base.stl" />
+    <mesh class="2f85" file="mujoco_menagerie/robotiq_2f85/assets/driver.stl" />
+    <mesh class="2f85" file="mujoco_menagerie/robotiq_2f85/assets/coupler.stl" />
+    <mesh class="2f85" file="mujoco_menagerie/robotiq_2f85/assets/follower.stl" />
+    <mesh class="2f85" file="mujoco_menagerie/robotiq_2f85/assets/pad.stl" />
+    <mesh class="2f85" file="mujoco_menagerie/robotiq_2f85/assets/silicone_pad.stl" />
+    <mesh class="2f85" file="mujoco_menagerie/robotiq_2f85/assets/spring_link.stl" />
+    <mesh name="A0912_0_0" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_0_0.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_1_0" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_0.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_1_1" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_1.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_1_2" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_2.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_2_0" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_0.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_2_1" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_1.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_2_2" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_2.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_3_0" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_3_0.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_3_1" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_3_1.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_4_0" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_4_0.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_4_1" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_4_1.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_5_0" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_5_0.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_5_1" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_5_1.stl" scale="0.001 0.001 0.001" />
+    <mesh name="A0912_6_0" content_type="model/stl" file="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_6_0.stl" scale="0.001 0.001 0.001" />
+    <material name="blue" rgba="0.227 0.251 0.31 1" />
+    <material name="metal" rgba="0.65 0.65 0.65 1" />
+    <material name="sky_blue" rgba="0.016 0.933 0.992 1.0" />
+    <mesh name="oresat_board" file="oresat_1u/board.stl" scale=".001 .001 .001" inertia="shell" />
+  </asset>
+  <default>
+    <default class="2f85">
+      <mesh scale="0.001 0.001 0.001" />
+      <general biastype="affine" />
+      <joint axis="1 0 0" />
+      <default class="driver">
+        <joint range="0 0.8" armature="0.005" damping="0.1" solimplimit="0.95 0.99 0.001" solreflimit="0.005 1" />
+      </default>
+      <default class="follower">
+        <joint range="-0.872664 0.872664" armature="0.001" pos="0 -0.018 0.0065" solimplimit="0.95 0.99 0.001" solreflimit="0.005 1" />
+      </default>
+      <default class="spring_link">
+        <joint range="-0.29670597283 0.8" armature="0.001" stiffness="0.05" springref="2.62" damping="0.00125" />
+      </default>
+      <default class="coupler">
+        <joint range="-1.57 0" armature="0.001" solimplimit="0.95 0.99 0.001" solreflimit="0.005 1" />
+      </default>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom type="mesh" group="3" />
+        <default class="pad_box1">
+          <geom mass="0" type="box" pos="0 -0.0026 0.028125" size="0.011 0.004 0.009375" friction="0.7" solimp="0.95 0.99 0.001" solref="0.004 1" priority="1" rgba="0.55 0.55 0.55 1" />
+        </default>
+        <default class="pad_box2">
+          <geom mass="0" type="box" pos="0 -0.0026 0.009375" size="0.011 0.004 0.009375" friction="0.6" solimp="0.95 0.99 0.001" solref="0.004 1" priority="1" rgba="0.45 0.45 0.45 1" />
+        </default>
+      </default>
+    </default>
+  </default>
+  <worldbody>
+    <geom pos="1.90582e-20 2.71051e-18 -3.1225e-16" quat="1 0 0 0" type="mesh" mesh="A0912_0_0" group="1" density="0" material="metal" />
+    <body name="link_1" pos="0 0 0.195" gravcomp="1">
+      <inertial pos="4.4e-05 0.029982 -0.01112" quat="0.616973 0.786523 0.0212896 -0.0165244" mass="7.863" diaginertia="0.0458411 0.0451317 0.0321783" />
+      <joint name="joint_1" range="-6.2832 6.2832" actuatorfrcrange="-411 411" damping="260" />
+      <geom pos="6.35275e-21 -2.498e-16 2.11758e-22" quat="1 0 0 0" type="mesh" mesh="A0912_1_0" group="1" density="0" material="metal" />
+      <geom type="mesh" mesh="A0912_1_1" group="1" density="0" material="blue" />
+      <geom pos="3.15943e-19 9.71445e-17 -9.02056e-16" quat="1 0 0 0" type="mesh" mesh="A0912_1_2" group="1" density="0" material="sky_blue" />
+      <body name="link_2" pos="0 0.039 0" quat="0.499898 -0.500102 -0.5 -0.5" gravcomp="1">
+        <inertial pos="0.19748 0.001426 0.13191" quat="0.494865 0.500903 0.49028 0.513644" mass="10.985" diaginertia="0.676461 0.67447 0.0442288" />
+        <joint name="joint_2" range="-6.2832 6.2832" actuatorfrcrange="-411 411" damping="330" />
+        <geom pos="-2.60209e-17 1.14349e-20 -5.55112e-16" quat="1 0 0 0" type="mesh" mesh="A0912_2_0" group="1" density="0" material="blue" />
+        <geom pos="-2.16493e-15 8.89046e-18 -1.13798e-15" quat="1 0 0 0" type="mesh" mesh="A0912_2_1" group="1" density="0" material="blue" />
+        <geom pos="-1.9984e-15 5.0822e-21 -5.55112e-16" quat="1 0 0 0" type="mesh" mesh="A0912_2_2" group="1" density="0" material="blue" />
+        <body name="link_3" pos="0.56 0 0" quat="0.707035 0 0 0.707179" gravcomp="1">
+          <inertial pos="8.5e-05 -0.002513 0.032058" quat="0.99956 -0.0295295 -0.00177704 -0.00235181" mass="2.881" diaginertia="0.0127561 0.0114277 0.00805338" />
+          <joint name="joint_3" range="-2.7925 2.7925" actuatorfrcrange="-194 194" damping="220" />
+          <geom pos="6.26804e-20 -1.74701e-21 -4.71845e-16" quat="1 0 0 0" type="mesh" mesh="A0912_3_0" group="1" density="0" material="metal" />
+          <geom quat="1 0 0 0" type="mesh" mesh="A0912_3_1" group="1" density="0" material="blue" />
+          <body name="link_4" pos="0 -0.516 0" quat="0.707035 0.707179 0 0" gravcomp="1">
+            <inertial pos="-9.6e-05 0.085314 -0.13975" quat="0.991273 -0.131746 0.000466759 0.00453423" mass="3.273" diaginertia="0.12246 0.120645 0.00961083" />
+            <joint name="joint_4" range="-6.2832 6.2832" actuatorfrcrange="-50 50" damping="95" />
+            <geom type="mesh" mesh="A0912_4_0" group="1" density="0" material="blue" />
+            <geom pos="-5.29396e-22 -4.71845e-16 1.04083e-17" quat="1 0 0 0" type="mesh" mesh="A0912_4_1" group="1" density="0" material="blue" />
+            <body name="link_5" quat="0.707035 -0.707179 0 0" gravcomp="1">
+              <inertial pos="0.000109 -0.003286 0.01477" quat="0.694836 0.719167 -0.00102984 0.000469357" mass="2.141" diaginertia="0.013145 0.00904965 0.00730513" />
+              <joint name="joint_5" range="-6.2832 6.2832" actuatorfrcrange="-50 50" damping="90" />
+              <geom pos="2.58345e-20 -5.29396e-21 -4.57967e-16" quat="1 0 0 0" type="mesh" mesh="A0912_5_0" group="1" density="0" material="metal" />
+              <geom quat="1 0 0 0" type="mesh" mesh="A0912_5_1" group="1" density="0" material="blue" />
+              <body name="link_6" pos="0 -0.124 0" quat="0.707035 0.707179 0 0" gravcomp="1">
+                <inertial pos="-1.9e-05 -6e-06 -0.05227" quat="0.709629 0.704572 -0.000202804 0.00211458" mass="0.784" diaginertia="0.00674032 0.00596965 0.00480143" />
+                <joint name="joint_6" range="-6.2832 6.2832" actuatorfrcrange="-50 50" damping="85" />
+                <geom pos="4.65868e-21 -7.72494e-19 3.05311e-16" quat="1 0 0 0" type="mesh" mesh="A0912_6_0" group="1" density="0" material="metal" />
+                <body name="base_mount" pos="0 0 0.007" childclass="2f85" gravcomp="1">
+                  <geom class="visual" mesh="base_mount" material="black" />
+                  <geom class="collision" mesh="base_mount" />
+                  <body name="base" pos="0 0 0.0038" quat="1 0 0 -1" gravcomp="1">
+                    <inertial mass="0.777441" pos="0 -2.70394e-05 0.0354675" quat="1 -0.00152849 0 0" diaginertia="0.000260285 0.000225381 0.000152708" />
+                    <geom class="visual" mesh="base" material="black" />
+                    <geom class="collision" mesh="base" />
+                    <site name="pinch" pos="0 0 0.145" type="sphere" group="5" rgba="0.9 0.9 0.9 1" size="0.005" />
+                    <body name="right_driver" pos="0 0.0306011 0.054904" gravcomp="1">
+                      <inertial mass="0.00899563" pos="2.96931e-12 0.0177547 0.00107314" quat="0.681301 0.732003 0 0" diaginertia="1.72352e-06 1.60906e-06 3.22006e-07" />
+                      <joint name="right_driver_joint" class="driver" />
+                      <geom class="visual" mesh="driver" material="gray" />
+                      <geom class="collision" mesh="driver" />
+                      <body name="right_coupler" pos="0 0.0315 -0.0041" gravcomp="1">
+                        <inertial mass="0.0140974" pos="0 0.00301209 0.0232175" quat="0.705636 -0.0455904 0.0455904 0.705636" diaginertia="4.16206e-06 3.52216e-06 8.88131e-07" />
+                        <joint name="right_coupler_joint" class="coupler" />
+                        <geom class="visual" mesh="coupler" material="black" />
+                        <geom class="collision" mesh="coupler" />
+                      </body>
+                    </body>
+                    <body name="right_spring_link" pos="0 0.0132 0.0609" gravcomp="1">
+                      <inertial mass="0.0221642" pos="-8.65005e-09 0.0181624 0.0212658" quat="0.663403 -0.244737 0.244737 0.663403" diaginertia="8.96853e-06 6.71733e-06 2.63931e-06" />
+                      <joint name="right_spring_link_joint" class="spring_link" />
+                      <geom class="visual" mesh="spring_link" material="black" />
+                      <geom class="collision" mesh="spring_link" />
+                      <body name="right_follower" pos="0 0.055 0.0375" gravcomp="1">
+                        <inertial mass="0.0125222" pos="0 -0.011046 0.0124786" quat="1 0.1664 0 0" diaginertia="2.67415e-06 2.4559e-06 6.02031e-07" />
+                        <joint name="right_follower_joint" class="follower" />
+                        <geom class="visual" mesh="follower" material="black" />
+                        <geom class="collision" mesh="follower" />
+                        <body name="right_pad" pos="0 -0.0189 0.01352" gravcomp="1">
+                          <geom class="pad_box1" name="right_pad1" group="4" />
+                          <geom class="pad_box2" name="right_pad2" group="4" />
+                          <inertial mass="0.0035" pos="0 -0.0025 0.0185" quat="0.707107 0 0 0.707107" diaginertia="4.73958e-07 3.64583e-07 1.23958e-07" />
+                          <geom class="visual" mesh="pad" />
+                          <body name="right_silicone_pad" gravcomp="1">
+                            <geom class="visual" mesh="silicone_pad" material="black" />
+                          </body>
+                          <geom type="box" pos="0 0 -0.02" size="0.009 0.008 0.02" rgba=".13 .24 .42 1" solref=".004 1" group="4" contype="0" conaffinity="0" mass="0" />
+                        </body>
+                      </body>
+                    </body>
+                    <body name="left_driver" pos="0 -0.0306011 0.054904" quat="0 0 0 1" gravcomp="1">
+                      <inertial mass="0.00899563" pos="0 0.0177547 0.00107314" quat="0.681301 0.732003 0 0" diaginertia="1.72352e-06 1.60906e-06 3.22006e-07" />
+                      <joint name="left_driver_joint" class="driver" />
+                      <geom class="visual" mesh="driver" material="gray" />
+                      <geom class="collision" mesh="driver" />
+                      <body name="left_coupler" pos="0 0.0315 -0.0041" gravcomp="1">
+                        <inertial mass="0.0140974" pos="0 0.00301209 0.0232175" quat="0.705636 -0.0455904 0.0455904 0.705636" diaginertia="4.16206e-06 3.52216e-06 8.88131e-07" />
+                        <joint name="left_coupler_joint" class="coupler" />
+                        <geom class="visual" mesh="coupler" material="black" />
+                        <geom class="collision" mesh="coupler" />
+                      </body>
+                    </body>
+                    <body name="left_spring_link" pos="0 -0.0132 0.0609" quat="0 0 0 1" gravcomp="1">
+                      <inertial mass="0.0221642" pos="-8.65005e-09 0.0181624 0.0212658" quat="0.663403 -0.244737 0.244737 0.663403" diaginertia="8.96853e-06 6.71733e-06 2.63931e-06" />
+                      <joint name="left_spring_link_joint" class="spring_link" />
+                      <geom class="visual" mesh="spring_link" material="black" />
+                      <geom class="collision" mesh="spring_link" />
+                      <body name="left_follower" pos="0 0.055 0.0375" gravcomp="1">
+                        <inertial mass="0.0125222" pos="0 -0.011046 0.0124786" quat="1 0.1664 0 0" diaginertia="2.67415e-06 2.4559e-06 6.02031e-07" />
+                        <joint name="left_follower_joint" class="follower" />
+                        <geom class="visual" mesh="follower" material="black" />
+                        <geom class="collision" mesh="follower" />
+                        <body name="left_pad" pos="0 -0.0189 0.01352" gravcomp="1">
+                          <geom class="pad_box1" name="left_pad1" group="4" />
+                          <geom class="pad_box2" name="left_pad2" group="4" />
+                          <inertial mass="0.0035" pos="0 -0.0025 0.0185" quat="1 0 0 1" diaginertia="4.73958e-07 3.64583e-07 1.23958e-07" />
+                          <geom class="visual" mesh="pad" />
+                          <body name="left_silicone_pad" gravcomp="1">
+                            <geom class="visual" mesh="silicone_pad" material="black" />
+                          </body>
+                          <geom type="box" pos="0 0 -0.02" size="0.009 0.008 0.02" rgba=".13 .24 .42 1" solref=".004 1" group="4" contype="0" conaffinity="0" mass="0" />
+                        </body>
+                      </body>
+                    </body>
+                    <geom type="capsule" size=".033" fromto="0 0 0 0 0 .064" group="4" rgba=".18 .24 .3 1" contype="0" conaffinity="0" mass="0" />
+                  </body>
+                </body>
+              </body>
+              <geom type="capsule" size=".045" fromto="0 0 0 0 -.124 0" group="4" rgba=".18 .24 .3 1" contype="0" conaffinity="0" mass="0" />
+            </body>
+          </body>
+          <geom type="capsule" size=".05" fromto="0 0 0 0 -.516 0" group="4" rgba=".18 .24 .3 1" contype="0" conaffinity="0" mass="0" />
+        </body>
+        <geom type="capsule" size=".057" fromto="0 0 0 .56 0 0" group="4" rgba=".18 .24 .3 1" contype="0" conaffinity="0" mass="0" />
+      </body>
+    </body>
+    <frame pos="0 0 0.45" />
+    <light pos=".6 0 1" dir="0 0 -1" castshadow="false" />
+    <camera name="overhead" pos=".95 0 .87" xyaxes="0 1 0 -.75 0 .35" fovy="36" />
+    <geom type="box" pos="0.42 0 -0.03" size="0.65 0.56 0.03" rgba=".17 .20 .23 1" solref=".004 1" name="worktop" />
+    <geom type="box" pos="-0.14 -0.47 -0.4" size="0.035 0.035 0.34" rgba=".28 .32 .37 1" solref=".004 1" />
+    <geom type="box" pos="-0.14 0.47 -0.4" size="0.035 0.035 0.34" rgba=".28 .32 .37 1" solref=".004 1" />
+    <geom type="box" pos="0.98 -0.47 -0.4" size="0.035 0.035 0.34" rgba=".28 .32 .37 1" solref=".004 1" />
+    <geom type="box" pos="0.98 0.47 -0.4" size="0.035 0.035 0.34" rgba=".28 .32 .37 1" solref=".004 1" />
+    <geom type="plane" pos="0 0 -.74" size="2 2 .05" rgba=".10 .125 .145 1" />
+    <body name="A" mocap="true" pos="0.6416290300491259 -0.12262496488153032 0.12">
+      <geom type="box" pos="0 0 -0.005" size="0.091 0.091 0.005" rgba=".50 .58 .63 1" solref=".004 1" name="A_deck" />
+      <geom type="box" pos="0 0 -0.062" size="0.08 0.08 0.051" rgba=".13 .24 .42 1" solref=".004 1" />
+      <geom type="box" pos="-0.084 -0.084 -0.065" size="0.006 0.006 0.055" rgba=".50 .58 .63 1" solref=".004 1" />
+      <geom type="box" pos="-0.084 0.084 -0.065" size="0.006 0.006 0.055" rgba=".50 .58 .63 1" solref=".004 1" />
+      <geom type="box" pos="0.084 -0.084 -0.065" size="0.006 0.006 0.055" rgba=".50 .58 .63 1" solref=".004 1" />
+      <geom type="box" pos="0.084 0.084 -0.065" size="0.006 0.006 0.055" rgba=".50 .58 .63 1" solref=".004 1" />
+      <geom type="box" pos="0.069 0 0.0003" size="0.01 0.019 0.0003" rgba=".92 .015 .01 1" solref=".004 1" contype="0" conaffinity="0" mass="0" />
+    </body>
+    <body name="B" mocap="true" pos="0.5600099099937724 0.14071997119984753 0.12">
+      <geom type="box" pos="0 0 -0.005" size="0.091 0.091 0.005" rgba=".50 .58 .63 1" solref=".004 1" name="B_deck" />
+      <geom type="box" pos="0 0 -0.062" size="0.08 0.08 0.051" rgba=".13 .24 .42 1" solref=".004 1" />
+      <geom type="box" pos="-0.084 -0.084 -0.065" size="0.006 0.006 0.055" rgba=".50 .58 .63 1" solref=".004 1" />
+      <geom type="box" pos="-0.084 0.084 -0.065" size="0.006 0.006 0.055" rgba=".50 .58 .63 1" solref=".004 1" />
+      <geom type="box" pos="0.084 -0.084 -0.065" size="0.006 0.006 0.055" rgba=".50 .58 .63 1" solref=".004 1" />
+      <geom type="box" pos="0.084 0.084 -0.065" size="0.006 0.006 0.055" rgba=".50 .58 .63 1" solref=".004 1" />
+      <geom type="box" pos="0.069 0 0.0003" size="0.01 0.019 0.0003" rgba=".01 .85 .01 1" solref=".004 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.0495 0 0.003" size="0.004 0.062000000000000006 0.003" rgba=".9 .54 .08 1" solref=".004 1" />
+      <geom type="box" pos="0 -0.05800000000000001 0.003" size="0.0455 0.004 0.003" rgba=".9 .54 .08 1" solref=".004 1" />
+      <geom type="box" pos="0.0495 0 0.003" size="0.004 0.062000000000000006 0.003" rgba=".9 .54 .08 1" solref=".004 1" />
+      <geom type="box" pos="0 0.05800000000000001 0.003" size="0.0455 0.004 0.003" rgba=".9 .54 .08 1" solref=".004 1" />
+    </body>
+    <body name="payload" pos=".6 -.145 .12">
+      <freejoint name="payload_free" />
+      <geom type="mesh" mesh="oresat_board" rgba=".035 .18 .14 1" contype="0" conaffinity="0" mass="0" pos="0.0 0.0 0.000823" />
+      <geom type="box" pos="0.0 0.0 0.000823" size="0.0415 0.05 0.000823" rgba="0 0 0 0" solref=".003 1" mass=".025" name="pcb_contact" />
+      <geom type="box" pos="0.0 -0.029 0.001846" size="0.03475 0.02 0.0002" rgba=".055 .098 .25 1" solref=".003 1" mass=".005" />
+      <geom type="box" pos="-0.033 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.032 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.031 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.03 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.029 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.028 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.027 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.026 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.025 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.024 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.023 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.022 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.021 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.02 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.019 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.018 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.017 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.016 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.015 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.014 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.013 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.012 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.011 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.01 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.009 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.008 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.007 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.006 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.005 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.004 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.003 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.002 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.001 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.0 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.001 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.002 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.003 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.004 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.005 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.006 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.007 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.008 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.009 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.01 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.011 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.012 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.013 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.014 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.015 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.016 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.017 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.018 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.019 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.02 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.021 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.022 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.023 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.024 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.025 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.026 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.027 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.028 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.029 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.03 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.031 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.032 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.033 -0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.02275 -0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.02175 -0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.0042 -0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.0005 -0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.012 -0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.012 -0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.0 0.029 0.001846" size="0.03475 0.02 0.0002" rgba=".055 .098 .25 1" solref=".003 1" mass=".005" />
+      <geom type="box" pos="-0.033 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.032 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.031 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.03 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.029 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.028 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.027 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.026 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.025 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.024 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.023 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.022 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.021 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.02 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.019 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.018 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.017 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.016 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.015 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.014 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.013 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.012 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.011 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.01 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.009 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.008 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.007 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.006 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.005 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.004 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.003 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.002 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.001 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.0 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.001 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.002 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.003 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.004 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.005 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.006 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.007 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.008 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.009 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.01 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.011 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.012 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.013 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.014 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.015 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.016 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.017 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.018 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.019 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.02 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.021 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.022 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.023 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.024 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.025 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.026 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.027 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.028 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.029 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.03 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.031 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.032 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.033 0.029 0.002051" size="3.25e-05 0.01985 5e-06" rgba=".36 .43 .57 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.02275 0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.02175 0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.0042 0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.0005 0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.012 0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.012 0.00625 0.001706" size="0.0005 0.00275 6e-05" rgba=".88 .65 .29 1" solref=".003 1" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0 0 0.026646000000000003" size="0.017 0.016 0.025" rgba=".91 .4 .09 1" solref=".004 1" name="handle" mass=".025" friction="1 .005 .0001" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="base" body2="left_driver" />
+    <exclude body1="base" body2="right_driver" />
+    <exclude body1="base" body2="left_spring_link" />
+    <exclude body1="base" body2="right_spring_link" />
+    <exclude body1="right_coupler" body2="right_follower" />
+    <exclude body1="left_coupler" body2="left_follower" />
+  </contact>
+  <tendon>
+    <fixed name="split">
+      <joint joint="right_driver_joint" coef="0.5" />
+      <joint joint="left_driver_joint" coef="0.5" />
+    </fixed>
+  </tendon>
+  <equality>
+    <connect anchor="0 0 0" body1="right_follower" body2="right_coupler" solimp="0.95 0.99 0.001" solref="0.005 1" />
+    <connect anchor="0 0 0" body1="left_follower" body2="left_coupler" solimp="0.95 0.99 0.001" solref="0.005 1" />
+    <joint joint1="right_driver_joint" joint2="left_driver_joint" polycoef="0 1 0 0 0" solimp="0.95 0.99 0.001" solref="0.005 1" />
+  </equality>
+  <actuator>
+    <position name="joint_1" joint="joint_1" kp="6000" ctrlrange="-6.2832 6.2832" />
+    <position name="joint_2" joint="joint_2" kp="6000" ctrlrange="-6.2832 6.2832" />
+    <position name="joint_3" joint="joint_3" kp="4500" ctrlrange="-2.7925 2.7925" />
+    <position name="joint_4" joint="joint_4" kp="3000" ctrlrange="-6.2832 6.2832" />
+    <position name="joint_5" joint="joint_5" kp="3000" ctrlrange="-6.2832 6.2832" />
+    <position name="joint_6" joint="joint_6" kp="3000" ctrlrange="-6.2832 6.2832" />
+    <general class="2f85" name="fingers_actuator" tendon="split" forcerange="-5 5" ctrlrange="0 255" gainprm="0.3137255 0 0" biasprm="0 -100 -10" />
+  </actuator>
+  <visual>
+    <quality offsamples="0" />
+    <map znear=".01" zfar="4" />
+  </visual>
+  <keyframe>
+    <key name="ready" qpos="-0.06503897641787183 0.165111320729773 1.59574363976644 0.00041513869965213626 1.3805341959521678 1.5054748406793435 0.002243805548850753 0.0001466735099970487 0.0025246740892859833 -0.002809334548051 0.002243805556603273 0.0001466735344755529 0.0025246742592521143 -0.0028093345991041605 0.6416290300494933 -0.12262496488203553 0.1199966526482721 1.0 2.928544837336009e-14 -3.9671516923957095e-13 4.581670421801441e-16" ctrl="-0.0650389753917 0.1651112958728485 1.5957436154207765 0.0004151391832267888 1.3805341959678403 1.5054748406781684 0.0" qvel="2.712630402085963e-08 -2.456130805412224e-07 -2.3178498595985705e-07 1.792353959179276e-08 5.5472190705169444e-11 -5.3917518057546175e-11 0.0035894716243078575 -1.8922552221449338e-06 0.0035701800883436263 -0.003403375373665827 0.003589471566372844 -1.8924396200012274e-06 0.0035701789552085032 -0.003403375717825835 7.98371864864137e-12 6.766337146501514e-13 -2.9778058608043783e-15 5.197892690375209e-12 -7.945789382447915e-11 2.464016686590466e-13" />
+  </keyframe>
+</mujoco>

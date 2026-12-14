@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="28" viewBox="0 0 90 28" role="img" aria-label="Tasks · 26">
+  <title>Tasks · 26</title>
+  <rect width="90" height="28" rx="6" fill="#6243A8"/>
+  <path fill="#102940" d="M6 0H54V28H6Q0 28 0 22V6Q0 0 6 0"/>
+  <g fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="27.0" y="18.5">Tasks</text>
+    <text x="72.0" y="18.5" font-weight="bold">26</text>
+  </g>
+</svg>

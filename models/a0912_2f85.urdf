@@ -1,0 +1,642 @@
+<robot name="a0912_2f85">
+  <link name="base_link">
+    <inertial>
+      <mass value="3.635" />
+      <origin xyz="4e-06   -0.001016     0.08181" />
+      <inertia ixx="0.02216" ixy="5.8001e-06" ixz="6.1941e-06" iyy="0.024835" iyz="-5.3034e-05" izz="0.021063" />
+    </inertial>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_0_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_0_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="base" />
+  <joint name="base_link-base" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0.450" />
+    <parent link="base_link" />
+    <child link="base" />
+  </joint>
+  <joint name="joint_1" type="revolute">
+    <parent link="base_link" />
+    <child link="link_1" />
+    <origin rpy="0 0 0" xyz="0 0 0.195" />
+    <axis xyz="0 0 1" />
+    <limit effort="411" lower="-6.2832" upper="6.2832" velocity="3.1416" />
+    <dynamics friction="0" />
+  </joint>
+  <link name="link_1">
+    <inertial>
+      <mass value="7.863" />
+      <origin xyz="4.4e-05    0.029982    -0.01112" />
+      <inertia ixx="0.045839" ixy="1.2759e-05" ixz="-3.6168e-05" iyy="0.032913" iyz="-0.0029965" izz="0.044399" />
+    </inertial>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_1_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1" />
+    <child link="link_2" />
+    <origin rpy="0 -1.571 -1.571" xyz="0 0.039 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="411" lower="-6.2832" upper="6.2832" velocity="3.1416" />
+    <dynamics friction="0" />
+  </joint>
+  <link name="link_2">
+    <inertial>
+      <mass value="10.985" />
+      <origin xyz="0.19748    0.001426     0.13191" />
+      <inertia ixx="0.04446" ixy="-0.0049948" ixz="-0.010992" iyy="0.67642" iyz="-2.8483e-05" izz="0.67428" />
+    </inertial>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_2_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2" />
+    <child link="link_3" />
+    <origin rpy="0 0 1.571" xyz="0.56 0 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="194" lower="-2.7925" upper="2.7925" velocity="3.1416" />
+    <dynamics friction="0" />
+  </joint>
+  <link name="link_3">
+    <inertial>
+      <mass value="2.881" />
+      <origin xyz="8.5e-05   -0.002513    0.032058" />
+      <inertia ixx="0.012756" ixy="-5.4257e-06" ixz="1.6402e-05" iyy="0.011416" iyz="-0.0001989" izz="0.0080652" />
+    </inertial>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_3_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_3_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_3_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_3_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="joint_4" type="revolute">
+    <parent link="link_3" />
+    <child link="link_4" />
+    <origin rpy="1.571 0 0" xyz="0 -0.516 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="50" lower="-6.2832" upper="6.2832" velocity="6.2832" />
+    <dynamics friction="0" />
+  </joint>
+  <link name="link_4">
+    <inertial>
+      <mass value="3.273" />
+      <origin xyz="-9.6e-05    0.085314    -0.13975" />
+      <inertia ixx="0.12246" ixy="2.3905e-05" ixz="2.5022e-05" iyy="0.11307" iyz="-0.027995" izz="0.017186" />
+    </inertial>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_4_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_4_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_4_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_4_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="joint_5" type="revolute">
+    <parent link="link_4" />
+    <child link="link_5" />
+    <origin rpy="-1.571 0 0" xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="50" lower="-6.2832" upper="6.2832" velocity="6.2832" />
+    <dynamics friction="0" />
+  </joint>
+  <link name="link_5">
+    <inertial>
+      <mass value="2.141" />
+      <origin xyz="0.000109   -0.003286     0.01477" />
+      <inertia ixx="0.013145" ixy="-4.7132e-06" ixz="8.5804e-06" iyy="0.0073072" iyz="-5.999e-05" izz="0.0090476" />
+    </inertial>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_5_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_5_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_5_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_5_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="joint_6" type="revolute">
+    <parent link="link_5" />
+    <child link="link_6" />
+    <origin rpy="1.571 0 0" xyz="0 -0.124 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="50" lower="-6.2832" upper="6.2832" velocity="6.2832" />
+    <dynamics friction="0" />
+  </joint>
+  <link name="link_6">
+    <inertial>
+      <mass value="0.784" />
+      <origin xyz="-1.9e-05      -6e-06    -0.05227" />
+      <inertia ixx="0.0067403" ixy="5.2373e-06" ixz="2.4957e-06" iyy="0.0048015" iyz="8.3671e-06" izz="0.0059696" />
+    </inertial>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_6_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="doosan-robot2/dsr_description2/mujoco_models/a0912/assets/A0912_6_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <mujoco>
+    <compiler strippath="false" discardvisual="true" />
+  </mujoco>
+  <!--Gripper mimic, effort and rate are visualization approximations. Use MJCF for physics.-->
+  <link name="robotiq_base_mount">
+    <inertial>
+      <origin xyz="-0.000360583595821 8.53627480094e-05 -5.91991414505e-05" rpy="0.0107147554684 -1.56795047694 3.13235703675" />
+      <mass value="0.15000285516377976" />
+      <inertia ixx="0.00010234548905162206" iyy="5.359968718530964e-05" izz="5.217176310506683e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/base_mount.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/base_mount.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="robotiq_base_mount_fixed" type="fixed">
+    <parent link="link_6" />
+    <child link="robotiq_base_mount" />
+    <origin xyz="0 0 0.007" rpy="0 0 0" />
+  </joint>
+  <link name="robotiq_base">
+    <inertial>
+      <origin xyz="0 -2.70394e-05 0.0354675" rpy="-0.00305697761935 0 0" />
+      <mass value="0.777441" />
+      <inertia ixx="0.000260285" iyy="0.000225381" izz="0.000152708" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/base.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/base.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="robotiq_base_fixed" type="fixed">
+    <parent link="robotiq_base_mount" />
+    <child link="robotiq_base" />
+    <origin xyz="0 0 0.0038" rpy="0 0 -1.57079632679" />
+  </joint>
+  <link name="robotiq_right_driver">
+    <inertial>
+      <origin xyz="2.96931e-12 0.0177547 0.00107314" rpy="1.64251517228 0 0" />
+      <mass value="0.00899563" />
+      <inertia ixx="1.72352e-06" iyy="1.60906e-06" izz="3.22006e-07" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/driver.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/driver.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="right_driver_joint" type="revolute">
+    <parent link="robotiq_base" />
+    <child link="robotiq_right_driver" />
+    <origin xyz="0 0.0306011 0.054904" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0.0" upper="0.8" effort="5" velocity="2" />
+  </joint>
+  <link name="robotiq_right_coupler">
+    <inertial>
+      <origin xyz="0 0.00301209 0.0232175" rpy="0 0.129038547242 1.57079632679" />
+      <mass value="0.0140974" />
+      <inertia ixx="4.16206e-06" iyy="3.52216e-06" izz="8.88131e-07" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/coupler.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/coupler.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="right_coupler_joint" type="revolute">
+    <parent link="robotiq_right_driver" />
+    <child link="robotiq_right_coupler" />
+    <origin xyz="0 0.0315 -0.0041" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.57" upper="0.0" effort="0" velocity="2" />
+    <mimic joint="right_driver_joint" multiplier="0" offset="0" />
+  </joint>
+  <link name="robotiq_right_spring_link">
+    <inertial>
+      <origin xyz="-8.65005e-09 0.0181624 0.0212658" rpy="0 0.706844315123 1.57079632679" />
+      <mass value="0.0221642" />
+      <inertia ixx="8.96853e-06" iyy="6.71733e-06" izz="2.63931e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/spring_link.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/spring_link.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="right_spring_link_joint" type="revolute">
+    <parent link="robotiq_base" />
+    <child link="robotiq_right_spring_link" />
+    <origin xyz="0 0.0132 0.0609" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.29670597283" upper="0.8" effort="0" velocity="2" />
+    <mimic joint="right_driver_joint" multiplier="1" offset="0" />
+  </joint>
+  <link name="robotiq_right_follower">
+    <inertial>
+      <origin xyz="0 0.006954 0.0059786" rpy="0.329778413481 0 0" />
+      <mass value="0.0125222" />
+      <inertia ixx="2.67415e-06" iyy="2.4559e-06" izz="6.02031e-07" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/follower.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 0.018 -0.0065" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/follower.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 0.018 -0.0065" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="right_follower_joint" type="revolute">
+    <parent link="robotiq_right_spring_link" />
+    <child link="robotiq_right_follower" />
+    <origin xyz="0 0.037 0.044" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.872664" upper="0.872664" effort="0" velocity="2" />
+    <mimic joint="right_driver_joint" multiplier="-0.96" offset="0" />
+  </joint>
+  <link name="robotiq_right_pad">
+    <inertial>
+      <origin xyz="0 -0.0025 0.0185" rpy="0 0 1.57079632679" />
+      <mass value="0.0035" />
+      <inertia ixx="4.73958e-07" iyy="3.64583e-07" izz="1.23958e-07" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <geometry>
+        <box size="0.022 0.008 0.01875" />
+      </geometry>
+      <origin xyz="0 -0.0026 0.028125" rpy="0 0 0" />
+    </collision>
+    <collision>
+      <geometry>
+        <box size="0.022 0.008 0.01875" />
+      </geometry>
+      <origin xyz="0 -0.0026 0.009375" rpy="0 0 0" />
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/pad.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+  </link>
+  <joint name="robotiq_right_pad_fixed" type="fixed">
+    <parent link="robotiq_right_follower" />
+    <child link="robotiq_right_pad" />
+    <origin xyz="0 -0.0009 0.00702" rpy="0 0 0" />
+  </joint>
+  <link name="robotiq_right_silicone_pad">
+    <inertial>
+      <origin xyz="-4.76189608211e-19 -0.00579999995232 0.0185173752748" rpy="0 0 1.57079632679" />
+      <mass value="0.001302811839479651" />
+      <inertia ixx="2.008043211325311e-07" iyy="1.4953600644593616e-07" izz="5.182418100517515e-08" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/silicone_pad.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+  </link>
+  <joint name="robotiq_right_silicone_pad_fixed" type="fixed">
+    <parent link="robotiq_right_pad" />
+    <child link="robotiq_right_silicone_pad" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="robotiq_left_driver">
+    <inertial>
+      <origin xyz="0 0.0177547 0.00107314" rpy="1.64251517228 0 0" />
+      <mass value="0.00899563" />
+      <inertia ixx="1.72352e-06" iyy="1.60906e-06" izz="3.22006e-07" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/driver.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/driver.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_driver_joint" type="revolute">
+    <parent link="robotiq_base" />
+    <child link="robotiq_left_driver" />
+    <origin xyz="0 -0.0306011 0.054904" rpy="0 0 3.14159265359" />
+    <axis xyz="1 0 0" />
+    <limit lower="0.0" upper="0.8" effort="0" velocity="2" />
+    <mimic joint="right_driver_joint" multiplier="1" offset="0" />
+  </joint>
+  <link name="robotiq_left_coupler">
+    <inertial>
+      <origin xyz="0 0.00301209 0.0232175" rpy="0 0.129038547242 1.57079632679" />
+      <mass value="0.0140974" />
+      <inertia ixx="4.16206e-06" iyy="3.52216e-06" izz="8.88131e-07" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/coupler.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/coupler.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_coupler_joint" type="revolute">
+    <parent link="robotiq_left_driver" />
+    <child link="robotiq_left_coupler" />
+    <origin xyz="0 0.0315 -0.0041" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.57" upper="0.0" effort="0" velocity="2" />
+    <mimic joint="right_driver_joint" multiplier="0" offset="0" />
+  </joint>
+  <link name="robotiq_left_spring_link">
+    <inertial>
+      <origin xyz="-8.65005e-09 0.0181624 0.0212658" rpy="0 0.706844315123 1.57079632679" />
+      <mass value="0.0221642" />
+      <inertia ixx="8.96853e-06" iyy="6.71733e-06" izz="2.63931e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/spring_link.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/spring_link.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_spring_link_joint" type="revolute">
+    <parent link="robotiq_base" />
+    <child link="robotiq_left_spring_link" />
+    <origin xyz="0 -0.0132 0.0609" rpy="0 0 3.14159265359" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.29670597283" upper="0.8" effort="0" velocity="2" />
+    <mimic joint="right_driver_joint" multiplier="1" offset="0" />
+  </joint>
+  <link name="robotiq_left_follower">
+    <inertial>
+      <origin xyz="0 0.006954 0.0059786" rpy="0.329778413481 0 0" />
+      <mass value="0.0125222" />
+      <inertia ixx="2.67415e-06" iyy="2.4559e-06" izz="6.02031e-07" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/follower.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 0.018 -0.0065" rpy="0 0 0" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/follower.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 0.018 -0.0065" rpy="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_follower_joint" type="revolute">
+    <parent link="robotiq_left_spring_link" />
+    <child link="robotiq_left_follower" />
+    <origin xyz="0 0.037 0.044" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.872664" upper="0.872664" effort="0" velocity="2" />
+    <mimic joint="right_driver_joint" multiplier="-0.96" offset="0" />
+  </joint>
+  <link name="robotiq_left_pad">
+    <inertial>
+      <origin xyz="0 -0.0025 0.0185" rpy="0 0 1.57079632679" />
+      <mass value="0.0035" />
+      <inertia ixx="4.73958e-07" iyy="3.64583e-07" izz="1.23958e-07" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <collision>
+      <geometry>
+        <box size="0.022 0.008 0.01875" />
+      </geometry>
+      <origin xyz="0 -0.0026 0.028125" rpy="0 0 0" />
+    </collision>
+    <collision>
+      <geometry>
+        <box size="0.022 0.008 0.01875" />
+      </geometry>
+      <origin xyz="0 -0.0026 0.009375" rpy="0 0 0" />
+    </collision>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/pad.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+  </link>
+  <joint name="robotiq_left_pad_fixed" type="fixed">
+    <parent link="robotiq_left_follower" />
+    <child link="robotiq_left_pad" />
+    <origin xyz="0 -0.0009 0.00702" rpy="0 0 0" />
+  </joint>
+  <link name="robotiq_left_silicone_pad">
+    <inertial>
+      <origin xyz="-4.76189608211e-19 -0.00579999995232 0.0185173752748" rpy="0 0 1.57079632679" />
+      <mass value="0.001302811839479651" />
+      <inertia ixx="2.008043211325311e-07" iyy="1.4953600644593616e-07" izz="5.182418100517515e-08" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="mujoco_menagerie/robotiq_2f85/assets/silicone_pad.stl" scale=".001 .001 .001" />
+      </geometry>
+      <origin xyz="-0 -0 -0" rpy="0 0 0" />
+    </visual>
+  </link>
+  <joint name="robotiq_left_silicone_pad_fixed" type="fixed">
+    <parent link="robotiq_left_pad" />
+    <child link="robotiq_left_silicone_pad" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="pinch" />
+  <joint name="pinch_fixed" type="fixed">
+    <parent link="robotiq_base" />
+    <child link="pinch" />
+    <origin xyz="0 0 0.145" rpy="0 0 0" />
+  </joint>
+</robot>

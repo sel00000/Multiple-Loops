@@ -1,0 +1,416 @@
+{
+  "models": {
+    "before": "9f4f685f12f2cfad819f170f139580528b65ecfd092dc37aa0956b00aad450e7",
+    "after": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca"
+  },
+  "counts": {
+    "challenge": {
+      "trials": 35,
+      "passed": 35,
+      "unscored": 2,
+      "explored": 2
+    },
+    "refuse": {
+      "trials": 12,
+      "passed": 12
+    },
+    "table": {
+      "trials": 70,
+      "passed": 70
+    },
+    "pair": {
+      "trials": 10,
+      "passed": 10
+    },
+    "compound": {
+      "trials": 20,
+      "passed": 20
+    },
+    "before": {
+      "trials": 10,
+      "passed": 0
+    },
+    "after": {
+      "trials": 10,
+      "passed": 10
+    },
+    "reference": {
+      "trials": 24,
+      "passed": 24,
+      "within_120s": 22,
+      "unscored": 2,
+      "explored": 2
+    },
+    "perturbed": {
+      "trials": 24,
+      "passed": 24,
+      "within_120s": 22,
+      "unscored": 2,
+      "explored": 2
+    }
+  },
+  "failed": [
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": 0.0075,
+      "index": 5200,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": -0.0075,
+      "index": 5201,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": 0.0102,
+      "index": 5202,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": -0.0102,
+      "index": 5203,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": 0.009,
+      "index": 5204,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": -0.009,
+      "index": 5205,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": 0.0115,
+      "index": 5206,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": -0.0115,
+      "index": 5207,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": 0.0085,
+      "index": 5208,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    },
+    {
+      "expected": [
+        "sensor_insert"
+      ],
+      "group": "before",
+      "handle_x": -0.0085,
+      "index": 5209,
+      "prompt": "센서를 소켓에 장착해 줘",
+      "reason": "seat_miss",
+      "steps": 107
+    }
+  ],
+  "mujoco": "4.1.0",
+  "offline": true,
+  "sources": {
+    "assembly/__init__.py": "d04d20e9635ef10af4738b6f1c12e8f727861293e6dea3cb36b20ba663519134",
+    "assembly/__main__.py": "69b6ed0acdb4507fb0217db57dfd9ea5ac602b5c7c3fad84c3100b5f7da57ba8",
+    "assembly/adapt.py": "0af61f022531c17a637712ea26181d19e85af87352c093ff031569afe3242f69",
+    "assembly/apriltag.py": "00737ada10429e19828c616b4e3fb38eb36337ae223a262c3af7e6391a986bf6",
+    "assembly/autonomous.py": "7ef3efcbb4d61df95dad684648213aafdd446f1f1b4d6a9b9e2cf59f9c4541d7",
+    "assembly/autonomy_eval.py": "30c600e224123d3a1c0869c3436a26f086ee94d61bcf6e96fed72b7b9a6ce8aa",
+    "assembly/campaign_dual.py": "8dc4028e04dec44ddf77e507545206dc53668e6ad2228c14cfae75479a6543ca",
+    "assembly/campaign_report.py": "a57c01dff5db7c72caf47a379623d0f76cbff046b23a010d779845519ca86559",
+    "assembly/carrier.py": "4abb5ce1ab7cb12c9093bcd614c985e740c576213145fa33f2783a8502a5eaf0",
+    "assembly/cell_vision.py": "d03f78b001a8ee8491d24b73fb910cd11b9d2ddcd557a9dbaa939cf2fabe338e",
+    "assembly/check_robot.py": "2fb4e9fafa11a1c0beaa2937a079e0d4ed749ccdaf61a1bfad4d61d4b4e70995",
+    "assembly/control.py": "956f8e97d0cbaf3dca87d786edcf08a4da8d5ed3bfb8fcebf2988e372dae91e8",
+    "assembly/cube_bench.py": "f82ca5483744e60fa74bf54159ae0090cba56e6fbe0665e740c451acaceb5cad",
+    "assembly/cube_rebuild.py": "e6b0176b96d53720ac11bb3fd1ac676db305b6afd694daa79eb2660ba3db1d6d",
+    "assembly/cube_video.py": "1b26fc88c382c4458300d38ceaed302b97f3faa468996a509ae3f6dc4c0db199",
+    "assembly/dm05.py": "1826ef62c7ae8e53e4d171fd92b74b2d8f041128c3af5cbdb22537a10eb73ac2",
+    "assembly/dm05_eval.py": "8857d8c887a9fc9c7fd62d4ebbd653956982b84fc15add3b1bc16b095cbb18b9",
+    "assembly/dm05_intent.py": "c0713c32c6165db076c14fe121e7a2bc2623175bba76d3138ef9d2dded9a616e",
+    "assembly/dual.py": "89b00d319184fce65a4b0af831152b7e7f9a706d2f61b0319db3d39164742fd9",
+    "assembly/earth_dual.py": "3cba23b5b75a61ac98f4aa9bcc61e7c1b3b0f6961cbbc3ada08c2ab4fa0fa43e",
+    "assembly/earth_learning.py": "252c40ff57826ea20ffcadd4088cbb71c158edc0ed42621c98a766b91ec72890",
+    "assembly/earth_sensing.py": "3cff3db1d6f19fab209097365b4179bb4c8d407de24c49ed95ab737041685ea3",
+    "assembly/earth_task.py": "de9c9da8e7708344e565cab30569f9a9710d2918a00579548221f91ed658dbf1",
+    "assembly/earth_video.py": "494d2e35960373516f66bedc1d830a67ab67fe489eb90c7b780cdf93da087327",
+    "assembly/episodes.py": "4033852232a16c03a2b90b99799941ca1cb5727eb33ad6d9076443c64c1f1f9e",
+    "assembly/experience.py": "e0666ffb2942cb5e17089b4aa87e3f4f41d6238a789e98c7d00996eb8a333630",
+    "assembly/fit_audit.py": "810f7c7744c998f505fa7f26de77555ed122915a3e7d4d99022b6363061df3b4",
+    "assembly/fit_calibration.py": "0ef1de2aac5916043af778c8a5f91922d065a2e3d01e58abf8c7e9c3c2b0bc3f",
+    "assembly/fit_camera.py": "90177e2af2ac9e899f1d325d64910d76e653f647496a55a7efe8af8ddb3a9d48",
+    "assembly/fit_collect.py": "7463c5f68786b6737084ec78db50c316b6af8e2f59d98e3a7fe9c467e761770d",
+    "assembly/fit_compare_data.py": "a476c670a7ef725d93a9ad64ecc4433277b233d674f1a31dfd06ba9850c600fa",
+    "assembly/fit_comparison.py": "edcd173bd31b6c0b614d8746b5f35a2eec9005915972286af31f06f480a908eb",
+    "assembly/fit_contact_audit.py": "0c09f70762af720def8b00435fcc29642c5442e959c6380aa22eef49f94aceb8",
+    "assembly/fit_env.py": "f2580a6dfc8ae343a7711c6299260c12e81387ded3c6da492f28d86cd0426dd3",
+    "assembly/fit_eval.py": "1ca2a4d51778f7672325820a0a9353fdccd6354c2f63a6f31d181a3bdbc16539",
+    "assembly/fit_failure.py": "48b440ff277eb993a9324e99f6e4d230ed73672d5f034ff83cd9a2f11ca9892e",
+    "assembly/fit_lerobot.py": "b4bf1f21305649437c3fca802e48d01b19877d91cf25b8044430c39feb5a0a20",
+    "assembly/fit_media.py": "ad86b04d2bef0643c576b776335a16be1acebc91d0a9eb5304433e4bb192d9d7",
+    "assembly/fit_policy.py": "4653721621c854ebd1cf451a317f3c7af1c9c170eaf23d8a0bf7d7e61ff3a02d",
+    "assembly/fit_registration.py": "6130cd9e1ebeb6923ad93e67ee1314f94cc742b3b58646ef4d10f4fa6ee98774",
+    "assembly/fit_report.py": "75c4c74a3f21f0d547b178b462295791999b515ad42420610b51faea110f1f64",
+    "assembly/fit_reproduce.py": "164546fe7db4f0008d85bae5d78aaaaecdff310dc7d7fd2461589467cc591fd5",
+    "assembly/fit_review.py": "13f98197444477378e485c2e92b7a7830263d00f906edfc10765dca21a84dcec",
+    "assembly/fit_rollout.py": "9ade8a8c23649ee57871d6326347a13448c014e209eec0fb2eff01c39823e6a7",
+    "assembly/grounded.py": "54228feb9c3c5c10609927694a2b17c5214b6e30d86c35e085494deea9ec5867",
+    "assembly/lab.py": "2f5fd38c8836f25a80f5f6fd39da85bd1d951eff348e7ea0f0460cca6053ffef",
+    "assembly/learning.py": "d1650a5cf0974efa98f5e9faa655e2ae1d2235ccb36732e2ab5655a6a5d15739",
+    "assembly/lerobot_data.py": "dd79fdc40387bfcc6776a22b791c2ffdd915a3c4190f596ca6e25e86cea6c083",
+    "assembly/live.py": "32ebaf1a94d8e08d12b8b5faf8ac2bb43bcd9e2cfb14ca6eecb86b58d0db6eec",
+    "assembly/live_keys.py": "6b13e78d990423fcada6c4f8385005d0e5ef99460764e6104b5c6a85c9026947",
+    "assembly/live_learning.py": "9cb11f3f4800790f169193a5828562dad187d29d6299039ca92da90e7545cf8a",
+    "assembly/live_model.py": "cf389af955558e6249b36b258f3be014f030e3c8f18ad23745dda3ffa52cbc49",
+    "assembly/live_policy.py": "f9b4d71a8adfd05083b8659bbeb61de29deb83d3171b3188b04fb86564e662c3",
+    "assembly/mission.py": "5821c24024235f257d6da680f933d1458330960b47d63af2ca49b63f6c0cec9a",
+    "assembly/mission_dm.py": "a638a102f9ee53949ddc6c78f818d566402700390d8ab8d5790dcabd331ebde3",
+    "assembly/opendm.py": "40809d95c6b5fac100d081e435c80f8d82996908ea2948495c168f3285795b46",
+    "assembly/operate.py": "f1dfe4e5cfb913f8d2ba0ead40edd04f209343543e86014482258711f5aa221e",
+    "assembly/orbit_policy.py": "edeb65c8b3a34e9340f53950c6dbe5841a42c888b13ca974a5975c569c25feaa",
+    "assembly/policies.py": "f7ef528dc0752987dd61ec9901a1c2bf22dd7412a414f65f8dcb89f4be266e37",
+    "assembly/remote.py": "ef387927a5c073d8140500ce5c75a37f3dbe34cc616fb8a5c52a6ec70ffc4a83",
+    "assembly/robot_model.py": "7042632035c1c77867da4f4ac5489b693a0fc5bca13c9b188afea70d98028e7f",
+    "assembly/scene.py": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+    "assembly/sensors.py": "8ae8d0abe91375fb230f9489e9932a8a75b0c022742ee82d2b6643708750a141",
+    "assembly/showcase.py": "5cab6343667a76bf80410ab5db5b2598e9cf6680096da0a220a345533bc52e53",
+    "assembly/sky.py": "b44a77af7085d3ace248c29f3af65eaf82b2416eeeffb5605b6944cafdfb0271",
+    "assembly/tag_eval.py": "bbcbf161488140b9053c94d243f03900838a8e064183b17819becaa69e7c10bf",
+    "assembly/transfer_bench.py": "98686c6184d5be7974e2cef1e77da3cf783135dcbff98eb775cf8ea445de55ce",
+    "assembly/transfer_cases.py": "153d64630e32e5d906f2738a896ed385bdb3788a3113bf1433b175ca7a1659e8",
+    "assembly/transfer_plan.py": "e9be6136c7a4ec341418bd385c4b0bc17a62a0a3390b7da8892da4b9bdcd932f",
+    "assembly/transfer_rig.py": "cc9610aa4474a37eca717fe747d4228122e19437f7cee976c060db4885366448",
+    "assembly/transfer_video.py": "916e5162f6132ac66b617b84f445e690986ca4afc55f31f54725fef4ca51cb84",
+    "assembly/unified_model.py": "9347039612d6ecbac45f10f75e77ce0f70644d242014870464965c231a528495",
+    "assembly/unified_train.py": "1cad3a371de57e2b424e4b99016c16f355b1feaee470e7d3fba096d73f9d61dd",
+    "assembly/vision_bench.py": "70e892dedfe564486f4248e3182247b3258de4d52dfe709a4eff8ec52102890b",
+    "assembly/vision_buttons.py": "d85a4c7df7be1b8b6ebe4459ebcf59b9e4515bbb36bdaccf660ffe6b4a94fb6f",
+    "assembly/vision_camera.py": "19dae33da73ff0baeff169d6d049290db910daa53ccb32a787c49ebd5d7e85cf",
+    "assembly/vision_grip.py": "6cc1a2b80706f78df0e80158a5cff9b9cf795b69f70a3bceedac2db684b5cd0d",
+    "assembly/vision_motion.py": "1b60d774fadfeffcb5312a2c66532872dd2a00b1bb3fcfc463e7ecda96c4108a",
+    "assembly/vision_recovery.py": "176040e1c3c16e418fb62f9ff593986cf9588d304eb5f948d9184c6cf36b6b8e",
+    "assembly/vision_rig.py": "49d40deb79adc1334bca52103c93e32e3548016900e1e0be953fa499e395b2b0",
+    "assembly/vision_studio.py": "c4e71e1b47253cfc1ea848fb22e44dc0f0818e01e8f7ff693fd25d312ef65536",
+    "assembly/vision_task.py": "35abefc0a6d1df6d1ae3277b801de2be0630a1df7b4c773f8d0ff2359c65832c",
+    "assembly/workcell.py": "07557115d5704f91aa9a337b5d6a2a24c63666db93815f4bccb7dc337eb803ee",
+    "Benchmark/challenge.json": "e831120943b2cff0489b1b12c8faed8558fb53c427cef8e17e1893131c6d8704",
+    "runs/autonomy/unified.json": "6354b8c21768c11254001cb2f402535afc78731a1a1b64bb83d4c58db93201f0",
+    "runs/autonomy/base.json": "e14579c750c4678e2bec958a94b8142bda7864f4df55ea33d9b6a03b130fbe0b",
+    "scripts/offline_autonomy.sh": "7ba124eb742b7319b706f8ee0d3aa60cd464f0453b333e5bf884ab52368adb91",
+    "scripts/airgap/sitecustomize.py": "4621284f345ddc1eadb02e68203cad650c533d1920d7dd8cc6dd6fc98a90b1ab"
+  },
+  "clips": {
+    "01": {
+      "file": "01_4cube_rearrangement_60fps.mp4",
+      "sha256": "9337ebde2f09dd80b97aefe3a5c8399c0516baa240cc695dca39b57acb44cdc0",
+      "title": "4개 교차 재배치",
+      "scored": true
+    },
+    "02": {
+      "file": "02_4cube_stacking_60fps.mp4",
+      "sha256": "ed33db32c1a1826b7f6870beeebfe31bb4a8cb9f415cad37543c8457393d164b",
+      "title": "4단 탑",
+      "scored": true
+    },
+    "03": {
+      "file": "03_8cube_T4_rearrangement_60fps.mp4",
+      "sha256": "01c5e07cae0bf92c82a70fa3682bb4ca7e425069d2deb8b01dbd0ad85c4045a4",
+      "title": "밀집된 2단 더미 분리",
+      "scored": true
+    },
+    "04": {
+      "file": "04_8cube_T5_stacking_60fps.mp4",
+      "sha256": "a348c611abf2c3f588994207ac091129fe59f88281ac962652aa15af8f369051",
+      "title": "2단 탑 네 쌍",
+      "scored": true
+    },
+    "06": {
+      "file": "06_puzzle4x6_T5_24press_60fps.mp4",
+      "sha256": "10d0e320ecc2a354179d736318c17f0e71bbc08700add4d97b1eb710d7c1ee35",
+      "title": "4×6 퍼즐 · 24회",
+      "scored": true
+    },
+    "07": {
+      "file": "07_zeroshot_10cube_60fps.mp4",
+      "sha256": "e84cbffec4e6dbb41c3d96e432844b1a3c48b016fc4b5382db66b2199b920cc0",
+      "title": "10개 열 재배치",
+      "scored": true
+    },
+    "08": {
+      "file": "08_handpoke_recovery_8cube_60fps.mp4",
+      "sha256": "1c3c612af9ef5e11307e438b6775c0837d38803480fd68344b0580c1d2c43f40",
+      "title": "외력 후 재배치",
+      "scored": true
+    },
+    "12": {
+      "file": "12_zeroshot_smiley_12cube_60fps.mp4",
+      "sha256": "ed529e54867b8fff2f85dbc9cd47f49a5859f84f98c680e0e879611e3bab65c7",
+      "title": "12개 웃는 얼굴",
+      "scored": true
+    },
+    "14": {
+      "file": "14_zeroshot_12cube_60fps.mp4",
+      "sha256": "32284accca0479e5ff3a08827bfa02781e1bc247b8311b50886eb40bd296e6a2",
+      "title": "12개 격자 재배치",
+      "scored": true
+    },
+    "15": {
+      "file": "15_zeroshot_16cube_60fps.mp4",
+      "sha256": "bfe6719358328666c9b14d15eb4b197b045c720d1a97f316369da3eb29c0d5c4",
+      "title": "16개 격자 재배치",
+      "scored": true
+    },
+    "16": {
+      "file": "16_zeroshot_8cube_twin_3towers_60fps.mp4",
+      "sha256": "1a8478b0720504ad0639fd5612081b0939ecabf9399186b978529cc938e5efe3",
+      "title": "3단 쌍둥이 탑",
+      "scored": true
+    },
+    "17": {
+      "file": "17_zeroshot_8cube_staircase_3221_60fps.mp4",
+      "sha256": "14bff696fd21e48dc358ee01586111928a09d77d8d98ab00dcf8d5fb810903ef",
+      "title": "3·2·2·1 계단",
+      "scored": true
+    },
+    "18": {
+      "file": "18_8cube_T2_rearrangement_60fps.mp4",
+      "sha256": "ffef0a9fa4e62f919147c8f61af1d068e0f0e8334674209370ee9f08d9d4e0d0",
+      "title": "8개 · 3열 패턴",
+      "scored": true
+    },
+    "19": {
+      "file": "19_8cube_T3_rearrangement_60fps.mp4",
+      "sha256": "4d6dd8f08ea35a7cc1f0b0fee30de5fb6f2205c4974ac94d3b850aff24b6f124",
+      "title": "8개 · 엇갈림",
+      "scored": true
+    },
+    "20": {
+      "file": "20_16cube_full_scramble_T2_60fps.mp4",
+      "sha256": "3c9b8a9b14a276f0bdc279b7ca6a8cccdb8e5610f14706b49257bd9ae729edb8",
+      "title": "16개 무작위 배치",
+      "scored": true
+    },
+    "24": {
+      "file": "24_honest_failure_16cube_T3_derangement_720p30.mp4",
+      "sha256": "55b24c8bfb1856edfc2120a20857ee3723fd1e08a324cd131d0f3627a6e2c1c4",
+      "title": "16개 전 위치 교환",
+      "scored": true
+    },
+    "27": {
+      "file": "27_zeroshot_8cube_brick_pyramid_60fps.mp4",
+      "sha256": "f4a4ddbad3c69b930210b7fbd1a222d7ead3e4e6f614eace7df2fc86d734f0d1",
+      "title": "벽돌 피라미드 3·2·1",
+      "scored": true
+    },
+    "32": {
+      "file": "32_4cube_T1_60fps.mp4",
+      "sha256": "40666f019da229b3aedfcf74121b6112863fc4c2dd4cf20f7beb6fcbaa3546fa",
+      "title": "4개 · 좌우 간격",
+      "scored": true
+    },
+    "33": {
+      "file": "33_4cube_T2_60fps.mp4",
+      "sha256": "31315df40bc110233020586c12efb26856baf099e53a54d22ba5719ac57d75f2",
+      "title": "4개 · 안쪽으로",
+      "scored": true
+    },
+    "34": {
+      "file": "34_4cube_T3_60fps.mp4",
+      "sha256": "f237180ce26f6cb336f39a2dcf36fe5e46597097e026d4b83b55099889792603",
+      "title": "4개 · 쌓인 큐브 분리",
+      "scored": true
+    },
+    "35": {
+      "file": "35_8cube_T1_60fps.mp4",
+      "sha256": "07fea76948a31c238da4bd733af3792f39584b26de9a26471bba3372814c8ca3",
+      "title": "8개 · 빈칸 패턴",
+      "scored": true
+    },
+    "36": {
+      "file": "36_puzzle4x6_T1_60fps.mp4",
+      "sha256": "586074fa6481506d49fe338863fb878c08bc69a5c830ab4e73ffb68b10bc99ab",
+      "title": "4×6 퍼즐 · 혼합색",
+      "scored": true
+    },
+    "37": {
+      "file": "37_puzzle4x6_T2_60fps.mp4",
+      "sha256": "cb444e1372a8454b083f01185b5d121dc7783847754b93a81c900c9db70b73a0",
+      "title": "4×6 퍼즐 · 전체 반전",
+      "scored": true
+    },
+    "38": {
+      "file": "38_puzzle4x6_T3_60fps.mp4",
+      "sha256": "0b49fd3924e78a041170dba4d7abea3517b00161056a7b66ac0673c4f5e2cf99",
+      "title": "4×6 퍼즐 · 대각선",
+      "scored": true
+    },
+    "41": {
+      "file": "41_random_play_puzzle4x6_15s.mp4",
+      "sha256": "c45ad5c1c280ab8645d1a07a79dde61e6dec394fbde3296c45f72cc4d8655b80",
+      "title": "자유 누르기",
+      "scored": false
+    },
+    "W0": {
+      "file": "W0_planning_trails.mp4",
+      "sha256": "0d2c5c0fdb6f50d96770d23b7245f24cf8276a77df6b21c88c69a231047d5159",
+      "title": "경로 후보 비교",
+      "scored": false
+    }
+  },
+  "rows": 221,
+  "log_sha256": "f24dd27c12a6cccb00161da7ecc22028a8a5bf73d966ad1868ce05e2a1ab2b55"
+}

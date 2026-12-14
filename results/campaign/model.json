@@ -1,0 +1,611 @@
+{
+  "mujoco": "4.1.0",
+  "gravity": "earth",
+  "physics_s": 0.0005,
+  "source_sha256": {
+    "a0912.urdf": "0cacbd4b871dcea771c8a4da083a770567f01745497cbdc97178411e885218e9",
+    "2f85.xml": "d48aca5f9151798ffd38111ce4e8b2081f3ec2d4f525161b33643451580010de",
+    "a0912_2f85.urdf": "bf89ecaee018d7a564e1e9cd6b0dc7daeaae1c446669900ff31b11b5b3b05ed2",
+    "a0912_2f85_from_urdf.xml": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7"
+  },
+  "kinematics": {
+    "extended_shoulder_to_flange_mm": 1199.999993806852,
+    "poses": 25,
+    "max_link_or_pad_error_mm": 0.0005572961230757011,
+    "mount_mm": 7,
+    "tcp_offset_mm": [
+      0,
+      0,
+      155.8
+    ],
+    "tcp_yaw_deg": -90,
+    "simulated_tool_mass_kg": 1.052608338842739
+  },
+  "joint_limits": [
+    {
+      "name": "joint_1",
+      "range_rad": [
+        -6.2832,
+        6.2832
+      ],
+      "effort_Nm": 411.0,
+      "velocity_rad_s": 3.1416,
+      "lower_upper_guard_and_solver": true
+    },
+    {
+      "name": "joint_2",
+      "range_rad": [
+        -6.2832,
+        6.2832
+      ],
+      "effort_Nm": 411.0,
+      "velocity_rad_s": 3.1416,
+      "lower_upper_guard_and_solver": true
+    },
+    {
+      "name": "joint_3",
+      "range_rad": [
+        -2.7925,
+        2.7925
+      ],
+      "effort_Nm": 194.0,
+      "velocity_rad_s": 3.1416,
+      "lower_upper_guard_and_solver": true
+    },
+    {
+      "name": "joint_4",
+      "range_rad": [
+        -6.2832,
+        6.2832
+      ],
+      "effort_Nm": 50.0,
+      "velocity_rad_s": 6.2832,
+      "lower_upper_guard_and_solver": true
+    },
+    {
+      "name": "joint_5",
+      "range_rad": [
+        -6.2832,
+        6.2832
+      ],
+      "effort_Nm": 50.0,
+      "velocity_rad_s": 6.2832,
+      "lower_upper_guard_and_solver": true
+    },
+    {
+      "name": "joint_6",
+      "range_rad": [
+        -6.2832,
+        6.2832
+      ],
+      "effort_Nm": 50.0,
+      "velocity_rad_s": 6.2832,
+      "lower_upper_guard_and_solver": true
+    }
+  ],
+  "gripper": [
+    {
+      "command": 0,
+      "gap_mm": 85.14977908871596,
+      "driver_rad": [
+        0.002603748505485319,
+        0.0026037485036063393
+      ]
+    },
+    {
+      "command": 0.25,
+      "gap_mm": 65.5273875123607,
+      "driver_rad": [
+        0.20240309617968977,
+        0.2024030961794592
+      ]
+    },
+    {
+      "command": 0.5,
+      "gap_mm": 43.70718203366503,
+      "driver_rad": [
+        0.40220953750118815,
+        0.4022095375009703
+      ]
+    },
+    {
+      "command": 0.75,
+      "gap_mm": 20.48305922398738,
+      "driver_rad": [
+        0.6020146075663345,
+        0.6020146075661532
+      ]
+    },
+    {
+      "command": 1,
+      "gap_mm": -0.03383177678619245,
+      "driver_rad": [
+        0.7833916902991569,
+        0.783390765951306
+      ]
+    },
+    {
+      "command": 0,
+      "gap_mm": 85.14603114853166,
+      "driver_rad": [
+        0.002646148966845798,
+        0.0026461489678054305
+      ]
+    }
+  ],
+  "probe_contact_and_clear": [
+    "world/A0912_0_0",
+    "link_1/A0912_1_0",
+    "link_1/A0912_1_1",
+    "link_1/A0912_1_2",
+    "link_2/A0912_2_0",
+    "link_2/A0912_2_1",
+    "link_2/A0912_2_2",
+    "link_3/A0912_3_0",
+    "link_3/A0912_3_1",
+    "link_4/A0912_4_0",
+    "link_4/A0912_4_1",
+    "link_5/A0912_5_0",
+    "link_5/A0912_5_1",
+    "link_6/A0912_6_0",
+    "base_mount/base_mount",
+    "base/base",
+    "right_driver/driver",
+    "right_coupler/coupler",
+    "right_spring_link/spring_link",
+    "right_follower/follower",
+    "right_pad1",
+    "right_pad2",
+    "left_driver/driver",
+    "left_coupler/coupler",
+    "left_spring_link/spring_link",
+    "left_follower/follower",
+    "left_pad1",
+    "left_pad2"
+  ],
+  "trials": [
+    {
+      "max_abs_angle_rad": [
+        0.31476012918480284,
+        0.3956477124503794,
+        1.9034045448307984,
+        0.0010756757061035906,
+        1.380522168274855,
+        1.7305428862231667
+      ],
+      "task": "pick_place",
+      "split": "test",
+      "index": 20,
+      "ticks": 89,
+      "peak_rad_s": [
+        0.9951216496001505,
+        0.36496817715557106,
+        0.45459557547333096,
+        0.11449645190739899,
+        0.590892954369984,
+        0.5957827732511867
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.86926328372904,
+        "xy_mm": 0.4968915753746281,
+        "z_mm": -0.004372008969757979,
+        "angle_deg": 0.0010473641889261953
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.34214831805868073,
+        0.2834519332882785,
+        1.8925619903024293,
+        0.0013673538741793406,
+        1.3805188102988795,
+        1.7469712431707218
+      ],
+      "task": "pick_place",
+      "split": "test",
+      "index": 21,
+      "ticks": 89,
+      "peak_rad_s": [
+        1.1149991481782207,
+        0.3080322802654785,
+        0.5764445017352735,
+        0.2076931703326079,
+        0.6148275109256116,
+        0.5988157017254774
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.99151356309854,
+        "xy_mm": 0.5123636995893859,
+        "z_mm": -0.004372008969757979,
+        "angle_deg": 0.00099380132599116
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.3147613121252729,
+        0.3871896183458208,
+        1.895200772314077,
+        0.0010479262413124627,
+        1.3805234924642313,
+        1.730547870950478
+      ],
+      "task": "peg_in_hole",
+      "split": "test",
+      "index": 20,
+      "ticks": 89,
+      "peak_rad_s": [
+        0.9955547879634584,
+        0.3501101243082068,
+        0.45540298625896314,
+        0.10855877278927571,
+        0.5922160991835909,
+        0.5956967014469448
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.87514317039776,
+        "xy_mm": 0.4767543256819543,
+        "z_mm": -0.004372008969730223,
+        "angle_deg": 0.0008862663945151425
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.34214642404746987,
+        0.27397853988483484,
+        1.8843879742366438,
+        0.0013387950456933988,
+        1.3805201344882558,
+        1.746976215417685
+      ],
+      "task": "peg_in_hole",
+      "split": "test",
+      "index": 21,
+      "ticks": 89,
+      "peak_rad_s": [
+        1.1154484176947763,
+        0.29706215773236927,
+        0.5418120752338168,
+        0.2016926389118414,
+        0.6105269627878063,
+        0.5987574970734704
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.99247465857538,
+        "xy_mm": 0.4829213815969894,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 0.0009749317492062791
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.31476050331369504,
+        0.39280198546060624,
+        1.9007003362280739,
+        0.0010670821171727455,
+        1.3805226096713137,
+        1.7305445611481314
+      ],
+      "task": "part_fit",
+      "split": "test",
+      "index": 20,
+      "ticks": 89,
+      "peak_rad_s": [
+        0.9952655196833436,
+        0.3599396350205076,
+        0.45485988248872666,
+        0.11253094715052255,
+        0.5913131143406374,
+        0.5957646339958795
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.8715183185404,
+        "xy_mm": 0.49887407687660607,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 0.0008137443778271691
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.3421476684175299,
+        0.2802638689734059,
+        1.889867674899537,
+        0.0013578621519059553,
+        1.3805192516953382,
+        1.7469729135571526
+      ],
+      "task": "part_fit",
+      "split": "test",
+      "index": 21,
+      "ticks": 89,
+      "peak_rad_s": [
+        1.115152345824334,
+        0.3043680381989183,
+        0.5649239201293322,
+        0.20570666083122574,
+        0.6134000813733579,
+        0.5987976934404634
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.99187525889162,
+        "xy_mm": 0.513906933729653,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 0.0008767253539801171
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.31475926521553516,
+        0.41463410747366497,
+        1.9201153239683337,
+        0.001131000712499535,
+        1.3805193206791673,
+        1.7305317376329945
+      ],
+      "task": "panel_mount",
+      "split": "test",
+      "index": 20,
+      "ticks": 89,
+      "peak_rad_s": [
+        0.9944688664291722,
+        0.39745587817553374,
+        0.45326848359622257,
+        0.12684462042508787,
+        0.5881595799087449,
+        0.5960341832667981
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.86780561019825,
+        "xy_mm": 0.5046869673755628,
+        "z_mm": -0.003347351727897574,
+        "angle_deg": 0.0010633222069365306
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.3421531502705075,
+        0.3047411857388109,
+        1.9092118436228234,
+        0.0014279109906484293,
+        1.3805159627031918,
+        1.7469601338533869
+      ],
+      "task": "panel_mount",
+      "split": "test",
+      "index": 21,
+      "ticks": 89,
+      "peak_rad_s": [
+        1.1142610026024413,
+        0.33184233312192474,
+        0.6488940951232549,
+        0.2201769669963837,
+        0.6239132640715551,
+        0.5989805732680241
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.00211139908934,
+        "xy_mm": 0.5232127140896475,
+        "z_mm": -0.0033473517279114517,
+        "angle_deg": 0.0008811490030450298
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.3148099548192061,
+        0.3203054515479441,
+        1.8063209744332416,
+        0.0013822832006058616,
+        1.4081095806453323,
+        1.7305895234267934
+      ],
+      "task": "satellite_join",
+      "split": "test",
+      "index": 20,
+      "ticks": 89,
+      "peak_rad_s": [
+        0.9597745710436162,
+        0.27167167948999604,
+        0.563122299404507,
+        0.20709444849660427,
+        0.6155934835386307,
+        0.6148362345548648
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 118.2733682978426,
+        "xy_mm": 1.222282548514329,
+        "z_mm": -0.009848927706918031,
+        "angle_deg": 0.0040497125561768
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.34216884856065866,
+        0.1992627232472531,
+        1.795759559168743,
+        0.0014291127053642928,
+        1.380532420023025,
+        1.7470190592931116
+      ],
+      "task": "satellite_join",
+      "split": "test",
+      "index": 21,
+      "ticks": 89,
+      "peak_rad_s": [
+        1.07113223518683,
+        0.2029071772945766,
+        0.5674362580427325,
+        0.2659435949698998,
+        0.6186804182548971,
+        0.6187539175821614
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 118.42393868165534,
+        "xy_mm": 0.9076538216808903,
+        "z_mm": -0.009848927706918031,
+        "angle_deg": 0.011008649172333296
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.31477706989867177,
+        0.34851089231252164,
+        1.8501296339336255,
+        0.0009217424301793069,
+        1.3805301134111128,
+        1.7305712019417494
+      ],
+      "task": "module_dock",
+      "split": "test",
+      "index": 20,
+      "ticks": 89,
+      "peak_rad_s": [
+        0.9945165567909307,
+        0.28804314614621024,
+        0.5059004279768614,
+        0.10802209084547468,
+        0.6055267925455831,
+        0.5972954627279978
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.80510426840921,
+        "xy_mm": 0.48317986462650603,
+        "z_mm": -0.004372008969744101,
+        "angle_deg": 0.0016305914397161416
+      }
+    },
+    {
+      "max_abs_angle_rad": [
+        0.3421446462706263,
+        0.23073630472348702,
+        1.8394642533471846,
+        0.0011900008386653885,
+        1.3805267554351373,
+        1.746999531910356
+      ],
+      "task": "module_dock",
+      "split": "test",
+      "index": 21,
+      "ticks": 89,
+      "peak_rad_s": [
+        1.1141372421329383,
+        0.2442921355007368,
+        0.5094355865392338,
+        0.16868123264411392,
+        0.606002823707451,
+        0.5998234150698536
+      ],
+      "unexpected_contacts": [],
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.89654444134598,
+        "xy_mm": 0.5145634685278239,
+        "z_mm": -0.004372008969730223,
+        "angle_deg": 0.0020742771170801037
+      }
+    }
+  ],
+  "peak_rad_s": [
+    1.1154484176947763,
+    0.39745587817553374,
+    0.6488940951232549,
+    0.2659435949698998,
+    0.6239132640715551,
+    0.6187539175821614
+  ],
+  "within_velocity_limits": true,
+  "successes": 12,
+  "trials_with_unexpected_contact": 0
+}

@@ -1,0 +1,8 @@
+{
+  "name": "p1-diagrams",
+  "private": true,
+  "dependencies": {
+    "mermaid": "11.12.2",
+    "puppeteer-core": "24.31.0"
+  }
+}

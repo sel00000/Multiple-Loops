@@ -1,0 +1,20 @@
+{
+  "lerobot": "0.7.1",
+  "format": "v3.0",
+  "gravity": "earth",
+  "episodes": 48,
+  "frames_verified": 4272,
+  "native_samples": 144,
+  "fps": 10,
+  "tasks": {
+    "pick_place": 8,
+    "peg_in_hole": 8,
+    "part_fit": 8,
+    "panel_mount": 8,
+    "satellite_join": 8,
+    "module_dock": 8
+  },
+  "source_model_sha256": {
+    "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7": 48
+  }
+}

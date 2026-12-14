@@ -1,0 +1,3670 @@
+{
+  "selection": {
+    "task": "panel_mount",
+    "split": "val",
+    "mujoco": "4.1.0",
+    "device": "cpu",
+    "attempts": 3,
+    "weights": {
+      "pocket_panel_mount.pt": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+      "grounded.npz": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb"
+    },
+    "policy": "aligned",
+    "practice": {
+      "pocket": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 1,
+          "success": 1
+        },
+        "first_miss": {
+          "seated": 2
+        }
+      },
+      "aligned": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 3,
+          "success": 3
+        },
+        "first_miss": {}
+      },
+      "guided": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 3,
+          "success": 3
+        },
+        "first_miss": {}
+      }
+    },
+    "next_practice": null
+  },
+  "results": {
+    "expert": {
+      "summary": {
+        "attempts": 10,
+        "successes": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 10
+        },
+        "failures": {},
+        "median_xy_mm": 0.4468055308346054
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.83186877036175,
+            "xy_mm": 0.4481666903923703,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.0010860014204466554
+          },
+          "steps": 89,
+          "wall_s": 0.7483730670064688
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.94845101579973,
+            "xy_mm": 0.4559614951521445,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.0011011628141438393
+          },
+          "steps": 89,
+          "wall_s": 0.6867808050010353
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.8944251898753,
+            "xy_mm": 0.3848739786754952,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.001112272766370194
+          },
+          "steps": 89,
+          "wall_s": 0.7109359090100043
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.92558099030768,
+            "xy_mm": 0.42818771478412787,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.0011635866749396876
+          },
+          "steps": 89,
+          "wall_s": 0.6976912719837856
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.82817739835316,
+            "xy_mm": 0.45063655980303596,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.0010568448727853973
+          },
+          "steps": 89,
+          "wall_s": 0.7584479170036502
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.88860096198306,
+            "xy_mm": 0.5034184238165684,
+            "z_mm": -0.0033473517279114517,
+            "angle_deg": 0.00098450134408255
+          },
+          "steps": 89,
+          "wall_s": 0.73638697800925
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.92303634958196,
+            "xy_mm": 0.4215512246310635,
+            "z_mm": -0.0033473517279253295,
+            "angle_deg": 0.001094677659282402
+          },
+          "steps": 89,
+          "wall_s": 0.8136063870042562
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.94750272000917,
+            "xy_mm": 0.44544437127684056,
+            "z_mm": -0.003347351727897574,
+            "angle_deg": 0.0009052819275286004
+          },
+          "steps": 89,
+          "wall_s": 0.7672993050073273
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.91422728751961,
+            "xy_mm": 0.4062855577544542,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.0011088767943164672
+          },
+          "steps": 89,
+          "wall_s": 0.7797986649966333
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.87243170067222,
+            "xy_mm": 0.47967687321693586,
+            "z_mm": -0.0033473517279114517,
+            "angle_deg": 0.001014847804987787
+          },
+          "steps": 89,
+          "wall_s": 0.7869818669860251
+        }
+      ]
+    },
+    "pocket": {
+      "summary": {
+        "attempts": 10,
+        "successes": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775401687666165
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 1
+        },
+        "failures": {
+          "seat_miss": 9,
+          "unstable_or_not_clear": 1
+        },
+        "median_xy_mm": 7.313579711811938
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 122.28626044967969,
+            "xy_mm": 11.113124090019031,
+            "z_mm": 5.995011198126648,
+            "angle_deg": 0.06933521675706147
+          },
+          "steps": 89,
+          "wall_s": 2.3952712190221064,
+          "command_ms_p50_p95": [
+            3.820311016170308,
+            11.938687396468591
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 122.23426952485423,
+            "xy_mm": 5.285518555797943,
+            "z_mm": 3.028056638313653,
+            "angle_deg": 3.4769949180100386
+          },
+          "steps": 89,
+          "wall_s": 2.4756290479854215,
+          "command_ms_p50_p95": [
+            4.031108022900298,
+            12.299675017129628
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 121.97022754931336,
+            "xy_mm": 7.402629538222412,
+            "z_mm": 3.0945633841472087,
+            "angle_deg": 3.5525718047725086
+          },
+          "steps": 89,
+          "wall_s": 2.415127296000719,
+          "command_ms_p50_p95": [
+            3.7168340058997273,
+            11.864429200068113
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 123.59640898287533,
+            "xy_mm": 9.149272964982728,
+            "z_mm": 3.151020162544288,
+            "angle_deg": 3.618074511246401
+          },
+          "steps": 89,
+          "wall_s": 2.4445038310077507,
+          "command_ms_p50_p95": [
+            3.868861007504165,
+            13.397704809904097
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 126.29589244661827,
+            "xy_mm": 18.752639475981244,
+            "z_mm": 5.995980668615952,
+            "angle_deg": 0.46746775700525345
+          },
+          "steps": 89,
+          "wall_s": 2.432784703996731,
+          "command_ms_p50_p95": [
+            3.9319090137723833,
+            11.857747397152707
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 122.57496456703046,
+            "xy_mm": 6.07954526491026,
+            "z_mm": 3.0171737152690086,
+            "angle_deg": 4.174049068961317
+          },
+          "steps": 89,
+          "wall_s": 2.594791018986143,
+          "command_ms_p50_p95": [
+            4.134133021580055,
+            14.854550606105477
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "unstable_or_not_clear",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 0,
+            "max_lift_mm": 122.21912050480464,
+            "xy_mm": 4.12098254430106,
+            "z_mm": -0.0033473517278559406,
+            "angle_deg": 0.04045572562051496
+          },
+          "steps": 89,
+          "wall_s": 2.9317231430031825,
+          "command_ms_p50_p95": [
+            4.404230014188215,
+            16.339220409281552
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 119.95228493920074,
+            "xy_mm": 11.917607694665989,
+            "z_mm": 3.2487467160930845,
+            "angle_deg": 3.730727651150372
+          },
+          "steps": 89,
+          "wall_s": 2.748109084990574,
+          "command_ms_p50_p95": [
+            4.427578998729587,
+            16.64844461483881
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 121.28427164721991,
+            "xy_mm": 7.2245298854014655,
+            "z_mm": 3.089316467339426,
+            "angle_deg": 3.5476021570470038
+          },
+          "steps": 89,
+          "wall_s": 2.4275898830092046,
+          "command_ms_p50_p95": [
+            3.9487709873355925,
+            12.330511392792683
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 122.15181887290844,
+            "xy_mm": 6.980835367834166,
+            "z_mm": 3.0617378520290672,
+            "angle_deg": 4.235591961323534
+          },
+          "steps": 89,
+          "wall_s": 2.447336095996434,
+          "command_ms_p50_p95": [
+            3.7933650019112974,
+            13.024493405828249
+          ]
+        }
+      ]
+    },
+    "guided": {
+      "summary": {
+        "attempts": 10,
+        "successes": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 10
+        },
+        "failures": {},
+        "median_xy_mm": 1.7055392617187632
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.85509223138499,
+            "xy_mm": 1.9300778213540517,
+            "z_mm": -0.003347351727897574,
+            "angle_deg": 0.0007797417068379976
+          },
+          "steps": 89,
+          "wall_s": 2.533305126009509,
+          "command_ms_p50_p95": [
+            4.912130010779947,
+            13.390509196324272
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.98196572546522,
+            "xy_mm": 0.8063595326659742,
+            "z_mm": -0.0033473517279947185,
+            "angle_deg": 0.0009664370729548399
+          },
+          "steps": 89,
+          "wall_s": 2.556104104995029,
+          "command_ms_p50_p95": [
+            4.619227023795247,
+            15.544538397807626
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.87799224565553,
+            "xy_mm": 1.553165182533586,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.0009369379057071935
+          },
+          "steps": 89,
+          "wall_s": 2.4774295300012454,
+          "command_ms_p50_p95": [
+            5.125880008563399,
+            12.53865480539389
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.96313710812262,
+            "xy_mm": 1.6289329731795485,
+            "z_mm": -0.003347351727897574,
+            "angle_deg": 0.0010718188800554452
+          },
+          "steps": 89,
+          "wall_s": 2.524536701006582,
+          "command_ms_p50_p95": [
+            4.521096998360008,
+            13.590674387523904
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.84748625801217,
+            "xy_mm": 1.2163372278560947,
+            "z_mm": -0.0033473517279947185,
+            "angle_deg": 0.0008432967402759483
+          },
+          "steps": 89,
+          "wall_s": 2.5196936410211492,
+          "command_ms_p50_p95": [
+            4.722398996818811,
+            14.00664881221018
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.88599016284199,
+            "xy_mm": 1.998862719999191,
+            "z_mm": -0.0033473517278698184,
+            "angle_deg": 0.0007738260702607699
+          },
+          "steps": 89,
+          "wall_s": 2.653343704994768,
+          "command_ms_p50_p95": [
+            4.9147389945574105,
+            12.935476988786831
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.90203529512691,
+            "xy_mm": 1.782145550257978,
+            "z_mm": -0.0033473517278698184,
+            "angle_deg": 0.0009466636645678253
+          },
+          "steps": 89,
+          "wall_s": 2.582021359994542,
+          "command_ms_p50_p95": [
+            4.654693999327719,
+            13.447910192189738
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.9059173561901,
+            "xy_mm": 1.8056559545521897,
+            "z_mm": -0.0033473517278698184,
+            "angle_deg": 0.00044524766330142384
+          },
+          "steps": 89,
+          "wall_s": 2.946443861001171,
+          "command_ms_p50_p95": [
+            6.108069006586447,
+            18.54157758061774
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.91905980804346,
+            "xy_mm": 1.4012848376275324,
+            "z_mm": -0.0033473517278559406,
+            "angle_deg": 0.0009433746782465776
+          },
+          "steps": 89,
+          "wall_s": 3.1273537160013802,
+          "command_ms_p50_p95": [
+            6.765393016394228,
+            18.601669196505096
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "panel_mount",
+              "score": 0.9472030866174568,
+              "gap": 0.9266249054388063
+            },
+            "corrected_ticks": 84
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.85728383698479,
+            "xy_mm": 2.679698407757066,
+            "z_mm": -0.003347351727897574,
+            "angle_deg": 0.0007801566629366827
+          },
+          "steps": 89,
+          "wall_s": 2.642353269009618,
+          "command_ms_p50_p95": [
+            5.147095012944192,
+            15.027534007094797
+          ]
+        }
+      ]
+    },
+    "aligned": {
+      "summary": {
+        "attempts": 10,
+        "successes": 9,
+        "rate": 0.9,
+        "wilson95": [
+          0.5958436145024278,
+          0.9821242504842789
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 9
+        },
+        "failures": {
+          "seat_miss": 1
+        },
+        "median_xy_mm": 0.4700528793639601
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.13373621716475,
+            "xy_mm": 0.5801758888811267,
+            "z_mm": -0.0033473517278698184,
+            "angle_deg": 0.0008607749119480849
+          },
+          "steps": 89,
+          "wall_s": 2.212219934008317,
+          "command_ms_p50_p95": [
+            3.4730909974314272,
+            12.00091299251653
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 121.61534429702361,
+            "xy_mm": 0.4016641685953128,
+            "z_mm": -0.003347351727897574,
+            "angle_deg": 0.0037858892027277714
+          },
+          "steps": 89,
+          "wall_s": 2.2287041309755296,
+          "command_ms_p50_p95": [
+            3.542574995663017,
+            11.495788593310863
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 121.53631827143943,
+            "xy_mm": 0.2889124536552294,
+            "z_mm": -0.003347351727897574,
+            "angle_deg": 0.0007228110415956112
+          },
+          "steps": 89,
+          "wall_s": 2.1749271340086125,
+          "command_ms_p50_p95": [
+            3.7389060016721487,
+            11.099276808090506
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 123.15897605571128,
+            "xy_mm": 1.0816760456198857,
+            "z_mm": -0.0033473517278698184,
+            "angle_deg": 0.004060550334025036
+          },
+          "steps": 89,
+          "wall_s": 2.035838201001752,
+          "command_ms_p50_p95": [
+            3.3495299867354333,
+            9.83349300804548
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 126.74058403926297,
+            "xy_mm": 18.477847375257706,
+            "z_mm": 3.4836156611294937,
+            "angle_deg": 3.998587120343738
+          },
+          "steps": 89,
+          "wall_s": 2.0304906709934585,
+          "command_ms_p50_p95": [
+            3.0018440156709403,
+            10.793575801653787
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.19142765768635,
+            "xy_mm": 0.06480700186118137,
+            "z_mm": -0.0033473517278698184,
+            "angle_deg": 0.0008393511201096126
+          },
+          "steps": 89,
+          "wall_s": 2.0466282069974113,
+          "command_ms_p50_p95": [
+            3.164407011354342,
+            10.136595409130676
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 120.51452779777802,
+            "xy_mm": 0.0931568957716452,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.000533484888159547
+          },
+          "steps": 89,
+          "wall_s": 2.013969503022963,
+          "command_ms_p50_p95": [
+            2.973094000481069,
+            10.670993197709317
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 120.41354963849221,
+            "xy_mm": 0.7875046631535876,
+            "z_mm": -0.0033473517278559406,
+            "angle_deg": 0.06719446125852245
+          },
+          "steps": 89,
+          "wall_s": 2.016770843008999,
+          "command_ms_p50_p95": [
+            3.1488959793932736,
+            10.223185201175507
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.99957843473783,
+            "xy_mm": 0.01575527184608343,
+            "z_mm": -0.003347351727883696,
+            "angle_deg": 0.0039650251911917
+          },
+          "steps": 89,
+          "wall_s": 1.9322954039962497,
+          "command_ms_p50_p95": [
+            2.8553279989864677,
+            8.812550007132812
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "panel_mount",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+          "spec": {
+            "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+            "x": 0.0415,
+            "y": 0.05,
+            "base": 0.001646,
+            "rim": 0.006,
+            "gap": 0.004,
+            "xy_tol": 0.004,
+            "angle_deg": 3
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 121.27316067756719,
+            "xy_mm": 0.5384415901326074,
+            "z_mm": -0.0033473517278559406,
+            "angle_deg": 0.0006673779900157121
+          },
+          "steps": 89,
+          "wall_s": 1.849259484995855,
+          "command_ms_p50_p95": [
+            2.8532909927889705,
+            9.087443008320406
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3669 @@
+{
+  "selection": {
+    "task": "peg_in_hole",
+    "split": "val",
+    "mujoco": "4.1.0",
+    "device": "cpu",
+    "attempts": 3,
+    "weights": {
+      "pocket_peg_in_hole.pt": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+      "grounded.npz": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb"
+    },
+    "policy": "aligned",
+    "practice": {
+      "pocket": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 2,
+          "success": 2
+        },
+        "first_miss": {
+          "seated": 1
+        }
+      },
+      "aligned": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 3,
+          "success": 3
+        },
+        "first_miss": {}
+      },
+      "guided": {
+        "reached": {
+          "grasp": 3,
+          "lift": 3,
+          "aligned": 3,
+          "seated": 3,
+          "success": 3
+        },
+        "first_miss": {}
+      }
+    },
+    "next_practice": null
+  },
+  "results": {
+    "expert": {
+      "summary": {
+        "attempts": 10,
+        "successes": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 10
+        },
+        "failures": {},
+        "median_xy_mm": 0.41150847094730936
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.8393011641822,
+            "xy_mm": 0.4198917998582893,
+            "z_mm": -0.004372008969674712,
+            "angle_deg": 0.0008915751793447225
+          },
+          "steps": 89,
+          "wall_s": 0.5429725360008888
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.93568927477988,
+            "xy_mm": 0.4298399410593652,
+            "z_mm": -0.0043720089697163456,
+            "angle_deg": 0.0009629461604704425
+          },
+          "steps": 89,
+          "wall_s": 0.5095354500226676
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.88294331992827,
+            "xy_mm": 0.35772011671377757,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.0009304660063923178
+          },
+          "steps": 89,
+          "wall_s": 0.4880030899948906
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.91296181926863,
+            "xy_mm": 0.4016148965237841,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.0009939098745136525
+          },
+          "steps": 89,
+          "wall_s": 0.5441246819973458
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.83703934736457,
+            "xy_mm": 0.4219878298958912,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.0008594698053841032
+          },
+          "steps": 89,
+          "wall_s": 0.4752004310139455
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.8915011213901,
+            "xy_mm": 0.47644616586641014,
+            "z_mm": -0.0043720089697163456,
+            "angle_deg": 0.0008044396471784074
+          },
+          "steps": 89,
+          "wall_s": 0.481700740987435
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.91097216865684,
+            "xy_mm": 0.3946235817176473,
+            "z_mm": -0.0043720089697163456,
+            "angle_deg": 0.0009804176871289938
+          },
+          "steps": 89,
+          "wall_s": 0.5453665720124263
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.93666519894839,
+            "xy_mm": 0.4031251420363294,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.0010604817281437925
+          },
+          "steps": 89,
+          "wall_s": 0.5087518910004292
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.90191108900433,
+            "xy_mm": 0.37823117748285345,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.0010548966809023612
+          },
+          "steps": 89,
+          "wall_s": 0.4573883020202629
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "expert",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": null,
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.87540249586495,
+            "xy_mm": 0.45056235491118213,
+            "z_mm": -0.0043720089697163456,
+            "angle_deg": 0.0008201934627977034
+          },
+          "steps": 89,
+          "wall_s": 0.46697803199640475
+        }
+      ]
+    },
+    "pocket": {
+      "summary": {
+        "attempts": 10,
+        "successes": 3,
+        "rate": 0.3,
+        "wilson95": [
+          0.10778928748621182,
+          0.6032267800204347
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 3
+        },
+        "failures": {
+          "seat_miss": 7
+        },
+        "median_xy_mm": 2.7107894269461346
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 125.25465421804508,
+            "xy_mm": 3.1254085639819107,
+            "z_mm": 42.60501207672879,
+            "angle_deg": 110.17281589490624
+          },
+          "steps": 89,
+          "wall_s": 1.3198195380100515,
+          "command_ms_p50_p95": [
+            2.734414010774344,
+            8.137038204586132
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.99673124259758,
+            "xy_mm": 2.03312954122335,
+            "z_mm": -0.004372008969674712,
+            "angle_deg": 0.7746169673903907
+          },
+          "steps": 89,
+          "wall_s": 1.282414483022876,
+          "command_ms_p50_p95": [
+            2.5875289866235107,
+            7.854374597081913
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 5,
+            "max_lift_mm": 122.03281714380812,
+            "xy_mm": 2.861818878798889,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.4405321640957184
+          },
+          "steps": 89,
+          "wall_s": 1.3260361379943788,
+          "command_ms_p50_p95": [
+            2.814067993313074,
+            8.57483599684201
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 123.90834815080493,
+            "xy_mm": 1.6380943787304119,
+            "z_mm": 42.47735740871234,
+            "angle_deg": 110.06624844890389
+          },
+          "steps": 89,
+          "wall_s": 1.301803264010232,
+          "command_ms_p50_p95": [
+            2.518274006433785,
+            8.372383797541259
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 127.76056057939519,
+            "xy_mm": 2.55975997509338,
+            "z_mm": 42.783474608511504,
+            "angle_deg": 110.31236509743205
+          },
+          "steps": 89,
+          "wall_s": 1.295929793996038,
+          "command_ms_p50_p95": [
+            2.5737970136106014,
+            8.575525792548431
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 123.97971300116922,
+            "xy_mm": 3.1718485216627057,
+            "z_mm": -0.0043720089697163456,
+            "angle_deg": 0.07210800769750571
+          },
+          "steps": 89,
+          "wall_s": 1.297332031012047,
+          "command_ms_p50_p95": [
+            2.6622749865055084,
+            8.054977393476292
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 121.98514316459621,
+            "xy_mm": 3.959664499311891,
+            "z_mm": -0.0043720089697163456,
+            "angle_deg": 0.40507132192218226
+          },
+          "steps": 89,
+          "wall_s": 1.3758339300111402,
+          "command_ms_p50_p95": [
+            2.8467740048654377,
+            8.482331607956437
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 123.4346524593424,
+            "xy_mm": 3.8750786620836095,
+            "z_mm": 42.18467716455906,
+            "angle_deg": 109.61691962985664
+          },
+          "steps": 89,
+          "wall_s": 1.2492562789993826,
+          "command_ms_p50_p95": [
+            2.635618991916999,
+            7.126070995582267
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 122.68801843068525,
+            "xy_mm": 1.7546315581658596,
+            "z_mm": 42.53866608416457,
+            "angle_deg": 110.11564408254323
+          },
+          "steps": 89,
+          "wall_s": 1.318043495004531,
+          "command_ms_p50_p95": [
+            2.5842209870461375,
+            8.478093595476821
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "pocket",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 124.0754974281233,
+            "xy_mm": 2.3687406920290193,
+            "z_mm": -0.004372008969744101,
+            "angle_deg": 0.41325379144236457
+          },
+          "steps": 89,
+          "wall_s": 1.3012443099869415,
+          "command_ms_p50_p95": [
+            2.660836005816236,
+            8.36361080291681
+          ]
+        }
+      ]
+    },
+    "guided": {
+      "summary": {
+        "attempts": 10,
+        "successes": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 10
+        },
+        "failures": {},
+        "median_xy_mm": 1.0780585902294733
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.9378827227093,
+            "xy_mm": 0.9311394932412373,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 3.4844378344350715
+          },
+          "steps": 89,
+          "wall_s": 1.7210452069994062,
+          "command_ms_p50_p95": [
+            4.146229999605566,
+            16.316000209189944
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 120.00372101480822,
+            "xy_mm": 0.7622508999788924,
+            "z_mm": -0.00437200896968859,
+            "angle_deg": 0.0011256013945684944
+          },
+          "steps": 89,
+          "wall_s": 2.5436574619961902,
+          "command_ms_p50_p95": [
+            5.989979981677607,
+            24.485044390894473
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.92417472627773,
+            "xy_mm": 0.7207028912892054,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.00014072510436901863
+          },
+          "steps": 89,
+          "wall_s": 1.3734841349942144,
+          "command_ms_p50_p95": [
+            3.3235969895031303,
+            10.477850586175913
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.99874654896256,
+            "xy_mm": 2.7904722401336173,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.14128314396846758
+          },
+          "steps": 89,
+          "wall_s": 1.4446770820068195,
+          "command_ms_p50_p95": [
+            3.393588005565107,
+            10.570691397879273
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.92670361553643,
+            "xy_mm": 1.1676806350987643,
+            "z_mm": -0.00437200896968859,
+            "angle_deg": 0.0007293406035560799
+          },
+          "steps": 89,
+          "wall_s": 1.3400589669763576,
+          "command_ms_p50_p95": [
+            3.129482996882871,
+            8.034444809891284
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.97718803434928,
+            "xy_mm": 2.552575234279678,
+            "z_mm": -0.004372008969674712,
+            "angle_deg": 1.2639275436616355
+          },
+          "steps": 89,
+          "wall_s": 1.3086697979888413,
+          "command_ms_p50_p95": [
+            3.0827980081085116,
+            8.187492401339114
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.9864639395366,
+            "xy_mm": 0.988436545360182,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 1.332186493943055
+          },
+          "steps": 89,
+          "wall_s": 1.3142210510268342,
+          "command_ms_p50_p95": [
+            2.8917400049977005,
+            9.208923188271
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.98164004996143,
+            "xy_mm": 1.874514402884186,
+            "z_mm": -0.004372008969660834,
+            "angle_deg": 0.0006561804539933322
+          },
+          "steps": 89,
+          "wall_s": 1.2605271259963047,
+          "command_ms_p50_p95": [
+            2.8736570093315095,
+            8.119942410849033
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 83
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.93096060679245,
+            "xy_mm": 0.9751077050688286,
+            "z_mm": -0.00437200896968859,
+            "angle_deg": 0.0016188547973873494
+          },
+          "steps": 89,
+          "wall_s": 1.2832440700149164,
+          "command_ms_p50_p95": [
+            2.8429559897631407,
+            7.688057201448828
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "guided",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "pocket": {
+              "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+              "source": "expert",
+              "training_gravity": "earth",
+              "updates": 3000,
+              "seed": 7
+            },
+            "guide": {
+              "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+              "language_head": "peg_in_hole",
+              "score": 0.9402336320363619,
+              "gap": 0.9198582092898537
+            },
+            "corrected_ticks": 82
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 119.97446273868661,
+            "xy_mm": 1.2126191480232287,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 1.125627213727955
+          },
+          "steps": 89,
+          "wall_s": 1.2717581469914876,
+          "command_ms_p50_p95": [
+            2.9914070037193596,
+            7.5213304022327065
+          ]
+        }
+      ]
+    },
+    "aligned": {
+      "summary": {
+        "attempts": 10,
+        "successes": 8,
+        "rate": 0.8,
+        "wilson95": [
+          0.49015684672072346,
+          0.9433190520193067
+        ],
+        "stages": {
+          "grasp": 10,
+          "lift": 10,
+          "aligned": 10,
+          "seated": 8
+        },
+        "failures": {
+          "seat_miss": 2
+        },
+        "median_xy_mm": 0.30545491497560895
+      },
+      "trials": [
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 0,
+          "layout": [
+            [
+              0.6416290300491259,
+              -0.12262496488153032,
+              0.12
+            ],
+            [
+              0.5600099099937724,
+              0.14071997119984753,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 123.83210771633135,
+            "xy_mm": 0.055921354385795756,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.004023689817157168
+          },
+          "steps": 89,
+          "wall_s": 1.2660086459945887,
+          "command_ms_p50_p95": [
+            2.4359039962291718,
+            7.037879398558289
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 1,
+          "layout": [
+            [
+              0.6330910676124194,
+              -0.1522751271078822,
+              0.12
+            ],
+            [
+              0.6355581222263947,
+              0.14336458338766533,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 122.28590091057464,
+            "xy_mm": 0.21997792457357915,
+            "z_mm": -0.004372008969619201,
+            "angle_deg": 0.001506794145424791
+          },
+          "steps": 89,
+          "wall_s": 1.2425684339832515,
+          "command_ms_p50_p95": [
+            2.4275009927805513,
+            7.649957801913842
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 2,
+          "layout": [
+            [
+              0.6374324679361089,
+              -0.1250469063604399,
+              0.12
+            ],
+            [
+              0.6387869531170225,
+              0.12579744492187217,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 120.9251446638161,
+            "xy_mm": 0.3909319053776387,
+            "z_mm": -0.00437200896968859,
+            "angle_deg": 0.0007119591765225517
+          },
+          "steps": 89,
+          "wall_s": 1.2641787199827377,
+          "command_ms_p50_p95": [
+            2.6180220011156052,
+            7.540675991913304
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 3,
+          "layout": [
+            [
+              0.6370189680744595,
+              -0.1536251779819125,
+              0.12
+            ],
+            [
+              0.6416422376318865,
+              0.12719542717788854,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 123.49475016894598,
+            "xy_mm": 1.0036169106867026,
+            "z_mm": -0.004372008969702468,
+            "angle_deg": 0.0017754181404043003
+          },
+          "steps": 89,
+          "wall_s": 1.4027268609788734,
+          "command_ms_p50_p95": [
+            2.9286039934959263,
+            10.47646038350649
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 4,
+          "layout": [
+            [
+              0.6351076620528285,
+              -0.14287372366497972,
+              0.12
+            ],
+            [
+              0.5597602388725419,
+              0.1206212841493964,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 126.85400964277233,
+            "xy_mm": 2.636066000419486,
+            "z_mm": 43.00380032340043,
+            "angle_deg": 110.50162630570254
+          },
+          "steps": 89,
+          "wall_s": 1.3599604219780304,
+          "command_ms_p50_p95": [
+            2.7187390078324825,
+            9.013254998717457
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 5,
+          "layout": [
+            [
+              0.6399632065291718,
+              -0.13250744220228788,
+              0.12
+            ],
+            [
+              0.5658647099711894,
+              0.16655466667053054,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 123.83678377804667,
+            "xy_mm": 0.1056466709792092,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.0002956572649690428
+          },
+          "steps": 89,
+          "wall_s": 1.5113987389777321,
+          "command_ms_p50_p95": [
+            3.0734780011698604,
+            11.634561797836788
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 6,
+          "layout": [
+            [
+              0.6373873605951305,
+              -0.13009832171701835,
+              0.12
+            ],
+            [
+              0.6345225596492543,
+              0.144871737758147,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 120.83010227913438,
+            "xy_mm": 0.1200117518030638,
+            "z_mm": -0.004372008969646957,
+            "angle_deg": 0.0013785533848329288
+          },
+          "steps": 89,
+          "wall_s": 1.4759566530119628,
+          "command_ms_p50_p95": [
+            2.9285249765962362,
+            9.675251401495187
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 7,
+          "layout": [
+            [
+              0.559494732136816,
+              -0.1309948484406003,
+              0.12
+            ],
+            [
+              0.5664074714522964,
+              0.12319653663565923,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": false,
+            "reason": "seat_miss",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": false,
+            "stable_steps": 0,
+            "max_lift_mm": 122.49108889413365,
+            "xy_mm": 3.099674861487171,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.025584627479279105
+          },
+          "steps": 89,
+          "wall_s": 1.4791841300029773,
+          "command_ms_p50_p95": [
+            3.174726996803656,
+            10.112723388010634
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 8,
+          "layout": [
+            [
+              0.6382100255256316,
+              -0.13466443086024787,
+              0.12
+            ],
+            [
+              0.6416999730896203,
+              0.13188807469633382,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 120.5386624969905,
+            "xy_mm": 0.020427784033893316,
+            "z_mm": -0.00437200896968859,
+            "angle_deg": 0.001083976521218791
+          },
+          "steps": 89,
+          "wall_s": 1.5819818320160266,
+          "command_ms_p50_p95": [
+            3.3349579898640513,
+            10.74869039002806
+          ]
+        },
+        {
+          "schema": 1,
+          "task": "peg_in_hole",
+          "gravity": "earth",
+          "gravity_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+          "spec": {
+            "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+            "x": 0.009,
+            "y": 0.009,
+            "base": 0.03,
+            "rim": 0.025,
+            "gap": 0.003,
+            "xy_tol": 0.003,
+            "angle_deg": 5
+          },
+          "split": "test",
+          "index": 9,
+          "layout": [
+            [
+              0.6367895608916592,
+              -0.1204397753281382,
+              0.12
+            ],
+            [
+              0.5620574822289787,
+              0.16345228013521987,
+              0.12
+            ]
+          ],
+          "source": "aligned",
+          "dt": 0.1,
+          "mujoco": "4.1.0",
+          "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+          "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+          "camera": {
+            "marker_offset": 0.069,
+            "origin": [
+              0.95,
+              0.0,
+              0.87
+            ],
+            "rotation": [
+              [
+                0.0,
+                -0.9061831399952656,
+                0.4228854653311238
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.4228854653311238,
+                0.9061831399952656
+              ]
+            ],
+            "fovy": 36.0,
+            "resolution": [
+              256,
+              320
+            ]
+          },
+          "policy_info": {
+            "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+            "source": "expert",
+            "training_gravity": "earth",
+            "updates": 3000,
+            "seed": 7
+          },
+          "outcome": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 9,
+            "max_lift_mm": 123.80169122824047,
+            "xy_mm": 0.5843518887819587,
+            "z_mm": -0.004372008969730223,
+            "angle_deg": 0.0007516234493146898
+          },
+          "steps": 89,
+          "wall_s": 1.601487519015791,
+          "command_ms_p50_p95": [
+            3.685842006234452,
+            9.717788989655672
+          ]
+        }
+      ]
+    }
+  }
+}

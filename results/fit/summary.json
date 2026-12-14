@@ -1,0 +1,84 @@
+{
+  "bc": {
+    "n": 50,
+    "ok": 50,
+    "rate": 1.0,
+    "wilson_95": [
+      0.928652,
+      1.0
+    ],
+    "reasons": {
+      "success": 50
+    },
+    "worst_xy_mm": 0.40676442956015674,
+    "median_xy_mm": 0.1805844723053642,
+    "worst_deg": 0.04668592650228335,
+    "shallowest_mm": 18.009836086785178,
+    "min_lift_mm": 132.80842320233234,
+    "max_camera_mm": 0.33103691442938243
+  },
+  "blind": {
+    "n": 50,
+    "ok": 0,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.071348
+    ],
+    "reasons": {
+      "no_paired_lift": 50
+    }
+  },
+  "expert": {
+    "n": 50,
+    "ok": 50,
+    "rate": 1.0,
+    "wilson_95": [
+      0.928652,
+      1.0
+    ],
+    "reasons": {
+      "success": 50
+    },
+    "worst_xy_mm": 0.04773310803530582,
+    "median_xy_mm": 0.015744627624435813,
+    "worst_deg": 0.04646786211797086,
+    "shallowest_mm": 18.009836086785317,
+    "min_lift_mm": 132.80987102346165
+  },
+  "dim": {
+    "n": 10,
+    "ok": 10,
+    "rate": 1.0,
+    "wilson_95": [
+      0.722467,
+      1.0
+    ],
+    "reasons": {
+      "success": 10
+    },
+    "worst_xy_mm": 0.40010780495334275,
+    "median_xy_mm": 0.21161297816416613,
+    "worst_deg": 0.04429594950953613,
+    "shallowest_mm": 18.009836086785484,
+    "min_lift_mm": 132.80863729733682,
+    "max_camera_mm": 0.2602053564288993
+  },
+  "pixel": {
+    "n": 10,
+    "ok": 0,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.277533
+    ],
+    "reasons": {
+      "no_paired_lift": 10
+    },
+    "max_camera_mm": 5.141131331705392
+  },
+  "checkpoint_sha256": "fe42205913da46a63cd07b80107192198d78c9f7537d0072716595fe0577e708",
+  "duration_s": 17.96,
+  "train": 96,
+  "train_frames": 43104
+}

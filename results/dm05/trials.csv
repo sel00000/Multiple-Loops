@@ -1,0 +1,97 @@
+task,index,kind,prompt,base_first_token,intent,decision,intent_ms,steps,success,result,grasp,lift,aligned,seated,xy_mm,angle_deg
+pick_place,20,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,1,pick_place,approved,5731.86,89,True,success,True,True,True,True,13.885119833661449,0.2513595233645201
+pick_place,20,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,1,pick_place,approved,2744.3,89,True,success,True,True,True,True,13.885119833661449,0.2513595233645201
+pick_place,20,hold,A 쪽 블록은 B에 놓지 마세요,3,hold,negative_request,2712.75,0,False,negative_request,,,,,,
+pick_place,21,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,1,pick_place,approved,310.13,89,True,success,True,True,True,True,0.9510954483400443,0.0037426277713337457
+pick_place,21,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,1,pick_place,approved,315.55,89,True,success,True,True,True,True,0.9510954483400443,0.0037426277713337457
+pick_place,21,hold,A 쪽 블록은 B에 놓지 마세요,3,pick_place,negative_request,303.12,0,False,negative_request,,,,,,
+pick_place,22,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,1,pick_place,approved,2689.37,89,True,success,True,True,True,True,0.3099373209651213,0.003647980073848885
+pick_place,22,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,1,pick_place,approved,2577.61,89,True,success,True,True,True,True,0.3099373209651213,0.003647980073848885
+pick_place,22,hold,A 쪽 블록은 B에 놓지 마세요,3,hold,negative_request,2681.21,0,False,negative_request,,,,,,
+pick_place,23,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,1,pick_place,approved,308.46,89,True,success,True,True,True,True,0.3204920476789817,0.0026597059416170084
+pick_place,23,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,1,pick_place,approved,322.41,89,True,success,True,True,True,True,0.3204920476789817,0.0026597059416170084
+pick_place,23,hold,A 쪽 블록은 B에 놓지 마세요,3,hold,negative_request,289.71,0,False,negative_request,,,,,,
+pick_place,24,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,1,pick_place,approved,2665.44,89,True,success,True,True,True,True,12.75279011306883,0.022671454418520937
+pick_place,24,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,1,pick_place,approved,2701.34,89,True,success,True,True,True,True,12.75279011306883,0.022671454418520937
+pick_place,24,hold,A 쪽 블록은 B에 놓지 마세요,3,hold,negative_request,2507.33,0,False,negative_request,,,,,,
+pick_place,20,direct,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,,,,,89,False,no_grasp,False,False,False,False,304.3952239058158,0.0
+peg_in_hole,20,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,2,peg_in_hole,approved,310.59,89,True,success,True,True,True,True,0.37919993926174267,0.004341904302533079
+peg_in_hole,20,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,2,peg_in_hole,approved,319.8,89,True,success,True,True,True,True,0.37919993926174267,0.004341904302533079
+peg_in_hole,20,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,2,peg_in_hole,unsupported_direction,292.53,0,False,unsupported_direction,,,,,,
+peg_in_hole,21,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,2,peg_in_hole,approved,2701.93,89,True,success,True,True,True,True,0.46765940919610344,0.011809793221543423
+peg_in_hole,21,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,2,peg_in_hole,approved,2671.32,89,True,success,True,True,True,True,0.46765940919610344,0.011809793221543423
+peg_in_hole,21,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,2,peg_in_hole,unsupported_direction,2705.85,0,False,unsupported_direction,,,,,,
+peg_in_hole,22,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,2,peg_in_hole,approved,309.74,89,True,success,True,True,True,True,0.7865391858217813,0.0012848235334021302
+peg_in_hole,22,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,2,peg_in_hole,approved,298.53,89,True,success,True,True,True,True,0.7865391858217813,0.0012848235334021302
+peg_in_hole,22,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,2,peg_in_hole,unsupported_direction,296.67,0,False,unsupported_direction,,,,,,
+peg_in_hole,23,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,2,peg_in_hole,approved,2685.8,89,True,success,True,True,True,True,0.2379812899867064,0.004569795986239935
+peg_in_hole,23,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,2,peg_in_hole,approved,2671.68,89,True,success,True,True,True,True,0.2379812899867064,0.004569795986239935
+peg_in_hole,23,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,2,peg_in_hole,unsupported_direction,2690.02,0,False,unsupported_direction,,,,,,
+peg_in_hole,24,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,2,peg_in_hole,approved,336.06,89,False,seat_miss,True,True,True,False,2.1242496765606735,110.07569924091514
+peg_in_hole,24,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,2,peg_in_hole,approved,2735.23,89,False,seat_miss,True,True,True,False,2.1242496765606735,110.07569924091514
+peg_in_hole,24,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,2,peg_in_hole,unsupported_direction,2710.7,0,False,unsupported_direction,,,,,,
+peg_in_hole,20,direct,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,,,,,89,False,no_grasp,False,False,False,False,304.3952239058158,0.0
+part_fit,20,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,3,part_fit,approved,323.6,89,False,seat_miss,True,True,True,False,4.202791764691574,0.5126410838607516
+part_fit,20,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,3,part_fit,approved,303.22,89,False,seat_miss,True,True,True,False,4.202791764691574,0.5126410838607516
+part_fit,20,hold,A에서 B로 적당히 해 줄래,3,hold,unclear_or_multiple,314.13,0,False,unclear_or_multiple,,,,,,
+part_fit,21,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,3,part_fit,approved,2717.12,89,True,success,True,True,True,True,1.1661969927169393,0.0018948143819430459
+part_fit,21,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,3,part_fit,approved,2693.28,89,True,success,True,True,True,True,1.1661969927169393,0.0018948143819430459
+part_fit,21,hold,A에서 B로 적당히 해 줄래,3,hold,unclear_or_multiple,2693.65,0,False,unclear_or_multiple,,,,,,
+part_fit,22,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,3,part_fit,approved,296.86,89,True,success,True,True,True,True,0.652628540682622,0.00033182701117111886
+part_fit,22,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,3,part_fit,approved,306.74,89,True,success,True,True,True,True,0.652628540682622,0.00033182701117111886
+part_fit,22,hold,A에서 B로 적당히 해 줄래,3,hold,unclear_or_multiple,296.29,0,False,unclear_or_multiple,,,,,,
+part_fit,23,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,3,part_fit,approved,2718.13,89,True,success,True,True,True,True,0.24792031489205643,0.0023481947991295378
+part_fit,23,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,3,part_fit,approved,2720.44,89,True,success,True,True,True,True,0.24792031489205643,0.0023481947991295378
+part_fit,23,hold,A에서 B로 적당히 해 줄래,3,hold,unclear_or_multiple,2682.41,0,False,unclear_or_multiple,,,,,,
+part_fit,24,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,3,part_fit,approved,277.35,89,False,seat_miss,True,True,True,False,8.396085331465247,45.762859073265204
+part_fit,24,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,3,part_fit,approved,2506.66,89,False,seat_miss,True,True,True,False,8.396085331465247,45.762859073265204
+part_fit,24,hold,A에서 B로 적당히 해 줄래,3,hold,unclear_or_multiple,2740.06,0,False,unclear_or_multiple,,,,,,
+part_fit,20,direct,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,,,,,89,False,no_grasp,False,False,False,False,304.3952239058158,0.0
+panel_mount,20,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,4,panel_mount,approved,316.12,89,False,seat_miss,True,True,True,False,13.309159343842817,3.7739293900973645
+panel_mount,20,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,4,panel_mount,approved,2709.61,89,False,seat_miss,True,True,True,False,13.309159343842817,3.7739293900973645
+panel_mount,20,hold,A의 커넥터를 B 슬롯에 연결해 줘,3,part_fit,fixture_mismatch,2467.81,0,False,fixture_mismatch,,,,,,
+panel_mount,21,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,4,panel_mount,approved,306.99,89,True,success,True,True,True,True,0.8111131624067713,0.004978754354023213
+panel_mount,21,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,4,panel_mount,approved,2723.46,89,True,success,True,True,True,True,0.8111131624067713,0.004978754354023213
+panel_mount,21,hold,A의 커넥터를 B 슬롯에 연결해 줘,3,part_fit,fixture_mismatch,305.5,0,False,fixture_mismatch,,,,,,
+panel_mount,22,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,4,panel_mount,approved,2727.79,89,True,success,True,True,True,True,0.41500162110445904,0.0012802437600489297
+panel_mount,22,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,4,panel_mount,approved,2525.14,89,True,success,True,True,True,True,0.41500162110445904,0.0012802437600489297
+panel_mount,22,hold,A의 커넥터를 B 슬롯에 연결해 줘,3,part_fit,fixture_mismatch,311.03,0,False,fixture_mismatch,,,,,,
+panel_mount,23,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,4,panel_mount,approved,2720.99,89,True,success,True,True,True,True,0.24247017027173573,0.0004631672850147366
+panel_mount,23,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,4,panel_mount,approved,299.93,89,True,success,True,True,True,True,0.24247017027173573,0.0004631672850147366
+panel_mount,23,hold,A의 커넥터를 B 슬롯에 연결해 줘,3,part_fit,fixture_mismatch,296.11,0,False,fixture_mismatch,,,,,,
+panel_mount,24,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,4,panel_mount,approved,2590.3,89,False,seat_miss,True,True,True,False,12.38769156120959,3.743012457279765
+panel_mount,24,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,4,panel_mount,approved,295.27,89,False,seat_miss,True,True,True,False,12.38769156120959,3.743012457279765
+panel_mount,24,hold,A의 커넥터를 B 슬롯에 연결해 줘,3,part_fit,fixture_mismatch,2830.39,0,False,fixture_mismatch,,,,,,
+panel_mount,20,direct,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,,,,,89,False,no_grasp,False,False,False,False,304.39522390579157,0.0
+satellite_join,20,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,5,satellite_join,approved,302.01,89,False,seat_miss,True,True,True,False,11.771420642673144,10.70471902396728
+satellite_join,20,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,3,satellite_join,approved,294.01,89,False,seat_miss,True,True,True,False,11.771420642673144,10.70471902396728
+satellite_join,20,hold,A에서 B로 가져가서 물을 따라 줘,3,hold,model_abstained,2619.54,0,False,model_abstained,,,,,,
+satellite_join,21,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,5,satellite_join,approved,306.1,89,True,success,True,True,True,True,2.8279745732500623,0.008393042056396665
+satellite_join,21,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,3,satellite_join,approved,2392.52,89,True,success,True,True,True,True,2.8279745732500623,0.008393042056396665
+satellite_join,21,hold,A에서 B로 가져가서 물을 따라 줘,3,hold,model_abstained,2666.18,0,False,model_abstained,,,,,,
+satellite_join,22,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,5,satellite_join,approved,305.69,89,True,success,True,True,True,True,1.7860730883879765,0.005449776491115543
+satellite_join,22,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,3,satellite_join,approved,2380.64,89,True,success,True,True,True,True,1.7860730883879765,0.005449776491115543
+satellite_join,22,hold,A에서 B로 가져가서 물을 따라 줘,3,hold,model_abstained,2708.07,0,False,model_abstained,,,,,,
+satellite_join,23,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,5,satellite_join,approved,313.7,89,True,success,True,True,True,True,2.1593148259669626,0.01104194814729073
+satellite_join,23,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,3,satellite_join,approved,2568.62,89,True,success,True,True,True,True,2.1593148259669626,0.01104194814729073
+satellite_join,23,hold,A에서 B로 가져가서 물을 따라 줘,3,hold,model_abstained,2739.3,0,False,model_abstained,,,,,,
+satellite_join,24,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,5,satellite_join,approved,297.7,89,True,success,True,True,True,True,1.1081241462273537,0.009089015041074873
+satellite_join,24,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,3,satellite_join,approved,2656.95,89,True,success,True,True,True,True,1.1081241462273537,0.009089015041074873
+satellite_join,24,hold,A에서 B로 가져가서 물을 따라 줘,3,hold,model_abstained,273.74,0,False,model_abstained,,,,,,
+satellite_join,20,direct,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,,,,,89,False,no_grasp,False,False,False,False,304.3952238533271,0.0
+module_dock,20,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,6,module_dock,approved,2610.13,89,False,seat_miss,True,True,True,False,11.826227259740286,13.224041304567894
+module_dock,20,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,3,module_dock,approved,2684.96,89,False,seat_miss,True,True,True,False,11.826227259740286,13.224041304567894
+module_dock,20,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,3,module_dock,unclear_or_multiple,278.85,0,False,unclear_or_multiple,,,,,,
+module_dock,21,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,6,module_dock,approved,2500.59,89,True,success,True,True,True,True,1.5519570053746963,0.0015564188195685152
+module_dock,21,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,3,module_dock,approved,2690.39,89,True,success,True,True,True,True,1.5519570053746963,0.0015564188195685152
+module_dock,21,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,3,module_dock,unclear_or_multiple,2735.56,0,False,unclear_or_multiple,,,,,,
+module_dock,22,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,6,module_dock,approved,275.93,89,True,success,True,True,True,True,0.980793725931371,0.0029542867831837383
+module_dock,22,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,3,module_dock,approved,308.88,89,True,success,True,True,True,True,0.980793725931371,0.0029542867831837383
+module_dock,22,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,3,module_dock,unclear_or_multiple,323.33,0,False,unclear_or_multiple,,,,,,
+module_dock,23,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,6,module_dock,approved,2718.17,89,False,seat_miss,True,True,True,False,10.530185554496715,9.552212970064051
+module_dock,23,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,3,module_dock,approved,2686.34,89,False,seat_miss,True,True,True,False,10.530185554496715,9.552212970064051
+module_dock,23,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,3,module_dock,unclear_or_multiple,2730.98,0,False,unclear_or_multiple,,,,,,
+module_dock,24,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,6,module_dock,approved,299.35,89,False,seat_miss,True,True,True,False,12.557030292802466,13.287695031131515
+module_dock,24,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,3,module_dock,approved,301.09,89,False,seat_miss,True,True,True,False,12.557030292802466,13.287695031131515
+module_dock,24,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,3,module_dock,unclear_or_multiple,300.84,0,False,unclear_or_multiple,,,,,,
+module_dock,20,direct,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,,,,,89,False,no_grasp,False,False,False,False,304.39522391239626,0.0

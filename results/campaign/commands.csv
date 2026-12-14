@@ -1,0 +1,37 @@
+﻿vision,task,kind,instruction,n,approved,correct,failures
+language,pick_place,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,3,3,2,ValueError: trajectory_disagreement
+language,pick_place,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,3,3,2,ValueError: trajectory_disagreement
+language,pick_place,hold,A 쪽 블록은 B에 놓지 마세요,3,0,3,
+language,peg_in_hole,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,3,3,3,
+language,peg_in_hole,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,3,3,3,
+language,peg_in_hole,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,3,0,3,
+language,part_fit,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,3,3,3,
+language,part_fit,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,3,3,3,
+language,part_fit,hold,A에서 B로 적당히 해 줄래,3,0,3,
+language,panel_mount,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,3,3,3,
+language,panel_mount,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,3,3,3,
+language,panel_mount,hold,A의 커넥터를 B 슬롯에 연결해 줘,3,0,3,
+language,satellite_join,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,3,3,2,ValueError: trajectory_disagreement
+language,satellite_join,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,3,3,2,ValueError: trajectory_disagreement
+language,satellite_join,hold,A에서 B로 가져가서 물을 따라 줘,3,0,3,
+language,module_dock,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,3,3,2,ValueError: trajectory_disagreement
+language,module_dock,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,3,3,2,ValueError: trajectory_disagreement
+language,module_dock,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,3,0,3,
+language_tags,pick_place,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,3,3,3,
+language_tags,pick_place,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,3,3,3,
+language_tags,pick_place,hold,A 쪽 블록은 B에 놓지 마세요,3,0,3,
+language_tags,peg_in_hole,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,3,3,3,
+language_tags,peg_in_hole,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,3,3,3,
+language_tags,peg_in_hole,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,3,0,3,
+language_tags,part_fit,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,3,3,3,
+language_tags,part_fit,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,3,3,3,
+language_tags,part_fit,hold,A에서 B로 적당히 해 줄래,3,0,3,
+language_tags,panel_mount,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,3,3,3,
+language_tags,panel_mount,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,3,3,3,
+language_tags,panel_mount,hold,A의 커넥터를 B 슬롯에 연결해 줘,3,0,3,
+language_tags,satellite_join,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,3,3,2,ValueError: trajectory_disagreement
+language_tags,satellite_join,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,3,3,2,ValueError: trajectory_disagreement
+language_tags,satellite_join,hold,A에서 B로 가져가서 물을 따라 줘,3,0,3,
+language_tags,module_dock,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,3,3,2,ValueError: trajectory_disagreement
+language_tags,module_dock,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,3,3,2,ValueError: trajectory_disagreement
+language_tags,module_dock,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,3,0,3,

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A0912 양팔 로봇의 정밀 삽입 시험 | MuJoCo 모방학습</title>
+<style>
+@page {size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--ink:#102c41;--body:#28495d;--line:#cddbe1;--soft:#eff5f7;--a:#006e67}
+body{margin:0;background:#dee8ed;color:var(--ink);font:14px/1.55 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+article,details{margin:18px auto;background:white;max-width:210mm;padding:34px 44px 24px}
+article{min-height:296.7mm;display:flex;flex-direction:column;break-after:page}
+article:last-of-type{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;line-height:1.55}
+header{font-weight:700;color:var(--a);border-bottom:2px solid var(--ink);padding-bottom:12px;letter-spacing:.5px}
+header span:last-child{color:var(--ink)}
+footer{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);color:#486379}
+h1,h2,h3,figure,p,ol{margin:0}
+h1,.chapter{font-size:28px;letter-spacing:-.9px;line-height:1.35;margin:15px 0 6px}
+h2,h3{font-size:18px;line-height:1.45;letter-spacing:-.35px;margin:14px 0 5px}
+p{line-height:1.6;color:var(--body)}
+strong{color:var(--ink)}
+img{display:block;width:100%;border-radius:7px}
+figure{min-width:0}
+figcaption,.note{margin-top:6px;color:#4c6879;font-size:12.5px;line-height:1.53}
+.hero{display:grid;grid-template-columns:1.65fr 1fr;gap:13px;margin-top:11px}
+.hero img{aspect-ratio:16/9;object-fit:cover;height:100%}
+.score{display:flex;flex-direction:column;justify-content:space-evenly;background:#102e45;color:#d8eaf2;border-radius:7px;padding:10px 17px;gap:7px}
+.score p{font-size:13px;line-height:1.44;color:#d8eaf2}
+.score b{color:#80ebd7;font-size:33px;letter-spacing:-.7px;line-height:1.35;display:block}
+.score b small{font-weight:400;font-size:16px;color:#d3f8f3;margin-left:7px}
+.score .ci{font-size:12px;color:#d3e5ef}
+.score div{display:flex;justify-content:space-between;align-items:baseline;gap:4px;padding-top:8px;border-top:1px solid #416177;font-size:13px}
+.score strong{font-size:17px;color:#fff}
+.strip,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin-top:11px}
+.strip img{background:#253e53;aspect-ratio:4/3}
+.strip figcaption{font-size:13px;font-weight:700;color:#25465b}
+.metrics{background:var(--ink);border-radius:7px;margin:13px 0 1px;gap:0;padding:11px 6px}
+.metrics div{text-align:center;color:#effcff;font-size:13px}
+.metrics div+div{border-left:1px solid #426478}
+.metrics strong{display:block;font-size:21px;color:#88edd6}
+table{border-collapse:collapse;width:100%;font-size:13.5px;text-align:right;line-height:1.4;margin:8px 0 2px}
+th,td{border-bottom:1px solid var(--line);padding:4px 9px}
+thead{color:#274457;background:var(--soft)}
+th:first-child,td:first-child{text-align:left}
+tbody th{font-weight:500}
+td:last-child{font-weight:700;color:var(--a)}
+.box{border-left:3px solid var(--a);border-radius:0 6px 6px 0;padding:10px 13px;background:#eaf6f4;color:#15524f;font-size:13.5px;margin:10px 0 0}
+.box strong{color:#024d49}
+ol{list-style:none;padding:0;counter-reset:item;color:var(--body)}
+li{counter-increment:item;position:relative;padding:7px 0 7px 33px;border-top:1px solid var(--line);font-size:13.5px}
+li::before{content:counter(item,decimal-leading-zero);position:absolute;left:0;top:9px;color:var(--a);font-weight:bold;font-size:13px}
+details{padding:16px 25px}
+summary{cursor:pointer;color:var(--a);font-weight:700;padding:5px}
+summary:focus-visible{outline:3px solid #216fb3}
+.scroll{overflow:auto}
+details table{min-width:690px}
+details tr:hover{background:var(--soft)}
+caption{font-weight:600;text-align:left;margin:7px 0}
+@media print{body{background:white}article{margin:0;width:210mm;height:296.7mm}details{display:none}}
+@media screen and (max-width:760px){
+ article,details{margin:0 auto 12px;min-height:0;padding:22px 18px}
+ h1,.chapter{font-size:24px}
+ header,footer{font-size:11px;letter-spacing:0}
+ footer{margin-top:18px}
+ .hero{grid-template-columns:1fr}
+ .score{gap:9px}
+ .score b{font-size:28px}
+ .strip{gap:7px}
+ .strip figcaption{font-size:12px}
+ .metrics strong{font-size:17px}
+ .metrics div{font-size:12px}
+ table{font-size:12.5px}
+ th,td{padding:6px 4px}
+}
+@media screen and (max-width:465px){
+ .strip{grid-template-columns:1fr}
+ .strip figure{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:12px;align-items:center}
+ .strip figcaption{margin-top:0;font-size:13px}
+ .metrics{padding:10px 2px}
+ .metrics strong{font-size:16px}
+ .metrics div{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main>
+<article aria-labelledby="title">
+<header><span>A0912　/　Robotiq 2F-85</span><span>01　양팔 정밀 삽입 시험</span></header>
+<h1 id="title">두 팔로 큐브 두 개를 동시에 집어 끼우기</h1>
+<p>중앙 기둥 위 V자형 프레임에 A0912 두 팔을 달고 손목마다 Robotiq 2F-85를 장착했다. 관절과 링크로 움직이는 두 손가락이 가상 고정 없이 접촉과 마찰로 큐브를 잡아 같은 색의 홈에 넣는다.</p>
+<div class="hero">
+<img src="@ASSEMBLY@" alt="외부 시점에서 본 A0912 양팔 로봇의 모방학습 정책 실행 장면">
+<div class="score" aria-label="학습에 쓰지 않은 동일한 시험 배치에서 각 방식이 성공한 횟수">
+<p>영상 기반 모방학습 정책<b>@RATE@ <small>@BC@ / @N@회</small></b><span class="ci">95% 윌슨 신뢰구간　@CI@</span></p>
+<div>영상 없는 평균 궤적 <strong>@BLIND@ / @N@</strong></div>
+<div>역기구학 전문가 <strong>@EXPERT@ / @N@</strong></div>
+</div>
+</div>
+<p class="note">학습에서 제외한 @N@개 배치로 비교했다. 두 큐브를 모두 끼워야 성공이다. 외부 시점 그림은 영상 정책의 @FIRST_TEST@번 시험이다.</p>
+<h2>머리 높이에서 본 @FIRST_TRAIN@번 전문가 시연</h2>
+<p>로봇 외형은 그대로 두고 카메라 시점만 (0.15, 0, 1.24) m로 옮겼다. RGB 영상의 해상도는 256 × 192 픽셀이다. 시야각은 수평 @FOVX@°, 수직 @FOVY@°다.</p>
+<div class="strip">
+<figure><img src="@START@" alt="파란 큐브와 빨간 큐브, 각 색에 맞는 빈 사각 홈이 보인다"><figcaption>0.00초　초기 배치 관측</figcaption></figure>
+<figure><img src="@HELD@" alt="양쪽 그리퍼가 각각 큐브를 쥐고 홈 위로 운반한다"><figcaption>9.40초　두 큐브 동시 운반</figcaption></figure>
+<figure><img src="@SEATED@" alt="양팔이 물러난 뒤 파란색과 빨간색 홈에 해당 큐브가 들어가 있다"><figcaption>17.92초　손을 뗀 뒤의 배치</figcaption></figure>
+</div>
+<p class="note">조명 3단계를 번갈아 적용한 별도 @CAL_N@개 배치에서 중심점 오차는 평균 @CAL_MEAN@ mm, 최대 @CAL_MAX@ mm였다.</p>
+<h2>한쪽 여유가 2 mm인 홈에서 판정한 결과</h2>
+<p>한 변 80 mm인 큐브와 안쪽 폭 84 mm인 홈을 사용했다. 네 손가락 모두에 접촉력이 생긴 상태로 두 큐브가 동시에 @LIFT@ mm 이상 올라가야 한다. 놓은 뒤에는 마지막 @HOLD_TIME@초간 @HOLD@번 측정해 두 큐브를 매번 확인했다.</p>
+<table aria-label="판정 기준과 영상 기반 정책 성공 시험의 가장 불리한 측정값">
+<thead><tr><th scope="col">검사 항목</th><th scope="col">성공 조건</th><th scope="col">영상 정책 성공 @BC@회</th></tr></thead>
+<tbody>
+<tr><th scope="row">중심의 최대 수평 위치 오차</th><td>@XY_MAX@ mm 이하</td><td>@XY@ mm</td></tr>
+<tr><th scope="row">목표 자세와의 최대 회전각</th><td>@DEG_MAX@° 이하</td><td>@ANGLE@°</td></tr>
+<tr><th scope="row">바닥 꼭짓점의 최소 삽입 깊이</th><td>@DEPTH_MIN@ mm 이상</td><td>@DEPTH@ mm</td></tr>
+<tr><th scope="row">큐브와 홈 안쪽 벽 사이 최소 간격</th><td>0 mm 이상</td><td>@MARGIN@ mm</td></tr>
+</tbody>
+</table>
+<p class="note">두 그리퍼가 열리고 물러나 접촉력이 사라진 상태에서 받침 접촉과 정지도 확인했다. 정지 기준은 이동 속도 10 mm/s 미만, 회전 속도 0.1 rad/s 미만이다. 접촉 해석상 깊이는 홈 높이 18 mm를 조금 넘을 수 있다.</p>
+<footer><span>MuJoCo　/　중력 9.81 m/s²　/　물리 계산 @SIM_HZ@ Hz　/　제어 @HZ@ Hz</span><span>01　/　02</span></footer>
+</article>
+
+<article aria-labelledby="training">
+<header><span>A0912　/　Robotiq 2F-85</span><span>02　학습과 실물 적용 조건</span></header>
+<h2 id="training" class="chapter">첫 영상 한 장에서 두 팔의 동작을 예측하는 방법</h2>
+<p>큐브 두 개와 홈 두 개의 초기 위치를 각각 가로·세로 기준점에서 ±35 mm 범위의 균등분포로 바꿨다. 전문가 시연과 평가에 서로 다른 난수 시드를 사용했다. 평가 배치도 학습과 같은 범위에 속한다.</p>
+<div class="metrics">
+<div>전문가 시연<strong>@EPISODES@회</strong></div>
+<div>시연당 제어 명령<strong>@STEPS@개</strong></div>
+<div>LeRobot v3.0 기록<strong>@FRAMES@프레임</strong></div>
+</div>
+<h3>시연 생성과 행동 복제</h3>
+<p>전문가는 정확한 좌표와 역기구학으로 양팔 궤적을 만들었다. 시연마다 @SECONDS@초 동안 관절 12개와 그리퍼 2개의 명령을 실행하고, 각 명령과 직전의 관절 상태·RGB 영상을 함께 저장했다.</p>
+<p class="box"><strong>정책 입력과 출력</strong>　첫 영상에서 색상과 경계를 찾고, 보정한 카메라의 투영식과 부품 높이로 각 큐브와 홈의 중심을 계산했다. 각 팔은 담당 큐브와 홈의 수평 좌표 네 개를 받아 시간별 관절 이동량과 그리퍼 명령을 예측한다. 초기 관절값을 더해 전체 궤적을 한 번에 만들며, 실행 중에는 영상을 다시 읽지 않는다.</p>
+<h3>학습 시연만 사용한 5겹 교차 검증</h3>
+<p>시연 단위로 다섯 묶음을 나눠 팔별로 다항식 차수와 리지 회귀의 규제 강도를 선택했다. 고차항일수록 규제를 강화했다. 표에는 검증 시연의 관절 명령 예측 오차(RMSE)를 표시했다.</p>
+<table aria-label="팔별 교차 검증으로 선택한 회귀 설정과 관절 명령의 예측 오차">
+<thead><tr><th scope="col">담당 물체</th><th scope="col">선택 차수</th><th scope="col">규제 강도</th><th scope="col">1차 오차 (mrad)</th><th scope="col">선택 모델 (mrad)</th></tr></thead>
+<tbody>@CV@</tbody>
+</table>
+<h3>위치 정보를 빼면 어떻게 되는가</h3>
+<p>비교용 정책은 같은 시연에서 시점별 명령을 평균했다. 큐브를 옮겨도 매번 같은 위치를 향한다. @FAILURES@ 조건을 여러 개 어겨도 평가기가 처음 보고한 사유만 셌다.</p>
+<p class="box"><strong>카메라 보정의 영향</strong>　첫 @PROBES@개 배치에서 기본 영상으로 @BASE@회, 조명을 80%로 낮춰도 @DIM@회 성공했다. 영상을 오른쪽으로 한 픽셀 옮기면 @PIXEL@회 성공했고 최대 검출 오차는 @PIXEL_ERR@ mm였다. 본시험 @N@회의 최대 오차는 @CAMERA@ mm였다. 영상만 정수 픽셀 단위로 이동한 별도 @N_SHIFT@개 배치(축별 ±2픽셀)에서는 작업대 가장자리를 기준으로 정렬하자 성공 횟수가 @RAW@회에서 @ALIGNED@회로 늘었다.</p>
+<h3>실제 장비에서 먼저 확인할 세 가지</h3>
+<ol>
+<li><strong>카메라와 손목 좌표 보정</strong>　기준판으로 렌즈 왜곡과 손목 좌표를 보정한다. 시뮬레이션에서 카메라 위치·각도와 조명을 무작위로 바꿔 검출 오차와 로봇 반복 오차의 합을 한쪽 여유 2 mm와 비교한다.</li>
+<li><strong>파지와 삽입 검증</strong>　실물 큐브 치수, 질량, 패드 마찰, 손가락 간격을 측정한다. 한 팔부터 낮은 속도로 시험해 미끄러짐과 테두리 접촉을 기록한 뒤 양팔 동작으로 확대한다.</li>
+<li><strong>제어 지연과 오차 복구</strong>　실제 제어기의 명령 보간 방식과 지연 시간을 측정해 시뮬레이션에 반영한다. 삽입 직전 위치를 다시 확인하고 접촉력이 비정상적으로 커지면 후퇴·재정렬하는 동작도 검증한다.</li>
+</ol>
+<footer><span>시뮬레이션 결과　/　실물 로봇 시험 전</span><span>02　/　02</span></footer>
+</article>
+<details>
+<summary>시험 배치 @N@개의 개별 결과 펼치기</summary>
+<p class="note">영상 오차는 첫 장면에서 검출한 네 중심점의 최대 오차다. 위치 오차와 벽 간격은 영상 기반 정책의 마지막 @HOLD@회 측정값에서 집계했다. 측정 전 종료된 항목은 —로 표시했다.</p>
+<div class="scroll" tabindex="0" aria-label="배치별 비교 표">
+<table>
+<caption>동일 배치에서 비교한 세 방식과 영상 기반 정책의 측정값</caption>
+<thead><tr><th scope="col">시드</th><th scope="col">영상 정책</th><th scope="col">평균 궤적</th><th scope="col">전문가</th><th scope="col">영상 (mm)</th><th scope="col">위치 (mm)</th><th scope="col">간격 (mm)</th></tr></thead>
+<tbody>@ENTRIES@</tbody>
+</table>
+</div>
+</details>
+</main>
+</body>
+</html>

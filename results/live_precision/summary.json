@@ -1,0 +1,54 @@
+{
+  "info": {
+    "schema": 1,
+    "task": "satellite_join",
+    "policy": "live_precision",
+    "source": "scripted",
+    "rig": "dual",
+    "gravity": "zero",
+    "dual": true,
+    "dt": 0.1,
+    "horizon": 5,
+    "execute": 2,
+    "seed": 7,
+    "action_frame": "fixture_atan",
+    "tracking": "handle_2view",
+    "batch": 64,
+    "autonorm": 10,
+    "device": "cuda",
+    "updates": 6265,
+    "rows": 2308,
+    "loss": 0.04191182181239128,
+    "wall_s": 184.97005095600616
+  },
+  "sha256": "6830c057a6b0e02a1567cb474ce8763c0b0f5d95fb2e435c45445c37ac5ba2cc",
+  "v1": {
+    "n": 240,
+    "success": 238,
+    "reasons": {
+      "success": 238,
+      "unstable_or_not_clear": 1,
+      "live_chunk_rejected": 1
+    },
+    "by_cell": {
+      "train": 60,
+      "ga_s": 60,
+      "ga_p": 59,
+      "ga_sp": 59
+    }
+  },
+  "extra": {
+    "n": 40,
+    "success": 36,
+    "reasons": {
+      "success": 36,
+      "unstable_or_not_clear": 4
+    },
+    "by_cell": {
+      "train": 8,
+      "ga_s": 10,
+      "ga_p": 8,
+      "ga_sp": 10
+    }
+  }
+}

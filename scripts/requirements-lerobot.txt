@@ -1,0 +1,10 @@
+# Local LeRobot v3 writer and independent reader. Python 3.12, CPU wheels.
+lerobot[dataset]==0.7.1
+torch==2.12.0
+torchvision==0.27.0
+pyarrow==26.0.1
+mujoco==4.0.1
+numpy==2.4.5
+scipy==1.17.1
+pillow==13.0.0
+pytest==9.2.0

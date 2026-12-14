@@ -1,0 +1,422 @@
+{
+  "requested": "위성 본체를 결합하고 태양광 패널을 장착한 다음 커넥터를 끼워 줘",
+  "index": 815,
+  "plan": [
+    "satellite_join",
+    "panel_mount",
+    "part_fit"
+  ],
+  "steps": 321,
+  "events": [
+    {
+      "type": "observe",
+      "time_s": 0.2,
+      "rgb_sha256": "1b91dd723f46a58ea786c8bd86e9ce66b49fda09d914ef3f437485a6b35e9fc6",
+      "regions": {
+        "part_fit": {
+          "source": [
+            0.5898722572763949,
+            -0.15233813013422692,
+            0.16299571418762207
+          ],
+          "goal": [
+            0.6090731186528375,
+            0.14084936575357407,
+            0.16299999999999998
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": false
+        },
+        "panel_mount": {
+          "source": [
+            0.8190050267364184,
+            -0.12825002538455635,
+            0.14064254188537598
+          ],
+          "goal": [
+            0.800273251393207,
+            0.1620432164201003,
+            0.140646
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": false
+        },
+        "satellite_join": {
+          "source": [
+            0.4000332043415801,
+            -0.14155864439105184,
+            0.25249018096923825
+          ],
+          "goal": [
+            0.39901013674651353,
+            0.12254842915707746,
+            0.2525
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": false
+        }
+      }
+    },
+    {
+      "type": "dm05",
+      "model": "Dexmal/DM05",
+      "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+      "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+      "precision": "NF4 language linear layers, BF16 vision and action expert",
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "label": "satellite_join",
+      "score": 0.4907352030277252,
+      "gap": 0.4528391361236572,
+      "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+      "feature_id": "0bc3c9f1ab55d3c0bcb8302b8814ef5c0323bc69d2d1dd695b613b480d497a23",
+      "base_first_token": "3",
+      "clause": "위성 본체를 결합하고",
+      "rgb_sha256": "1b91dd723f46a58ea786c8bd86e9ce66b49fda09d914ef3f437485a6b35e9fc6",
+      "predicted": "satellite_join",
+      "allowed": true,
+      "reason": "approved"
+    },
+    {
+      "type": "dm05",
+      "model": "Dexmal/DM05",
+      "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+      "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+      "precision": "NF4 language linear layers, BF16 vision and action expert",
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "label": "panel_mount",
+      "score": 0.6347071528434753,
+      "gap": 0.564093828201294,
+      "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+      "feature_id": "0bc3c9f1ab55d3c0bcb8302b8814ef5c0323bc69d2d1dd695b613b480d497a23",
+      "base_first_token": "4",
+      "clause": "태양광 패널을 장착한 다음",
+      "rgb_sha256": "1b91dd723f46a58ea786c8bd86e9ce66b49fda09d914ef3f437485a6b35e9fc6",
+      "predicted": "panel_mount",
+      "allowed": true,
+      "reason": "approved"
+    },
+    {
+      "type": "dm05",
+      "model": "Dexmal/DM05",
+      "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+      "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+      "precision": "NF4 language linear layers, BF16 vision and action expert",
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "label": "part_fit",
+      "score": 0.6526469588279724,
+      "gap": 0.6479788422584534,
+      "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+      "feature_id": "0bc3c9f1ab55d3c0bcb8302b8814ef5c0323bc69d2d1dd695b613b480d497a23",
+      "base_first_token": "3",
+      "clause": "커넥터를 끼워 줘",
+      "rgb_sha256": "1b91dd723f46a58ea786c8bd86e9ce66b49fda09d914ef3f437485a6b35e9fc6",
+      "predicted": "part_fit",
+      "allowed": true,
+      "reason": "approved"
+    },
+    {
+      "type": "execute",
+      "clause": "위성 본체를 결합하고",
+      "attempt": 1,
+      "executive": {
+        "key": "satellite_join",
+        "score": 0.9915159845434409,
+        "gap": 0.9790679683497561,
+        "action": "approach"
+      },
+      "motor": {
+        "key": "satellite_join",
+        "motor_score": 0.9999967813491821,
+        "binding": 0.9999015093598732,
+        "correction_mm": [
+          0.0,
+          0.0
+        ]
+      },
+      "trajectory_sha256": "893cbfc555204227377d92d6c92f93bb89411951815661a43cf90b0140133a73"
+    },
+    {
+      "type": "observe",
+      "time_s": 10.9,
+      "rgb_sha256": "f70a2fd4a2660bbe62ea002c2c5dd5a4af244eb30814a048090379e3a8ee3d87",
+      "regions": {
+        "part_fit": {
+          "source": [
+            0.5898722572763949,
+            -0.15233813013422692,
+            0.16299571418762207
+          ],
+          "goal": [
+            0.6090731186528375,
+            0.14084936575357407,
+            0.16299999999999998
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": false
+        },
+        "panel_mount": {
+          "source": [
+            0.8190050267364184,
+            -0.12825002538455635,
+            0.14064254188537598
+          ],
+          "goal": [
+            0.800273251393207,
+            0.1620432164201003,
+            0.140646
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": false
+        },
+        "satellite_join": {
+          "source": [
+            0.39881636785684316,
+            0.12208926063526249,
+            0.25249018096923825
+          ],
+          "goal": [
+            0.39901013674651353,
+            0.12254842915707746,
+            0.2525
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": true
+        }
+      }
+    },
+    {
+      "type": "verified",
+      "key": "satellite_join"
+    },
+    {
+      "type": "execute",
+      "clause": "태양광 패널을 장착한 다음",
+      "attempt": 1,
+      "executive": {
+        "key": "panel_mount",
+        "score": 0.9954303557304084,
+        "gap": 0.9802256166578096,
+        "action": "approach"
+      },
+      "motor": {
+        "key": "panel_mount",
+        "motor_score": 0.9999979734420776,
+        "binding": 0.9999838730988229,
+        "correction_mm": [
+          0.0,
+          0.0
+        ]
+      },
+      "trajectory_sha256": "46fc161b695fb9d811a46be9d9dd975a914c0b4a0bf0aaf5514084af805b5e7f"
+    },
+    {
+      "type": "observe",
+      "time_s": 21.6,
+      "rgb_sha256": "e1aff26eddcd70551048e6f3c8064b107b43bea0e858a8a73046a5c7a61a639d",
+      "regions": {
+        "part_fit": {
+          "source": [
+            0.5898722572763949,
+            -0.15233813013422692,
+            0.16299571418762207
+          ],
+          "goal": [
+            0.6090731186528375,
+            0.14084936575357407,
+            0.16299999999999998
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": false
+        },
+        "panel_mount": {
+          "source": [
+            0.8006835945386247,
+            0.16191033105027047,
+            0.14064254188537598
+          ],
+          "goal": [
+            0.800273251393207,
+            0.1620432164201003,
+            0.140646
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": true
+        },
+        "satellite_join": {
+          "source": [
+            0.39881636785684316,
+            0.12208926063526249,
+            0.25249018096923825
+          ],
+          "goal": [
+            0.39901013674651353,
+            0.12254842915707746,
+            0.2525
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": true
+        }
+      }
+    },
+    {
+      "type": "verified",
+      "key": "panel_mount"
+    },
+    {
+      "type": "execute",
+      "clause": "커넥터를 끼워 줘",
+      "attempt": 1,
+      "executive": {
+        "key": "part_fit",
+        "score": 0.963801144066979,
+        "gap": 0.9569709685810588,
+        "action": "approach"
+      },
+      "motor": {
+        "key": "part_fit",
+        "motor_score": 0.9999961853027344,
+        "binding": 0.9999754937916708,
+        "correction_mm": [
+          0.0,
+          0.0
+        ]
+      },
+      "trajectory_sha256": "9f93667195752ceea73de99f22b8c3fea656e8392fff002c0b46e300c71b2f02"
+    },
+    {
+      "type": "observe",
+      "time_s": 32.3,
+      "rgb_sha256": "e2eb93ecc0a8c43cfe9527b28f73c1b62a07172a466a200596458beb59987a07",
+      "regions": {
+        "part_fit": {
+          "source": [
+            0.6092837641633047,
+            0.14094441957017118,
+            0.16299571418762207
+          ],
+          "goal": [
+            0.6090731186528375,
+            0.14084936575357407,
+            0.16299999999999998
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": true
+        },
+        "panel_mount": {
+          "source": [
+            0.8006835945386247,
+            0.16191033105027047,
+            0.14064254188537598
+          ],
+          "goal": [
+            0.800273251393207,
+            0.1620432164201003,
+            0.140646
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": true
+        },
+        "satellite_join": {
+          "source": [
+            0.39881636785684316,
+            0.12208926063526249,
+            0.25249018096923825
+          ],
+          "goal": [
+            0.39901013674651353,
+            0.12254842915707746,
+            0.2525
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ],
+          "done": true
+        }
+      }
+    },
+    {
+      "type": "verified",
+      "key": "part_fit"
+    }
+  ],
+  "scores": {
+    "satellite_join": {
+      "success": true,
+      "reason": "success",
+      "grasp": true,
+      "lift": true,
+      "aligned": true,
+      "seated": true,
+      "stable_steps": 13,
+      "max_lift_mm": 118.71818715061683,
+      "xy_mm": 0.9011722136072329,
+      "z_mm": -0.00984892770693191,
+      "angle_deg": 0.015454954901827928
+    },
+    "panel_mount": {
+      "success": true,
+      "reason": "success",
+      "grasp": true,
+      "lift": true,
+      "aligned": true,
+      "seated": true,
+      "stable_steps": 28,
+      "max_lift_mm": 119.72011380469016,
+      "xy_mm": 0.6739897661409113,
+      "z_mm": -0.003347351727897574,
+      "angle_deg": 0.000808885536792859
+    },
+    "part_fit": {
+      "success": true,
+      "reason": "success",
+      "grasp": true,
+      "lift": true,
+      "aligned": true,
+      "seated": true,
+      "stable_steps": 27,
+      "max_lift_mm": 119.95503306757843,
+      "xy_mm": 0.15107235379696124,
+      "z_mm": -0.004372008969702468,
+      "angle_deg": 0.0005313875102911216
+    }
+  },
+  "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+  "success": true,
+  "reason": "success",
+  "rig": "A0912_table",
+  "split": "test"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="28" viewBox="0 0 112 28" role="img" aria-label="Results · PDF">
+  <title>Results · PDF</title>
+  <rect width="112" height="28" rx="6" fill="#2B57BD"/>
+  <path fill="#102940" d="M6 0H68V28H6Q0 28 0 22V6Q0 0 6 0"/>
+  <g fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="34.0" y="18.5">Results</text>
+    <text x="90.0" y="18.5" font-weight="bold">PDF</text>
+  </g>
+</svg>

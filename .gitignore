@@ -1,0 +1,34 @@
+# Local runtime environments
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+MUJOCO_LOG.TXT
+.cache/
+.env
+.env.*
+
+# Fetched and regenerated artifacts
+runs/
+*.npz
+*.parquet
+*.pt
+*.pth
+*.safetensors
+*.zip
+submission/
+reproduced/
+retrained/
+sample/
+rebuilt/
+video-rebuilt/
+!results/campaign/*_motion.npz
+!results/campaign/*_tagged.npz
+!results/autonomy/novel/reference_*.npz
+exports/
+
+# Files restored separately from the p1 model and dataset repositories
+/node_modules/
+/docs/diagrams/node_modules/
+/rerun/

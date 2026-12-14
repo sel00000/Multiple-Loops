@@ -1,0 +1,37 @@
+{
+  "task": "panel_mount",
+  "split": "test",
+  "index": 0,
+  "policy": "guided",
+  "provenance": {
+    "pocket": {
+      "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+      "source": "expert",
+      "training_gravity": "earth",
+      "updates": 3000,
+      "seed": 7
+    },
+    "guide": {
+      "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+      "language_head": "panel_mount",
+      "score": 0.9472030866174568,
+      "gap": 0.9266249054388063
+    },
+    "corrected_ticks": 84
+  },
+  "outcome": {
+    "success": true,
+    "reason": "success",
+    "grasp": true,
+    "lift": true,
+    "aligned": true,
+    "seated": true,
+    "stable_steps": 9,
+    "max_lift_mm": 119.85509223138499,
+    "xy_mm": 1.9300778213540517,
+    "z_mm": -0.003347351727897574,
+    "angle_deg": 0.0007797417068379976
+  },
+  "sha256": "987284ca48f5bb011873d5dbb4afd2876b51c45f4bedb8e5b7c50bf065d86444",
+  "mujoco": "4.1.0"
+}

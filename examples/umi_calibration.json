@@ -1,0 +1,6 @@
+{
+  "base_from_tracker_xyzw": [0, 0, 0, 1],
+  "scale": 1.0,
+  "width_open_m": 0.085,
+  "width_closed_m": 0.0
+}

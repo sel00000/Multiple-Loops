@@ -1,0 +1,93 @@
+{
+  "layouts": 1200,
+  "centres": 4800,
+  "mean_mm": 0.10427884066106331,
+  "p95_mm": 0.2459760712584835,
+  "max_mm": 0.34937487311658105,
+  "by_object": {
+    "red_cube": {
+      "centres": 1200,
+      "mean_mm": 0.08711638429046241,
+      "p95_mm": 0.18985507026240916,
+      "max_mm": 0.261201484349849
+    },
+    "blue_cube": {
+      "centres": 1200,
+      "mean_mm": 0.08890572840724861,
+      "p95_mm": 0.1954815055301712,
+      "max_mm": 0.27749497201270573
+    },
+    "red_socket": {
+      "centres": 1200,
+      "mean_mm": 0.12043277575878332,
+      "p95_mm": 0.273003205232347,
+      "max_mm": 0.34625331130345954
+    },
+    "blue_socket": {
+      "centres": 1200,
+      "mean_mm": 0.12066047418775885,
+      "p95_mm": 0.278915318309074,
+      "max_mm": 0.34937487311658105
+    }
+  },
+  "by_exposure": {
+    "1.0": {
+      "centres": 1600,
+      "mean_mm": 0.10401584217479286,
+      "p95_mm": 0.24461211907914804,
+      "max_mm": 0.34937487311658105
+    },
+    "0.7": {
+      "centres": 1600,
+      "mean_mm": 0.10492707840642414,
+      "p95_mm": 0.24973388772060617,
+      "max_mm": 0.3395686710437173
+    },
+    "0.86": {
+      "centres": 1600,
+      "mean_mm": 0.10389360140197294,
+      "p95_mm": 0.2445814075869743,
+      "max_mm": 0.34625331130345954
+    }
+  },
+  "recipe": {
+    "command": "python -m assembly.fit_calibration",
+    "method": "Park arms once, set both cubes and both sockets to fit_env.layout(seed), forward kinematics, render a single RGB frame and measure Euclidean XY error of each detected centre. No policy or robot motion.",
+    "park_seed": 121,
+    "layout_seeds_inclusive": [
+      0,
+      1199
+    ],
+    "exposure_cycle": [
+      1.0,
+      0.7,
+      0.86
+    ],
+    "image_wh": [
+      256,
+      192
+    ],
+    "camera_xyz_m": [
+      0.15,
+      0.0,
+      1.24
+    ],
+    "look_at_xyz_m": [
+      0.6,
+      0.0,
+      0.123
+    ],
+    "fov_xy_deg": [
+      54.0,
+      41.82812169855287
+    ],
+    "mujoco": "4.0.1",
+    "numpy": "2.4.5",
+    "opencv": "5.1.0",
+    "source_sha256": {
+      "fit_calibration.py": "0ef1de2aac5916043af778c8a5f91922d065a2e3d01e58abf8c7e9c3c2b0bc3f",
+      "fit_camera.py": "90177e2af2ac9e899f1d325d64910d76e653f647496a55a7efe8af8ddb3a9d48",
+      "fit_env.py": "cbbc7e52a7e28d8ee5002165bb5dec8c5eb85a343bdaeff1a19de7c798cc97b8"
+    }
+  }
+}

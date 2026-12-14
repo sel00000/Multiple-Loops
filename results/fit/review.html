@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>한 픽셀로 갈린 양팔 조립 결과 · A0912</title>
+<style>
+*{box-sizing:border-box}
+:root{--navy:#102c41;--teal:#006e67;--ice:#85eed6;--orange:#ffbe87;--ink:#143048;--muted:#4c6477;--line:#d9e3e9}
+body{margin:0;color:var(--ink);font:15px/1.65 "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+h1,h2,p,figure{margin:0}
+.wrap{width:min(1120px,92%);margin:auto}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--teal)}
+button,select{background:white;color:inherit;border:1px solid #b5c8d3;border-radius:7px;font:inherit;font-weight:600;min-height:43px;cursor:pointer}
+button:hover,select:hover{border-color:var(--teal);background:#f0f8f8}
+:focus-visible{outline:3px solid #3784ff;outline-offset:3px}
+.top{background:var(--navy);color:#f8fafc}
+header,footer,.tools,.nav,.steps,header span{display:flex;align-items:center;gap:10px}
+header,footer,.tools{justify-content:space-between}
+header{font-size:14px;font-weight:700;border-bottom:1px solid #355064;padding:15px 0}
+header svg{width:36px;height:30px;color:var(--ice)}
+header a,.top a:hover{color:var(--ice)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:38px;align-items:center;padding:30px 0}
+.kicker{font-size:13px;letter-spacing:.04em;font-weight:bold;color:var(--ice)}
+h1{text-wrap:balance;font-size:clamp(32px,3.5vw,48px);line-height:1.3;letter-spacing:-.05em;margin:11px 0 17px}
+.lead{color:#d6e4ee;font-size:16px;line-height:1.78}
+.result{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;border-top:1px solid #426075;margin-top:22px;padding-top:15px}
+.result div{color:var(--orange)}
+.result div:last-child{text-align:right;color:var(--ice)}
+.result b{display:block;line-height:1.25;font-size:32px}
+.result i{font-size:24px;font-style:normal;color:#acc5d6}
+.result small{font-size:14px;color:#ecf5fa}
+video{display:block;width:100%;background:#0c1929;aspect-ratio:16/9;border-radius:9px;box-shadow:0 0 0 1px #355064}
+.steps{gap:8px;margin-top:12px}
+.steps button{flex:1;line-height:1.5;font-size:14px; background:transparent;border-color:#4a667a;padding:7px 3px}
+.steps button span{color:var(--ice);font-size:13px;margin-right:8px}
+.steps button:hover,.steps button[aria-current]{background:#214d5d;border-color:var(--ice)}
+.top :focus-visible{outline-color:#ffe184}
+[hidden]{display:none!important}
+#fallback{display:block;padding:12px 0;text-align:center}
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6%;padding:35px 0}
+h2{text-wrap:balance;font-size:23px;letter-spacing:-.04em;line-height:1.35}
+section .kicker{color:var(--teal);margin-bottom:6px}
+.tools{margin:16px 0 12px}
+.tools label{font-weight:bold}
+select{padding:5px 10px;max-width:100%}
+#condition{width:100%}
+.nav button{width:43px;font-size:20px}
+#seed{width:117px}
+.note{font-size:14px;line-height:1.65;color:var(--muted)}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;margin:15px 0}
+th,td{padding:10px 6px;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}
+thead{background:#eff5f7}
+tbody th{font-weight:500}
+thead th{font-size:13px;color:#3a5366}
+tbody td{font-weight:600}
+.ok{color:var(--teal)}
+.fail{color:#9a430d}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:17px}
+.bars b{font-size:17px}
+.bars span{float:right;color:var(--teal);font-weight:bold}
+meter{display:block;width:100%;height:13px;margin-top:3px;border:0;background:#dfe8ec;border-radius:3px;overflow:hidden}
+meter::-webkit-meter-bar{background:#dfe8ec;border:0;border-radius:3px}
+meter::-webkit-meter-optimum-value{background:var(--teal)}
+meter::-moz-meter-bar{background:var(--teal)}
+.explain{margin-top:13px;background:#eaf6f4;color:#154f50;border-left:3px solid var(--teal);padding:11px 14px;font-size:14px}
+footer{flex-wrap:wrap;color:var(--muted);font-size:13px;padding:18px 0 28px;border-top:1px solid var(--line)}
+footer nav{display:flex;gap:15px;flex-wrap:wrap}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:950px){
+ .hero{grid-template-columns:1fr 1.75fr;gap:22px}
+ .lead{font-size:14px}
+ .result{margin-top:14px;padding-top:10px}
+ .result b{font-size:26px}
+ .compare{gap:4%}
+ th,td{padding:9px 3px;font-size:13px}
+ h2{font-size:21px}
+}
+@media(max-width:780px){
+ .wrap{width:min(92%,630px)}
+ .hero,.compare{grid-template-columns:1fr;gap:21px;padding:23px 0}
+ h1{font-size:30px;margin:5px 0 9px}
+ h1 br{display:none}
+ .result{max-width:360px}
+ .result div{text-align:left}
+ .result i{font-size:19px}
+ section+section{border-top:1px solid var(--line);padding-top:21px}
+ .nav{gap:6px}
+ footer{display:grid}
+}
+@media(max-width:500px){
+ header{font-size:13px}
+ .steps{gap:5px}
+ .steps button{font-size:13px}
+ .steps button span{display:block;margin:0}
+ .result b{font-size:23px}
+ #seed{width:95px}
+ .bars b{font-size:15px}
+ .note,.explain{font-size:13px}
+ .nav button{width:38px}
+ .tools{gap:4px}
+ th,td{font-size:12px}
+}
+@media(max-width:365px){.bars{gap:10px}.bars b,.bars span{font-size:13px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><div class="wrap">
+<header><span><svg aria-hidden="true" viewBox="0 0 42 34" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M21 30V19L9 5 3 17m18 2L33 5l6 12M14 30h14M2 19l3 3 3-3m26 0 3 3 3-3"/><circle cx="21" cy="19" r="3" fill="#102c41"/></svg>A0912 양팔 조립</span><a href="report.html">실험 보고서 ↗</a></header>
+<div class="hero">
+<div>
+<p class="kicker">MuJoCo　·　영상 속 배치 62000</p>
+<h1>한 픽셀 밀리면<br> 왜 놓칠까?</h1>
+<p class="lead" id="intro">첫 RGB 영상을 오른쪽으로 1픽셀 옮기자 손가락 하나가 큐브 윗모서리에 걸렸다. 작업대 경계에 맞춰 영상을 보정한 뒤 10개 배치에서 처음부터 다시 실행했다.</p>
+<div class="result" aria-label="같은 배치 10개에서 조립 성공 횟수">
+<div><small>보정 전 성공</small><b id="before"></b></div><i aria-hidden="true">→</i>
+<div><small>보정 후 성공</small><b id="after"></b></div>
+</div>
+</div>
+<figure>
+<video id="movie" controls playsinline preload="auto" src="comparison.mp4" aria-label="기본 영상과 한 픽셀 이동한 영상의 양팔 파지 비교" aria-describedby="intro transcript"></video>
+<a id="fallback" hidden href="comparison.png">비교 장면을 정지 화면으로 보기</a>
+<div class="steps" role="group" aria-label="비교 영상의 장면부터 재생">
+<button aria-controls="movie"><span></span>파지 확대</button>
+<button aria-controls="movie"><span></span>이송</button>
+<button aria-controls="movie"><span></span>재실행 결과</button>
+</div>
+<figcaption id="transcript" class="sr">왼쪽은 양쪽 패드가 부품을 눌러 두 큐브를 운반한다. 오른쪽은 한쪽 패드만 닿고 빈손으로 이동한다. 마지막 화면은 작업대 양쪽 경계로 입력을 보정하고 처음부터 다시 실행한 결과다.</figcaption>
+</figure>
+</div>
+</div></div>
+<div class="wrap compare">
+<section aria-labelledby="title1">
+<p class="kicker">카메라 오차 시험</p>
+<h2 id="title1">영상 정렬이 어디까지 통할까?</h2>
+<div class="tools">
+<label for="condition" class="sr">영상 이동 또는 카메라 변경 조건</label>
+<select id="condition"></select>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<p class="note" id="context"></p>
+<div class="bars">
+<div><span id="raw"></span><b>보정 전 성공</b><meter id="mraw" aria-label="보정 전 성공률"></meter></div>
+<div><span id="aligned"></span><b>보정 후 성공</b><meter id="maligned" aria-label="보정 후 성공률"></meter></div>
+</div>
+<table><caption class="sr">실패와 실행 전 중단 횟수</caption>
+<thead><tr><th scope="col">실패·중단 사유</th><th scope="col">보정 전</th><th scope="col">보정 후</th></tr></thead>
+<tbody id="reasons">
+<tr><th scope="row">두 부품 동시 들기 실패</th><td></td><td></td></tr>
+<tr><th scope="row">수평 오차 1.5 mm 초과</th><td></td><td></td></tr>
+<tr><th scope="row">영상 정렬 단계에서 중단</th><td></td><td></td></tr>
+</tbody></table>
+<p class="explain" id="explain"></p>
+</div>
+</section>
+<section aria-labelledby="title2">
+<p class="kicker">기본 조립 시험　·　50개 배치</p>
+<h2 id="title2">같은 배치에서 세 방식 비교</h2>
+<div class="tools"><label for="seed">배치 번호</label>
+<div class="nav"><button aria-label="이전 배치" id="prev">←</button><select id="seed"></select><button aria-label="다음 배치" id="next">→</button></div>
+</div>
+<p class="note" id="totals"></p>
+<div aria-live="polite" aria-atomic="true">
+<table><caption class="sr" id="selection"></caption>
+<thead><tr><th scope="col">제어 방식</th><th scope="col">결과</th><th scope="col">동시 들기</th><th scope="col">수평 오차</th></tr></thead>
+<tbody id="scores">
+<tr><th scope="row">행동복제</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">평균 명령</th><td></td><td></td><td></td></tr>
+<tr><th scope="row">IK 전문가</th><td></td><td></td><td></td></tr>
+</tbody></table>
+</div>
+<p class="note">두 그리퍼가 각 부품의 양쪽을 누르면서 동시에 60 mm 이상 들어 올린 시간을 측정했다. 수평 오차는 마지막 1초 동안 두 부품의 중심이 목표에서 벗어난 최대 거리다.</p>
+</section>
+</div>
+</main>
+<footer class="wrap"><span>A0912 × 2　·　Robotiq 2F-85 × 2　·　지구 중력</span>
+<nav aria-label="실험 자료"><a href="comparison.png">파지 장면</a><a href="comparison.mp4">영상 파일</a><a href="failure.json">접촉 기록</a><a href="pose.json">카메라 기록</a><a href="trials.csv">평가 CSV</a></nav></footer>
+<script type="application/json" id="records">{"times":[6.72,16.6,25.16],"sets":[["첫 영상만 오른쪽으로 1픽셀 이동","one",[0,10,0,0],[10,0,0,0]],["영상의 가로·세로 이동 24가지","grid",[1,20,3,0],[24,0,0,0]],["카메라 위치·각도 변경 18가지 전체","pose",[110,40,30,0],[40,0,0,140]],["롤 회전 +0.2°","single",[10,0,0,0],[0,0,0,10]],["롤 회전 -0.2°","single",[10,0,0,0],[0,0,0,10]],["피치 회전 +0.2°","single",[9,0,1,0],[10,0,0,0]],["피치 회전 -0.2°","single",[10,0,0,0],[10,0,0,0]],["요 회전 +0.2°","single",[0,10,0,0],[10,0,0,0]],["요 회전 -0.2°","single",[0,10,0,0],[10,0,0,0]],["Y축 이동 +2 mm","single",[0,0,10,0],[0,0,0,10]],["Y축 이동 -2 mm","single",[0,0,10,0],[0,0,0,10]],["Y축 이동 +5 mm","single",[0,10,0,0],[0,0,0,10]],["Y축 이동 -5 mm","single",[0,10,0,0],[0,0,0,10]],["X축 이동 +2 mm","single",[10,0,0,0],[0,0,0,10]],["X축 이동 -2 mm","single",[10,0,0,0],[0,0,0,10]],["X축 이동 +5 mm","single",[10,0,0,0],[0,0,0,10]],["X축 이동 -5 mm","single",[10,0,0,0],[0,0,0,10]],["Z축 이동 +2 mm","single",[10,0,0,0],[0,0,0,10]],["Z축 이동 -2 mm","single",[10,0,0,0],[0,0,0,10]],["Z축 이동 +5 mm","single",[6,0,4,0],[0,0,0,10]],["Z축 이동 -5 mm","single",[5,0,5,0],[0,0,0,10]]],"trials":[[62000,[true,5.2,0.227],[false,0.0,267.901],[true,5.2,0.012]],[62001,[true,5.2,0.23],[false,0.0,239.476],[true,5.2,0.023]],[62002,[true,5.2,0.23],[false,0.0,269.482],[true,5.2,0.013]],[62003,[true,5.2,0.368],[false,0.0,241.773],[true,5.2,0.011]],[62004,[true,5.2,0.206],[false,0.0,209.135],[true,5.2,0.01]],[62005,[true,5.2,0.203],[false,0.0,228.823],[true,5.2,0.017]],[62006,[true,5.2,0.275],[false,0.0,226.265],[true,5.2,0.015]],[62007,[true,5.2,0.407],[false,0.0,285.331],[true,5.2,0.039]],[62008,[true,5.2,0.203],[false,0.0,263.493],[true,5.2,0.024]],[62009,[true,5.2,0.073],[false,0.0,253.134],[true,5.2,0.012]],[62010,[true,5.2,0.223],[false,0.0,238.913],[true,5.2,0.011]],[62011,[true,5.2,0.17],[false,0.0,285.828],[true,5.2,0.023]],[62012,[true,5.2,0.248],[false,0.0,294.05],[true,5.2,0.048]],[62013,[true,5.2,0.352],[false,0.0,266.072],[true,5.2,0.009]],[62014,[true,5.2,0.021],[false,0.0,218.095],[true,5.2,0.012]],[62015,[true,5.2,0.251],[false,0.0,223.972],[true,5.2,0.005]],[62016,[true,5.2,0.153],[false,0.0,271.39],[true,5.2,0.008]],[62017,[true,5.2,0.333],[false,0.0,279.241],[true,5.2,0.024]],[62018,[true,5.2,0.258],[false,0.0,239.508],[true,5.2,0.027]],[62019,[true,5.2,0.269],[false,0.0,221.383],[true,5.2,0.017]],[62020,[true,5.2,0.05],[false,0.0,245.393],[true,5.2,0.014]],[62021,[true,5.2,0.078],[false,0.0,250.629],[true,5.2,0.011]],[62022,[true,5.2,0.233],[false,0.0,235.36],[true,5.2,0.008]],[62023,[true,5.2,0.199],[false,0.0,221.908],[true,5.2,0.014]],[62024,[true,5.2,0.32],[false,0.0,278.351],[true,5.2,0.027]],[62025,[true,5.2,0.093],[false,0.0,258.723],[true,5.2,0.027]],[62026,[true,5.2,0.15],[false,0.0,233.089],[true,5.2,0.015]],[62027,[true,5.2,0.269],[false,0.0,230.197],[true,5.2,0.02]],[62028,[true,5.2,0.153],[false,0.0,271.804],[true,5.2,0.018]],[62029,[true,5.2,0.061],[false,0.0,287.356],[true,5.2,0.03]],[62030,[true,5.2,0.137],[false,0.0,237.011],[true,5.2,0.017]],[62031,[true,5.2,0.076],[false,0.0,251.857],[true,5.2,0.018]],[62032,[true,5.2,0.158],[false,0.0,242.893],[true,5.2,0.017]],[62033,[true,5.2,0.175],[false,0.0,226.724],[true,5.2,0.01]],[62034,[true,5.2,0.148],[false,0.0,218.593],[true,5.2,0.01]],[62035,[true,5.2,0.172],[false,0.0,248.694],[true,5.2,0.012]],[62036,[true,5.2,0.099],[false,0.0,193.123],[true,5.2,0.022]],[62037,[true,5.2,0.167],[false,0.0,262.517],[true,5.2,0.008]],[62038,[true,5.2,0.132],[false,0.0,223.42],[true,5.2,0.016]],[62039,[true,5.2,0.185],[false,0.0,265.085],[true,5.2,0.012]],[62040,[true,5.2,0.153],[false,0.0,221.626],[true,5.2,0.013]],[62041,[true,5.2,0.209],[false,0.0,263.187],[true,5.2,0.022]],[62042,[true,5.2,0.128],[false,0.0,269.22],[true,5.2,0.034]],[62043,[true,5.2,0.318],[false,0.0,251.991],[true,5.2,0.029]],[62044,[true,5.2,0.176],[false,0.0,275.741],[true,5.2,0.017]],[62045,[true,5.2,0.12],[false,0.0,261.401],[true,5.2,0.015]],[62046,[true,5.2,0.313],[false,0.0,255.259],[true,5.2,0.022]],[62047,[true,5.2,0.124],[false,0.0,238.603],[true,5.2,0.012]],[62048,[true,5.2,0.28],[false,0.0,246.612],[true,5.2,0.018]],[62049,[true,5.2,0.122],[false,0.0,236.243],[true,5.2,0.014]]],"error":5.141}</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const {sets,trials,times,error} = JSON.parse($("records").textContent);
+const movie = $("movie"), buttons = [...document.querySelectorAll(".steps button")];
+function unavailable(){
+  $("fallback").hidden=false;
+  document.querySelector(".steps").hidden=true;
+}
+movie.addEventListener("error",unavailable);
+if(movie.error) unavailable();
+buttons.forEach((button,i)=>{
+  button.firstElementChild.textContent=times[i].toFixed(2)+"초";
+  button.addEventListener("click",()=>{
+    movie.currentTime=times[i];
+    movie.play().catch(()=>{ if(movie.error) unavailable(); });
+  });
+});
+movie.addEventListener("timeupdate",()=>{
+  const t=movie.currentTime;
+  buttons.forEach((b,i)=>{
+    if(t>=times[i] && (i===times.length-1 || t<times[i+1])) b.setAttribute("aria-current","true");
+    else b.removeAttribute("aria-current");
+  });
+});
+const ratio = nums => nums[0]+" / "+nums.reduce((a,b)=>a+b);
+$("before").textContent=ratio(sets[0][2]);
+$("after").textContent=ratio(sets[0][3]);
+const condition=$("condition"), seed=$("seed");
+for (const [name,start,stop] of [["입력 영상만 이동",0,2],["MuJoCo 카메라 변경",2,sets.length]]){
+  const group=document.createElement("optgroup");
+  group.label=name;
+  for(let i=start;i<stop;i++) group.append(new Option(sets[i][0],i));
+  condition.append(group);
+}
+function selectCondition(){
+  const [,type,a,b]=sets[+condition.value];
+  const camera=type==="pose"||type==="single";
+  $("context").textContent=type==="one" ? "같은 10개 배치에서 첫 영상만 옮겼다. 최대 인식 오차는 "+error.toFixed(3)+" mm였다."
+    :type==="grid" ? "새 배치 24개에서 첫 영상을 가로·세로로 최대 2픽셀씩 옮겼다. 각 배치에 서로 다른 이동량을 적용했다."
+    :type==="pose" ? "같은 10개 배치에서 MuJoCo 카메라의 위치나 각도를 18가지로 바꿔 촬영했다. 조건마다 보정 전후를 비교했다."
+    : "같은 10개 배치에 이 카메라 설정을 적용했다. 부품 위치는 기존 카메라의 보정값으로 계산했다.";
+  [a,b].forEach((values,col)=>{
+    const id=col?"aligned":"raw";
+    $(id).textContent=ratio(values);
+    $("m"+id).max=values.reduce((x,y)=>x+y);
+    $("m"+id).value=values[0];
+    [...$("reasons").rows].forEach((row,i)=>row.cells[col+1].textContent=values[i+1]+"회");
+  });
+  $("explain").textContent=camera
+    ? "작업대 양쪽 경계가 기준 영상과 충분히 일치해야 동작을 시작한다. "+(b[3]?"정렬 단계에서 중단한 "+b[3]+"회도 전체 횟수에 포함했다.":"이 조건에서는 모든 배치에서 정렬을 마치고 동작을 시작했다.")
+    : type==="one" ? "작업대 양쪽 경계로 영상을 맞추고 처음부터 다시 실행했다. 10회 모두 원래 영상과 같은 동작 명령이 나왔다."
+    : "작업대 양쪽 경계를 맞춰 24회 모두 영상 이동량을 정확히 찾았다.";
+}
+condition.value="2";
+condition.addEventListener("change",selectCondition);
+selectCondition();
+trials.forEach(row=>seed.add(new Option(row[0],row[0])));
+const wins=i=>trials.filter(row=>row[i][0]).length;
+$("totals").textContent=(wins(1)===wins(3)
+  ? "행동복제와 역기구학 전문가 모두 50개 배치 중 "+wins(1)+"개에서 성공했다."
+  : "50회 중 행동복제는 "+wins(1)+"회, 역기구학 전문가는 "+wins(3)+"회 성공했다.")
+  +(wins(2)?" 영상 없이 평균 명령만 적용했을 때는 "+wins(2)+"회 성공했다.":" 영상 없이 평균 명령만 적용했을 때는 한 번도 성공하지 못했다.");
+function selectSeed(){
+  const entry=trials[seed.selectedIndex];
+  $("selection").textContent="배치 "+entry[0]+"의 조립 결과";
+  [...$("scores").rows].forEach((row,i)=>{
+    const [ok,t,d]=entry[i+1];
+    row.cells[1].textContent=ok?"성공":"실패";
+    row.cells[1].className=ok?"ok":"fail";
+    row.cells[2].textContent=t.toFixed(2)+"초";
+    row.cells[3].textContent=d.toFixed(3)+" mm";
+  });
+}
+seed.addEventListener("change",selectSeed);
+for(const [id,step] of [["prev",-1],["next",1]]){
+  $(id).addEventListener("click",()=>{
+    seed.selectedIndex=(seed.selectedIndex+step+trials.length)%trials.length;
+    selectSeed();
+  });
+}
+selectSeed();
+</script>
+</body>
+</html>

@@ -1,0 +1,520 @@
+﻿track,task,policy,index_or_seed,kind,instruction,steps,success,reason,selected,xy_mm
+table,pick_place,expert,0,,,89,True,success,False,0.4406785009822212
+table,pick_place,expert,1,,,89,True,success,False,0.4499931249306557
+table,pick_place,expert,2,,,89,True,success,False,0.3786080989933227
+table,pick_place,expert,3,,,89,True,success,False,0.42219671179513063
+table,pick_place,expert,4,,,89,True,success,False,0.442886008684859
+table,pick_place,expert,5,,,89,True,success,False,0.49640727984837346
+table,pick_place,expert,6,,,89,True,success,False,0.4156929261398602
+table,pick_place,expert,7,,,89,True,success,False,0.4333998101185567
+table,pick_place,expert,8,,,89,True,success,False,0.39930948967177105
+table,pick_place,expert,9,,,89,True,success,False,0.47180238669277547
+table,pick_place,pocket,0,,,89,True,success,True,8.80706002566934
+table,pick_place,pocket,1,,,89,True,success,True,4.394918299726902
+table,pick_place,pocket,2,,,89,True,success,True,5.7168628328467435
+table,pick_place,pocket,3,,,89,True,success,True,7.188038595704882
+table,pick_place,pocket,4,,,89,True,success,True,14.689980209853184
+table,pick_place,pocket,5,,,89,True,success,True,4.524386751461034
+table,pick_place,pocket,6,,,89,True,success,True,4.411141016074591
+table,pick_place,pocket,7,,,89,True,success,True,10.93354981653322
+table,pick_place,pocket,8,,,89,True,success,True,6.13925654487807
+table,pick_place,pocket,9,,,89,True,success,True,4.379134988040001
+table,pick_place,guided,0,,,89,True,success,False,1.9207027320184167
+table,pick_place,guided,1,,,89,True,success,False,0.7784654590557541
+table,pick_place,guided,2,,,89,True,success,False,1.5223686128330407
+table,pick_place,guided,3,,,3,False,ValueError: trajectory_disagreement,False,280.8586600119666
+table,pick_place,guided,4,,,89,True,success,False,1.192827129125654
+table,pick_place,guided,5,,,89,True,success,False,1.977757729188864
+table,pick_place,guided,6,,,89,True,success,False,1.7587861797495885
+table,pick_place,guided,7,,,89,True,success,False,1.8291380128153112
+table,pick_place,guided,8,,,89,True,success,False,1.3683693843227
+table,pick_place,guided,9,,,89,True,success,False,2.659098272187422
+table,peg_in_hole,expert,0,,,89,True,success,False,0.4198917998582893
+table,peg_in_hole,expert,1,,,89,True,success,False,0.4298399410593652
+table,peg_in_hole,expert,2,,,89,True,success,False,0.35772011671377757
+table,peg_in_hole,expert,3,,,89,True,success,False,0.4016148965237841
+table,peg_in_hole,expert,4,,,89,True,success,False,0.4219878298958912
+table,peg_in_hole,expert,5,,,89,True,success,False,0.47644616586641014
+table,peg_in_hole,expert,6,,,89,True,success,False,0.3946235817176473
+table,peg_in_hole,expert,7,,,89,True,success,False,0.4031251420363294
+table,peg_in_hole,expert,8,,,89,True,success,False,0.37823117748285345
+table,peg_in_hole,expert,9,,,89,True,success,False,0.45056235491118213
+table,peg_in_hole,pocket,0,,,89,False,seat_miss,False,3.1254085639819107
+table,peg_in_hole,pocket,1,,,89,True,success,False,2.03312954122335
+table,peg_in_hole,pocket,2,,,89,True,success,False,2.861818878798889
+table,peg_in_hole,pocket,3,,,89,False,seat_miss,False,1.6380943787304119
+table,peg_in_hole,pocket,4,,,89,False,seat_miss,False,2.55975997509338
+table,peg_in_hole,pocket,5,,,89,False,seat_miss,False,3.1718485216627057
+table,peg_in_hole,pocket,6,,,89,False,seat_miss,False,3.959664499311891
+table,peg_in_hole,pocket,7,,,89,False,seat_miss,False,3.8750786620836095
+table,peg_in_hole,pocket,8,,,89,False,seat_miss,False,1.7546315581658596
+table,peg_in_hole,pocket,9,,,89,True,success,False,2.3687406920290193
+table,peg_in_hole,guided,0,,,89,True,success,False,0.9311394932412373
+table,peg_in_hole,guided,1,,,89,True,success,False,0.7622508999788924
+table,peg_in_hole,guided,2,,,89,True,success,False,0.7207028912892054
+table,peg_in_hole,guided,3,,,89,True,success,False,2.7904722401336173
+table,peg_in_hole,guided,4,,,89,True,success,False,1.1676806350987643
+table,peg_in_hole,guided,5,,,89,True,success,False,2.552575234279678
+table,peg_in_hole,guided,6,,,89,True,success,False,0.988436545360182
+table,peg_in_hole,guided,7,,,89,True,success,False,1.874514402884186
+table,peg_in_hole,guided,8,,,89,True,success,False,0.9751077050688286
+table,peg_in_hole,guided,9,,,89,True,success,False,1.2126191480232287
+table,peg_in_hole,aligned,0,,,89,True,success,True,0.055921354385795756
+table,peg_in_hole,aligned,1,,,89,True,success,True,0.21997792457357915
+table,peg_in_hole,aligned,2,,,89,True,success,True,0.3909319053776387
+table,peg_in_hole,aligned,3,,,89,True,success,True,1.0036169106867026
+table,peg_in_hole,aligned,4,,,89,False,seat_miss,True,2.636066000419486
+table,peg_in_hole,aligned,5,,,89,True,success,True,0.1056466709792092
+table,peg_in_hole,aligned,6,,,89,True,success,True,0.1200117518030638
+table,peg_in_hole,aligned,7,,,89,False,seat_miss,True,3.099674861487171
+table,peg_in_hole,aligned,8,,,89,True,success,True,0.020427784033893316
+table,peg_in_hole,aligned,9,,,89,True,success,True,0.5843518887819587
+table,part_fit,expert,0,,,89,True,success,False,0.44170682160721186
+table,part_fit,expert,1,,,89,True,success,False,0.45143914531784596
+table,part_fit,expert,2,,,89,True,success,False,0.3803217017054463
+table,part_fit,expert,3,,,89,True,success,False,0.42335417162613115
+table,part_fit,expert,4,,,89,True,success,False,0.4439010725386974
+table,part_fit,expert,5,,,89,True,success,False,0.4974577057570076
+table,part_fit,expert,6,,,89,True,success,False,0.4170216373936164
+table,part_fit,expert,7,,,89,True,success,False,0.4348672124606916
+table,part_fit,expert,8,,,89,True,success,False,0.4013967761246884
+table,part_fit,expert,9,,,89,True,success,False,0.47402602269280913
+table,part_fit,pocket,0,,,89,False,seat_miss,False,12.051598099334445
+table,part_fit,pocket,1,,,89,True,success,False,2.811681271025729
+table,part_fit,pocket,2,,,89,False,seat_miss,False,10.959152437415371
+table,part_fit,pocket,3,,,89,False,seat_miss,False,11.48829207559153
+table,part_fit,pocket,4,,,89,False,seat_miss,False,13.383994191020665
+table,part_fit,pocket,5,,,89,False,seat_miss,False,9.287483692791541
+table,part_fit,pocket,6,,,89,True,success,False,3.193911454956145
+table,part_fit,pocket,7,,,89,False,seat_miss,False,9.194716644567713
+table,part_fit,pocket,8,,,89,False,seat_miss,False,11.153861776934399
+table,part_fit,pocket,9,,,89,False,seat_miss,False,11.447803745077925
+table,part_fit,guided,0,,,89,True,success,False,1.8250195733583705
+table,part_fit,guided,1,,,89,True,success,False,0.7871475195905382
+table,part_fit,guided,2,,,89,True,success,False,1.5220521783694652
+table,part_fit,guided,3,,,89,True,success,False,1.5878985694230596
+table,part_fit,guided,4,,,89,True,success,False,1.1746295962049869
+table,part_fit,guided,5,,,89,True,success,False,1.879368148785516
+table,part_fit,guided,6,,,89,True,success,False,1.7381698969071802
+table,part_fit,guided,7,,,89,True,success,False,1.847600074765055
+table,part_fit,guided,8,,,89,True,success,False,1.381439079532549
+table,part_fit,guided,9,,,89,True,success,False,2.047188208247237
+table,part_fit,aligned,0,,,89,True,success,True,0.6019245722177262
+table,part_fit,aligned,1,,,89,True,success,True,0.43137484358672223
+table,part_fit,aligned,2,,,89,True,success,True,0.40977702883712136
+table,part_fit,aligned,3,,,89,True,success,True,0.5380304843922966
+table,part_fit,aligned,4,,,89,False,seat_miss,True,13.270391605780052
+table,part_fit,aligned,5,,,89,True,success,True,0.11013726788596324
+table,part_fit,aligned,6,,,89,True,success,True,0.21704377932087593
+table,part_fit,aligned,7,,,89,False,seat_miss,True,8.488445137667927
+table,part_fit,aligned,8,,,89,True,success,True,0.4477632894516583
+table,part_fit,aligned,9,,,89,True,success,True,0.7720803438112126
+table,panel_mount,expert,0,,,89,True,success,False,0.4481666903923703
+table,panel_mount,expert,1,,,89,True,success,False,0.4559614951521445
+table,panel_mount,expert,2,,,89,True,success,False,0.3848739786754952
+table,panel_mount,expert,3,,,89,True,success,False,0.42818771478412787
+table,panel_mount,expert,4,,,89,True,success,False,0.45063655980303596
+table,panel_mount,expert,5,,,89,True,success,False,0.5034184238165684
+table,panel_mount,expert,6,,,89,True,success,False,0.4215512246310635
+table,panel_mount,expert,7,,,89,True,success,False,0.44544437127684056
+table,panel_mount,expert,8,,,89,True,success,False,0.4062855577544542
+table,panel_mount,expert,9,,,89,True,success,False,0.47967687321693586
+table,panel_mount,pocket,0,,,89,False,seat_miss,False,11.113124090019031
+table,panel_mount,pocket,1,,,89,False,seat_miss,False,5.285518555797943
+table,panel_mount,pocket,2,,,89,False,seat_miss,False,7.402629538222412
+table,panel_mount,pocket,3,,,89,False,seat_miss,False,9.149272964982728
+table,panel_mount,pocket,4,,,89,False,seat_miss,False,18.752639475981244
+table,panel_mount,pocket,5,,,89,False,seat_miss,False,6.07954526491026
+table,panel_mount,pocket,6,,,89,False,unstable_or_not_clear,False,4.12098254430106
+table,panel_mount,pocket,7,,,89,False,seat_miss,False,11.917607694665989
+table,panel_mount,pocket,8,,,89,False,seat_miss,False,7.2245298854014655
+table,panel_mount,pocket,9,,,89,False,seat_miss,False,6.980835367834166
+table,panel_mount,guided,0,,,89,True,success,False,1.9300778213540517
+table,panel_mount,guided,1,,,89,True,success,False,0.8063595326659742
+table,panel_mount,guided,2,,,89,True,success,False,1.553165182533586
+table,panel_mount,guided,3,,,89,True,success,False,1.6289329731795485
+table,panel_mount,guided,4,,,89,True,success,False,1.2163372278560947
+table,panel_mount,guided,5,,,89,True,success,False,1.998862719999191
+table,panel_mount,guided,6,,,89,True,success,False,1.782145550257978
+table,panel_mount,guided,7,,,89,True,success,False,1.8056559545521897
+table,panel_mount,guided,8,,,89,True,success,False,1.4012848376275324
+table,panel_mount,guided,9,,,89,True,success,False,2.679698407757066
+table,panel_mount,aligned,0,,,89,True,success,True,0.5801758888811267
+table,panel_mount,aligned,1,,,89,True,success,True,0.4016641685953128
+table,panel_mount,aligned,2,,,89,True,success,True,0.2889124536552294
+table,panel_mount,aligned,3,,,89,True,success,True,1.0816760456198857
+table,panel_mount,aligned,4,,,89,False,seat_miss,True,18.477847375257706
+table,panel_mount,aligned,5,,,89,True,success,True,0.06480700186118137
+table,panel_mount,aligned,6,,,89,True,success,True,0.0931568957716452
+table,panel_mount,aligned,7,,,89,True,success,True,0.7875046631535876
+table,panel_mount,aligned,8,,,89,True,success,True,0.01575527184608343
+table,panel_mount,aligned,9,,,89,True,success,True,0.5384415901326074
+table,satellite_join,expert,0,,,89,True,success,False,1.2323508208040401
+table,satellite_join,expert,1,,,89,True,success,False,1.1677555141627924
+table,satellite_join,expert,2,,,89,True,success,False,1.3653675506033427
+table,satellite_join,expert,3,,,89,True,success,False,1.3002265387221044
+table,satellite_join,expert,4,,,89,True,success,False,1.295060702388575
+table,satellite_join,expert,5,,,89,True,success,False,1.0441719026807708
+table,satellite_join,expert,6,,,89,True,success,False,1.2513788535242936
+table,satellite_join,expert,7,,,89,True,success,False,1.3155399525400204
+table,satellite_join,expert,8,,,89,True,success,False,1.337222816571232
+table,satellite_join,expert,9,,,89,True,success,False,1.0840744072187778
+table,satellite_join,pocket,0,,,89,False,seat_miss,True,6.563542445278166
+table,satellite_join,pocket,1,,,89,True,success,True,3.1076518291527613
+table,satellite_join,pocket,2,,,89,True,success,True,4.449610151875012
+table,satellite_join,pocket,3,,,89,False,seat_miss,True,7.011478093468944
+table,satellite_join,pocket,4,,,89,False,seat_miss,True,23.551180859327914
+table,satellite_join,pocket,5,,,89,True,success,True,3.4251757977177744
+table,satellite_join,pocket,6,,,89,True,success,True,2.293456009970671
+table,satellite_join,pocket,7,,,89,False,seat_miss,True,17.741343414415763
+table,satellite_join,pocket,8,,,89,True,success,True,4.687330497439113
+table,satellite_join,pocket,9,,,89,True,success,True,3.912604513192989
+table,satellite_join,guided,0,,,89,True,success,False,0.716808840301279
+table,satellite_join,guided,1,,,89,True,success,False,1.507790473513167
+table,satellite_join,guided,2,,,89,True,success,False,1.4162424260886193
+table,satellite_join,guided,3,,,48,False,ValueError: trajectory_disagreement,False,124.28099759894587
+table,satellite_join,guided,4,,,89,True,success,False,3.341772576190973
+table,satellite_join,guided,5,,,89,True,success,False,1.9655965157433386
+table,satellite_join,guided,6,,,89,True,success,False,1.4181787639729089
+table,satellite_join,guided,7,,,89,True,success,False,1.5180146019042307
+table,satellite_join,guided,8,,,89,True,success,False,2.437125982839782
+table,satellite_join,guided,9,,,89,True,success,False,0.9781669756488912
+table,module_dock,expert,0,,,89,True,success,False,0.44067718113608095
+table,module_dock,expert,1,,,89,True,success,False,0.4443153513602466
+table,module_dock,expert,2,,,89,True,success,False,0.3658955160781102
+table,module_dock,expert,3,,,89,True,success,False,0.40686412626232915
+table,module_dock,expert,4,,,89,True,success,False,0.4282710256214751
+table,module_dock,expert,5,,,89,True,success,False,0.5172265772214996
+table,module_dock,expert,6,,,89,True,success,False,0.4126969780985084
+table,module_dock,expert,7,,,89,True,success,False,0.4282535187820738
+table,module_dock,expert,8,,,89,True,success,False,0.3893488474434532
+table,module_dock,expert,9,,,89,True,success,False,0.4955782508558157
+table,module_dock,pocket,0,,,89,False,seat_miss,False,9.809151965926398
+table,module_dock,pocket,1,,,89,False,seat_miss,False,8.20731077330447
+table,module_dock,pocket,2,,,89,False,seat_miss,False,9.934944995048033
+table,module_dock,pocket,3,,,89,False,seat_miss,False,12.695969886043432
+table,module_dock,pocket,4,,,89,False,seat_miss,False,13.665872784363915
+table,module_dock,pocket,5,,,89,False,seat_miss,False,5.793605857042599
+table,module_dock,pocket,6,,,89,True,success,False,4.781941618823893
+table,module_dock,pocket,7,,,89,False,seat_miss,False,7.612705996433695
+table,module_dock,pocket,8,,,89,False,seat_miss,False,11.530030803178507
+table,module_dock,pocket,9,,,89,False,seat_miss,False,8.371456028801436
+table,module_dock,guided,0,,,89,True,success,False,1.844941036413918
+table,module_dock,guided,1,,,89,True,success,False,0.6964838857945503
+table,module_dock,guided,2,,,89,True,success,False,1.456900185800183
+table,module_dock,guided,3,,,89,True,success,False,1.4198345200908449
+table,module_dock,guided,4,,,89,True,success,False,1.1151224937408646
+table,module_dock,guided,5,,,89,True,success,False,1.9507931611707603
+table,module_dock,guided,6,,,89,True,success,False,1.6829834006524813
+table,module_dock,guided,7,,,89,True,success,False,1.859551400781066
+table,module_dock,guided,8,,,89,True,success,False,1.2978046486506682
+table,module_dock,guided,9,,,89,True,success,False,2.628713222147719
+table,module_dock,aligned,0,,,89,True,success,True,0.08599087811569457
+table,module_dock,aligned,1,,,89,True,success,True,0.14796813118340618
+table,module_dock,aligned,2,,,89,True,success,True,0.16143348757631837
+table,module_dock,aligned,3,,,89,False,seat_miss,True,8.563334977771227
+table,module_dock,aligned,4,,,89,False,seat_miss,True,13.105459414472891
+table,module_dock,aligned,5,,,89,True,success,True,0.07414855130538017
+table,module_dock,aligned,6,,,89,True,success,True,0.15467417194987879
+table,module_dock,aligned,7,,,89,True,success,True,0.09334124707740256
+table,module_dock,aligned,8,,,89,True,success,True,0.1507186936586396
+table,module_dock,aligned,9,,,89,True,success,True,0.7096358847786741
+apriltag,pick_place,guided,0,,,89,True,success,False,
+apriltag,pick_place,guided,1,,,89,True,success,False,
+apriltag,pick_place,guided,2,,,89,True,success,False,
+apriltag,pick_place,guided,3,,,3,False,ValueError: trajectory_disagreement,False,
+apriltag,pick_place,guided,4,,,89,True,success,False,
+apriltag,pick_place,guided,5,,,89,True,success,False,
+apriltag,pick_place,guided,6,,,89,True,success,False,
+apriltag,pick_place,guided,7,,,89,True,success,False,
+apriltag,pick_place,guided,8,,,89,True,success,False,
+apriltag,pick_place,guided,9,,,89,True,success,False,
+apriltag,peg_in_hole,guided,0,,,89,True,success,False,
+apriltag,peg_in_hole,guided,1,,,89,True,success,False,
+apriltag,peg_in_hole,guided,2,,,89,True,success,False,
+apriltag,peg_in_hole,guided,3,,,89,True,success,False,
+apriltag,peg_in_hole,guided,4,,,89,True,success,False,
+apriltag,peg_in_hole,guided,5,,,89,True,success,False,
+apriltag,peg_in_hole,guided,6,,,89,True,success,False,
+apriltag,peg_in_hole,guided,7,,,89,True,success,False,
+apriltag,peg_in_hole,guided,8,,,89,True,success,False,
+apriltag,peg_in_hole,guided,9,,,89,True,success,False,
+apriltag,part_fit,guided,0,,,89,True,success,False,
+apriltag,part_fit,guided,1,,,89,True,success,False,
+apriltag,part_fit,guided,2,,,89,True,success,False,
+apriltag,part_fit,guided,3,,,89,True,success,False,
+apriltag,part_fit,guided,4,,,89,True,success,False,
+apriltag,part_fit,guided,5,,,89,True,success,False,
+apriltag,part_fit,guided,6,,,89,True,success,False,
+apriltag,part_fit,guided,7,,,89,True,success,False,
+apriltag,part_fit,guided,8,,,89,True,success,False,
+apriltag,part_fit,guided,9,,,89,True,success,False,
+apriltag,panel_mount,guided,0,,,89,True,success,False,
+apriltag,panel_mount,guided,1,,,89,True,success,False,
+apriltag,panel_mount,guided,2,,,89,True,success,False,
+apriltag,panel_mount,guided,3,,,89,True,success,False,
+apriltag,panel_mount,guided,4,,,89,True,success,False,
+apriltag,panel_mount,guided,5,,,89,True,success,False,
+apriltag,panel_mount,guided,6,,,89,True,success,False,
+apriltag,panel_mount,guided,7,,,89,True,success,False,
+apriltag,panel_mount,guided,8,,,89,True,success,False,
+apriltag,panel_mount,guided,9,,,89,True,success,False,
+apriltag,satellite_join,guided,0,,,89,True,success,False,
+apriltag,satellite_join,guided,1,,,89,True,success,False,
+apriltag,satellite_join,guided,2,,,89,True,success,False,
+apriltag,satellite_join,guided,3,,,48,False,ValueError: trajectory_disagreement,False,
+apriltag,satellite_join,guided,4,,,89,True,success,False,
+apriltag,satellite_join,guided,5,,,89,True,success,False,
+apriltag,satellite_join,guided,6,,,89,True,success,False,
+apriltag,satellite_join,guided,7,,,89,True,success,False,
+apriltag,satellite_join,guided,8,,,89,True,success,False,
+apriltag,satellite_join,guided,9,,,89,True,success,False,
+apriltag,module_dock,guided,0,,,89,True,success,False,
+apriltag,module_dock,guided,1,,,89,True,success,False,
+apriltag,module_dock,guided,2,,,89,True,success,False,
+apriltag,module_dock,guided,3,,,89,True,success,False,
+apriltag,module_dock,guided,4,,,89,True,success,False,
+apriltag,module_dock,guided,5,,,89,True,success,False,
+apriltag,module_dock,guided,6,,,89,True,success,False,
+apriltag,module_dock,guided,7,,,89,True,success,False,
+apriltag,module_dock,guided,8,,,89,True,success,False,
+apriltag,module_dock,guided,9,,,3,False,ValueError: trajectory_disagreement,False,
+apriltag,pair,buffered,62000,,,449,True,success,False,
+apriltag,pair,buffered,62001,,,449,True,success,False,
+apriltag,pair,buffered,62002,,,449,True,success,False,
+apriltag,pair,buffered,62003,,,449,True,success,False,
+apriltag,pair,buffered,62004,,,449,True,success,False,
+apriltag,pair,buffered,62005,,,449,True,success,False,
+apriltag,pair,buffered,62006,,,449,True,success,False,
+apriltag,pair,buffered,62007,,,449,True,success,False,
+apriltag,pair,buffered,62008,,,449,True,success,False,
+apriltag,pair,buffered,62009,,,449,True,success,False,
+pair,dual_insert,bc,62000,,,,True,success,False,0.22706043981244087
+pair,dual_insert,bc,62001,,,,True,success,False,0.23055413233156277
+pair,dual_insert,bc,62002,,,,True,success,False,0.23004251948016408
+pair,dual_insert,bc,62003,,,,True,success,False,0.3677101474358699
+pair,dual_insert,bc,62004,,,,True,success,False,0.20628394853499216
+pair,dual_insert,bc,62005,,,,True,success,False,0.20331176396514053
+pair,dual_insert,bc,62006,,,,True,success,False,0.2752535862424893
+pair,dual_insert,bc,62007,,,,True,success,False,0.40670053662349115
+pair,dual_insert,bc,62008,,,,True,success,False,0.2036408134637801
+pair,dual_insert,bc,62009,,,,True,success,False,0.07275190336474706
+pair,dual_insert,expert,62000,,,,True,success,False,0.011635365197429052
+pair,dual_insert,expert,62001,,,,True,success,False,0.02308849374665287
+pair,dual_insert,expert,62002,,,,True,success,False,0.013275039063765547
+pair,dual_insert,expert,62003,,,,True,success,False,0.010886565833057985
+pair,dual_insert,expert,62004,,,,True,success,False,0.010244509754087798
+pair,dual_insert,expert,62005,,,,True,success,False,0.01671652782286271
+pair,dual_insert,expert,62006,,,,True,success,False,0.014761949592906939
+pair,dual_insert,expert,62007,,,,True,success,False,0.03907879446709484
+pair,dual_insert,expert,62008,,,,True,success,False,0.024084020707343782
+pair,dual_insert,expert,62009,,,,True,success,False,0.012394817482743816
+pair,dual_insert,blind,62000,,,,False,no_paired_lift,False,267.9008411791597
+pair,dual_insert,blind,62001,,,,False,no_paired_lift,False,239.47551982778725
+pair,dual_insert,blind,62002,,,,False,no_paired_lift,False,269.4812459814929
+pair,dual_insert,blind,62003,,,,False,no_paired_lift,False,241.77346737809842
+pair,dual_insert,blind,62004,,,,False,no_paired_lift,False,209.13514898563707
+pair,dual_insert,blind,62005,,,,False,no_paired_lift,False,228.82317760668326
+pair,dual_insert,blind,62006,,,,False,no_paired_lift,False,226.26452430208437
+pair,dual_insert,blind,62007,,,,False,no_paired_lift,False,285.3306890791975
+pair,dual_insert,blind,62008,,,,False,no_paired_lift,False,263.4930400803872
+pair,dual_insert,blind,62009,,,,False,no_paired_lift,False,253.13416826209718
+pair,dual_insert,pixel,62000,,,,False,no_paired_lift,False,267.1398437581774
+pair,dual_insert,pixel,62001,,,,False,no_paired_lift,False,239.51344752904353
+pair,dual_insert,pixel,62002,,,,False,no_paired_lift,False,268.3959337960044
+pair,dual_insert,pixel,62003,,,,False,no_paired_lift,False,243.47256601944903
+pair,dual_insert,pixel,62004,,,,False,no_paired_lift,False,210.551925237298
+pair,dual_insert,pixel,62005,,,,False,no_paired_lift,False,229.3890797335244
+pair,dual_insert,pixel,62006,,,,False,no_paired_lift,False,226.3291293744348
+pair,dual_insert,pixel,62007,,,,False,no_paired_lift,False,284.4955801122396
+pair,dual_insert,pixel,62008,,,,False,no_paired_lift,False,262.5838788631106
+pair,dual_insert,pixel,62009,,,,False,no_paired_lift,False,254.37495052293312
+pair,dual_insert,buffered,62000,,,,True,success,False,0.23378623172935373
+pair,dual_insert,buffered,62001,,,,True,success,False,0.22979358860192992
+pair,dual_insert,buffered,62002,,,,True,success,False,0.2348917125191826
+pair,dual_insert,buffered,62003,,,,True,success,False,0.3686006084209164
+pair,dual_insert,buffered,62004,,,,True,success,False,0.20804768524777134
+pair,dual_insert,buffered,62005,,,,True,success,False,0.20317950975689222
+pair,dual_insert,buffered,62006,,,,True,success,False,0.27772823577377426
+pair,dual_insert,buffered,62007,,,,True,success,False,0.4080462203782467
+pair,dual_insert,buffered,62008,,,,True,success,False,0.20365633188290333
+pair,dual_insert,buffered,62009,,,,True,success,False,0.07339617963258119
+other,peg_in_hole,live,0,,,89,False,unstable_or_not_clear,False,2.231473364373324
+other,peg_in_hole,live,1,,,46,False,ValueError: live_chunk_rejected,False,155.9337683424763
+other,peg_in_hole,live,2,,,89,True,success,False,0.1968898065966203
+other,peg_in_hole,live,3,,,89,False,seat_miss,False,2.0529108588297027
+other,peg_in_hole,live,4,,,89,True,success,False,2.812641740190823
+other,peg_in_hole,live,5,,,46,False,ValueError: live_chunk_rejected,False,146.4989085472639
+other,peg_in_hole,live,6,,,89,True,success,False,2.3660537582275483
+other,peg_in_hole,live,7,,,89,True,success,False,2.9841672630308014
+other,peg_in_hole,live,8,,,89,True,success,False,2.324362572138339
+other,peg_in_hole,live,9,,,89,True,success,False,2.0097159263786613
+other,pick_place,act,0,,,89,True,success,False,2.229749148827168
+other,pick_place,act,1,,,89,True,success,False,0.36227112998153826
+other,pick_place,act,2,,,89,True,success,False,0.46253220063937167
+other,pick_place,act,3,,,89,True,success,False,1.152583290344649
+other,pick_place,act,4,,,89,True,success,False,2.0997573713108304
+other,pick_place,act,5,,,89,True,success,False,1.6945560550629117
+other,pick_place,act,6,,,89,True,success,False,0.6188940840214223
+other,pick_place,act,7,,,89,True,success,False,0.6680016799237747
+other,pick_place,act,8,,,89,True,success,False,0.31115283736920857
+other,pick_place,act,9,,,89,True,success,False,2.431424487800434
+other,panel_mount,opendm,20,,,89,False,no_grasp,False,304.39522390493187
+language,pick_place,guided,20,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,48,False,ValueError: trajectory_disagreement,False,116.0773016417057
+language,pick_place,guided,20,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,48,False,ValueError: trajectory_disagreement,False,116.0773016417057
+language,pick_place,guided,20,hold,A 쪽 블록은 B에 놓지 마세요,0,True,negative_request,False,
+language,pick_place,guided,21,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,89,True,success,False,0.7322075746372395
+language,pick_place,guided,21,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,89,True,success,False,0.7322075746372395
+language,pick_place,guided,21,hold,A 쪽 블록은 B에 놓지 마세요,0,True,negative_request,False,
+language,pick_place,guided,22,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,89,True,success,False,1.7890232175095824
+language,pick_place,guided,22,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,89,True,success,False,1.7890232175095824
+language,pick_place,guided,22,hold,A 쪽 블록은 B에 놓지 마세요,0,True,negative_request,False,
+language,peg_in_hole,guided,20,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,89,True,success,False,0.90587715208615
+language,peg_in_hole,guided,20,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,89,True,success,False,0.90587715208615
+language,peg_in_hole,guided,20,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,0,True,unsupported_direction,False,
+language,peg_in_hole,guided,21,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,89,True,success,False,0.7740988490980958
+language,peg_in_hole,guided,21,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,89,True,success,False,0.7740988490980958
+language,peg_in_hole,guided,21,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,0,True,unsupported_direction,False,
+language,peg_in_hole,guided,22,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,89,True,success,False,0.9606677170721721
+language,peg_in_hole,guided,22,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,89,True,success,False,0.9606677170721721
+language,peg_in_hole,guided,22,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,0,True,unsupported_direction,False,
+language,part_fit,guided,20,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,89,True,success,False,0.9629296462063396
+language,part_fit,guided,20,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,89,True,success,False,0.9629296462063396
+language,part_fit,guided,20,hold,A에서 B로 적당히 해 줄래,0,True,unclear_or_multiple,False,
+language,part_fit,guided,21,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,89,True,success,False,0.7565713662325455
+language,part_fit,guided,21,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,89,True,success,False,0.7565713662325455
+language,part_fit,guided,21,hold,A에서 B로 적당히 해 줄래,0,True,unclear_or_multiple,False,
+language,part_fit,guided,22,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,89,True,success,False,1.7562535560807107
+language,part_fit,guided,22,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,89,True,success,False,1.7562535560807107
+language,part_fit,guided,22,hold,A에서 B로 적당히 해 줄래,0,True,unclear_or_multiple,False,
+language,panel_mount,guided,20,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,89,True,success,False,0.9459352123574417
+language,panel_mount,guided,20,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,89,True,success,False,0.9459352123574417
+language,panel_mount,guided,20,hold,A의 커넥터를 B 슬롯에 연결해 줘,0,True,fixture_mismatch,False,
+language,panel_mount,guided,21,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,89,True,success,False,0.7157114148632397
+language,panel_mount,guided,21,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,89,True,success,False,0.7157114148632397
+language,panel_mount,guided,21,hold,A의 커넥터를 B 슬롯에 연결해 줘,0,True,fixture_mismatch,False,
+language,panel_mount,guided,22,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,89,True,success,False,1.8192833580229746
+language,panel_mount,guided,22,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,89,True,success,False,1.8192833580229746
+language,panel_mount,guided,22,hold,A의 커넥터를 B 슬롯에 연결해 줘,0,True,fixture_mismatch,False,
+language,satellite_join,guided,20,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,48,False,ValueError: trajectory_disagreement,False,135.51129810580565
+language,satellite_join,guided,20,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,48,False,ValueError: trajectory_disagreement,False,135.51129810580565
+language,satellite_join,guided,20,hold,A에서 B로 가져가서 물을 따라 줘,0,True,model_abstained,False,
+language,satellite_join,guided,21,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,89,True,success,False,1.5289687417466418
+language,satellite_join,guided,21,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,89,True,success,False,1.5289687417466418
+language,satellite_join,guided,21,hold,A에서 B로 가져가서 물을 따라 줘,0,True,model_abstained,False,
+language,satellite_join,guided,22,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,89,True,success,False,2.436049329389334
+language,satellite_join,guided,22,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,89,True,success,False,2.436049329389334
+language,satellite_join,guided,22,hold,A에서 B로 가져가서 물을 따라 줘,0,True,model_abstained,False,
+language,module_dock,guided,20,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,48,False,ValueError: trajectory_disagreement,False,129.3467839718448
+language,module_dock,guided,20,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,48,False,ValueError: trajectory_disagreement,False,129.3467839718448
+language,module_dock,guided,20,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,0,True,unclear_or_multiple,False,
+language,module_dock,guided,21,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,89,True,success,False,0.8393986163931156
+language,module_dock,guided,21,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,89,True,success,False,0.8393986163931156
+language,module_dock,guided,21,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,0,True,unclear_or_multiple,False,
+language,module_dock,guided,22,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,89,True,success,False,1.6981257838842914
+language,module_dock,guided,22,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,89,True,success,False,1.6981257838842914
+language,module_dock,guided,22,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,0,True,unclear_or_multiple,False,
+language_tags,pick_place,guided,20,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,89,True,success,False,0.9139910683218558
+language_tags,pick_place,guided,20,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,89,True,success,False,0.9139910683218558
+language_tags,pick_place,guided,20,hold,A 쪽 블록은 B에 놓지 마세요,0,True,negative_request,False,
+language_tags,pick_place,guided,21,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,89,True,success,False,1.969747039761657
+language_tags,pick_place,guided,21,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,89,True,success,False,1.969747039761657
+language_tags,pick_place,guided,21,hold,A 쪽 블록은 B에 놓지 마세요,0,True,negative_request,False,
+language_tags,pick_place,guided,22,catalog,A 위성의 블록을 B 위성의 표시 위치에 놓아 줘,89,True,success,False,1.3149500106571441
+language_tags,pick_place,guided,22,paraphrase,A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘,89,True,success,False,1.3149500106571441
+language_tags,pick_place,guided,22,hold,A 쪽 블록은 B에 놓지 마세요,0,True,negative_request,False,
+language_tags,peg_in_hole,guided,20,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,89,True,success,False,0.8958703224442054
+language_tags,peg_in_hole,guided,20,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,89,True,success,False,0.8958703224442054
+language_tags,peg_in_hole,guided,20,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,0,True,unsupported_direction,False,
+language_tags,peg_in_hole,guided,21,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,89,True,success,False,1.9934304501566815
+language_tags,peg_in_hole,guided,21,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,89,True,success,False,1.9934304501566815
+language_tags,peg_in_hole,guided,21,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,0,True,unsupported_direction,False,
+language_tags,peg_in_hole,guided,22,catalog,A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘,89,True,success,False,1.1311333120595006
+language_tags,peg_in_hole,guided,22,paraphrase,A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘,89,True,success,False,1.1311333120595006
+language_tags,peg_in_hole,guided,22,hold,B의 핀을 A 위성의 구멍에 꽂아 줘,0,True,unsupported_direction,False,
+language_tags,part_fit,guided,20,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,89,True,success,False,0.9429667734555957
+language_tags,part_fit,guided,20,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,89,True,success,False,0.9429667734555957
+language_tags,part_fit,guided,20,hold,A에서 B로 적당히 해 줄래,0,True,unclear_or_multiple,False,
+language_tags,part_fit,guided,21,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,89,True,success,False,1.9742954078264987
+language_tags,part_fit,guided,21,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,89,True,success,False,1.9742954078264987
+language_tags,part_fit,guided,21,hold,A에서 B로 적당히 해 줄래,0,True,unclear_or_multiple,False,
+language_tags,part_fit,guided,22,catalog,A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘,89,True,success,False,1.2777308813386599
+language_tags,part_fit,guided,22,paraphrase,A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요,89,True,success,False,1.2777308813386599
+language_tags,part_fit,guided,22,hold,A에서 B로 적당히 해 줄래,0,True,unclear_or_multiple,False,
+language_tags,panel_mount,guided,20,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,89,True,success,False,0.9571272091135888
+language_tags,panel_mount,guided,20,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,89,True,success,False,0.9571272091135888
+language_tags,panel_mount,guided,20,hold,A의 커넥터를 B 슬롯에 연결해 줘,0,True,fixture_mismatch,False,
+language_tags,panel_mount,guided,21,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,89,True,success,False,1.9532787864104586
+language_tags,panel_mount,guided,21,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,89,True,success,False,1.9532787864104586
+language_tags,panel_mount,guided,21,hold,A의 커넥터를 B 슬롯에 연결해 줘,0,True,fixture_mismatch,False,
+language_tags,panel_mount,guided,22,catalog,A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘,89,True,success,False,1.3295387249847344
+language_tags,panel_mount,guided,22,paraphrase,A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래,89,True,success,False,1.3295387249847344
+language_tags,panel_mount,guided,22,hold,A의 커넥터를 B 슬롯에 연결해 줘,0,True,fixture_mismatch,False,
+language_tags,satellite_join,guided,20,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,48,False,ValueError: trajectory_disagreement,False,135.62241881706944
+language_tags,satellite_join,guided,20,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,48,False,ValueError: trajectory_disagreement,False,135.62241881706944
+language_tags,satellite_join,guided,20,hold,A에서 B로 가져가서 물을 따라 줘,0,True,model_abstained,False,
+language_tags,satellite_join,guided,21,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,89,True,success,False,0.797006346011191
+language_tags,satellite_join,guided,21,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,89,True,success,False,0.797006346011191
+language_tags,satellite_join,guided,21,hold,A에서 B로 가져가서 물을 따라 줘,0,True,model_abstained,False,
+language_tags,satellite_join,guided,22,catalog,A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘,89,True,success,False,2.2908747764968203
+language_tags,satellite_join,guided,22,paraphrase,A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘,89,True,success,False,2.2908747764968203
+language_tags,satellite_join,guided,22,hold,A에서 B로 가져가서 물을 따라 줘,0,True,model_abstained,False,
+language_tags,module_dock,guided,20,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,48,False,ValueError: trajectory_disagreement,False,125.04465875986695
+language_tags,module_dock,guided,20,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,48,False,ValueError: trajectory_disagreement,False,125.04465875986695
+language_tags,module_dock,guided,20,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,0,True,unclear_or_multiple,False,
+language_tags,module_dock,guided,21,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,89,True,success,False,2.018737736704452
+language_tags,module_dock,guided,21,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,89,True,success,False,2.018737736704452
+language_tags,module_dock,guided,21,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,0,True,unclear_or_multiple,False,
+language_tags,module_dock,guided,22,catalog,A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘,89,True,success,False,1.1797990627914627
+language_tags,module_dock,guided,22,paraphrase,A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘,89,True,success,False,1.1797990627914627
+language_tags,module_dock,guided,22,hold,A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘,0,True,unclear_or_multiple,False,
+catalog,01,planning,0,nominal,,,True,success,False,
+catalog,02,planning,0,nominal,,,True,success,False,
+catalog,03,planning,0,nominal,,,True,success,False,
+catalog,04,planning,0,nominal,,,True,success,False,
+catalog,06,planning,0,nominal,,,True,success,False,
+catalog,07,planning,0,nominal,,,True,success,False,
+catalog,08,planning,0,both,,,True,success,False,
+catalog,12,planning,0,nominal,,,True,success,False,
+catalog,14,planning,0,nominal,,,True,success,False,
+catalog,15,planning,0,nominal,,,True,success,False,
+catalog,16,planning,0,nominal,,,True,success,False,
+catalog,17,planning,0,nominal,,,True,success,False,
+catalog,18,planning,0,nominal,,,True,success,False,
+catalog,19,planning,0,nominal,,,True,success,False,
+catalog,20,planning,0,nominal,,,True,success,False,
+catalog,24,planning,0,nominal,,,True,success,False,
+catalog,27,planning,0,nominal,,,True,success,False,
+catalog,32,planning,0,nominal,,,True,success,False,
+catalog,33,planning,0,nominal,,,True,success,False,
+catalog,34,planning,0,nominal,,,True,success,False,
+catalog,35,planning,0,nominal,,,True,success,False,
+catalog,36,planning,0,nominal,,,True,success,False,
+catalog,37,planning,0,nominal,,,True,success,False,
+catalog,38,planning,0,nominal,,,True,success,False,
+catalog,41,planning,0,nominal,,,,exploration,False,
+catalog,W0,planning,0,nominal,,,,paths,False,
+catalog,01,planning,8801,perturb,,,True,success,False,
+catalog,02,planning,8801,perturb,,,True,success,False,
+catalog,03,planning,8801,perturb,,,True,success,False,
+catalog,04,planning,8801,perturb,,,True,success,False,
+catalog,06,planning,8801,perturb,,,True,success,False,
+catalog,07,planning,8801,perturb,,,True,success,False,
+catalog,08,planning,8801,both,,,True,success,False,
+catalog,12,planning,8801,perturb,,,True,success,False,
+catalog,14,planning,8801,perturb,,,True,success,False,
+catalog,15,planning,8801,perturb,,,True,success,False,
+catalog,16,planning,8801,perturb,,,True,success,False,
+catalog,17,planning,8801,perturb,,,True,success,False,
+catalog,18,planning,8801,perturb,,,True,success,False,
+catalog,19,planning,8801,perturb,,,True,success,False,
+catalog,20,planning,8801,perturb,,,True,success,False,
+catalog,24,planning,8801,perturb,,,True,success,False,
+catalog,27,planning,8801,perturb,,,True,success,False,
+catalog,32,planning,8801,perturb,,,True,success,False,
+catalog,33,planning,8801,perturb,,,True,success,False,
+catalog,34,planning,8801,perturb,,,True,success,False,
+catalog,35,planning,8801,perturb,,,True,success,False,
+catalog,36,planning,8801,perturb,,,True,success,False,
+catalog,37,planning,8801,perturb,,,True,success,False,
+catalog,38,planning,8801,perturb,,,True,success,False,

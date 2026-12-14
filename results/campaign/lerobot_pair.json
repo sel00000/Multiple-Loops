@@ -1,0 +1,1 @@
+{"format": "v3.0", "lerobot": "0.7.1", "fps": 25, "task": "Pick up both blocks and insert each into its matching square socket.", "episodes": 96, "frames": 43104, "frames_verified": 43104, "native_samples": 288, "sha256": "dd4882d4f62430f4a3e724b9deb544a8ab422271345638b505a730b0860d0ed5"}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="163" height="28" viewBox="0 0 163 28" role="img" aria-label="Hugging Face · Model">
+  <title>Hugging Face · Model</title>
+  <rect width="163" height="28" rx="6" fill="#A96000"/>
+  <path fill="#102940" d="M6 0H103V28H6Q0 28 0 22V6Q0 0 6 0"/>
+  <g fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="51.5" y="18.5">Hugging Face</text>
+    <text x="133.0" y="18.5" font-weight="bold">Model</text>
+  </g>
+</svg>

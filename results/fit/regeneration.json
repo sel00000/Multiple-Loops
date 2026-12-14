@@ -1,0 +1,22 @@
+{
+  "episodes": 96,
+  "frames": 43104,
+  "equal_fields": [
+    "timestamp",
+    "state",
+    "action",
+    "rgb"
+  ],
+  "matching_episode_provenance": true,
+  "matching_statistics": true,
+  "reference_manifest_sha256": "dd4882d4f62430f4a3e724b9deb544a8ab422271345638b505a730b0860d0ed5",
+  "regenerated_manifest_sha256": "9aaa0e288c55e044594e687eb9fbecc4cdb4015e14817c93115ea1ed22dc0044",
+  "different_file_bytes": [
+    "data/chunk-000/file-000.parquet",
+    "data/chunk-000/file-001.parquet",
+    "data/chunk-000/file-002.parquet",
+    "meta/fit.json",
+    "meta/stats.json",
+    "meta/verification.json"
+  ]
+}

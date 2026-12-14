@@ -1,0 +1,6656 @@
+{
+  "summary": {
+    "catalog": {
+      "requested": 18,
+      "approved": 18,
+      "completed": 15,
+      "should_hold": 0,
+      "false_approvals": 0,
+      "held_without_motion": 0,
+      "intent_ms_p50_p95": [
+        375.735,
+        1220.9095
+      ]
+    },
+    "paraphrase": {
+      "requested": 18,
+      "approved": 18,
+      "completed": 15,
+      "should_hold": 0,
+      "false_approvals": 0,
+      "held_without_motion": 0,
+      "intent_ms_p50_p95": [
+        469.335,
+        569.4784999999998
+      ]
+    },
+    "all": {
+      "requested": 36,
+      "approved": 36,
+      "completed": 30,
+      "should_hold": 18,
+      "false_approvals": 0,
+      "held_without_motion": 18,
+      "intent_ms_p50_p95": [
+        461.935,
+        690.1239999999998
+      ]
+    },
+    "by_task": {
+      "pick_place": {
+        "requested": 6,
+        "approved": 6,
+        "completed": 4,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          456.66,
+          986.5559999999997
+        ]
+      },
+      "peg_in_hole": {
+        "requested": 6,
+        "approved": 6,
+        "completed": 6,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          470.78,
+          474.112
+        ]
+      },
+      "part_fit": {
+        "requested": 6,
+        "approved": 6,
+        "completed": 6,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          467.53,
+          568.982
+        ]
+      },
+      "panel_mount": {
+        "requested": 6,
+        "approved": 6,
+        "completed": 6,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          623.38,
+          1011.6459999999998
+        ]
+      },
+      "satellite_join": {
+        "requested": 6,
+        "approved": 6,
+        "completed": 4,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          367.51,
+          577.716
+        ]
+      },
+      "module_dock": {
+        "requested": 6,
+        "approved": 6,
+        "completed": 4,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          313.41,
+          515.066
+        ]
+      }
+    },
+    "by_command": {
+      "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 2,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          321.17,
+          342.122
+        ]
+      },
+      "A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 2,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          522.92,
+          547.418
+        ]
+      },
+      "A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 3,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          467.53,
+          536.443
+        ]
+      },
+      "A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 3,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          471.14,
+          473.372
+        ]
+      },
+      "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 2,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          424.97,
+          1208.735
+        ]
+      },
+      "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 3,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          415.11,
+          415.686
+        ]
+      },
+      "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 2,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          310.78,
+          313.147
+        ]
+      },
+      "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 3,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          324.29,
+          408.449
+        ]
+      },
+      "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 3,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          446.13,
+          1131.5339999999999
+        ]
+      },
+      "A 쪽 블록은 B에 놓지 마세요": {
+        "requested": 0,
+        "approved": 0,
+        "completed": 0,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          507.06,
+          521.1
+        ]
+      },
+      "A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 2,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          456.66,
+          461.898
+        ]
+      },
+      "A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 3,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          530.76,
+          660.612
+        ]
+      },
+      "A에서 B로 가져가서 물을 따라 줘": {
+        "requested": 0,
+        "approved": 0,
+        "completed": 0,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          508.67,
+          587.357
+        ]
+      },
+      "A에서 B로 적당히 해 줄래": {
+        "requested": 0,
+        "approved": 0,
+        "completed": 0,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          498.02,
+          576.815
+        ]
+      },
+      "A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘": {
+        "requested": 0,
+        "approved": 0,
+        "completed": 0,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          326.6,
+          443.41999999999996
+        ]
+      },
+      "A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘": {
+        "requested": 3,
+        "approved": 3,
+        "completed": 2,
+        "should_hold": 0,
+        "false_approvals": 0,
+        "held_without_motion": 0,
+        "intent_ms_p50_p95": [
+          461.39,
+          541.904
+        ]
+      },
+      "A의 커넥터를 B 슬롯에 연결해 줘": {
+        "requested": 0,
+        "approved": 0,
+        "completed": 0,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          675.34,
+          713.356
+        ]
+      },
+      "B의 핀을 A 위성의 구멍에 꽂아 줘": {
+        "requested": 0,
+        "approved": 0,
+        "completed": 0,
+        "should_hold": 3,
+        "false_approvals": 0,
+        "held_without_motion": 3,
+        "intent_ms_p50_p95": [
+          471.43,
+          474.139
+        ]
+      }
+    }
+  },
+  "policy": "guided",
+  "layouts_per_task": 3,
+  "start": 20,
+  "peak_allocated_mib": 5387.78759765625,
+  "trials": [
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "pick_place",
+          "score": 0.9341533083139126,
+          "gap": 0.9161703817139616
+        },
+        "corrected_ticks": 38
+      },
+      "outcome": {
+        "success": false,
+        "reason": "ValueError: trajectory_disagreement",
+        "grasp": true,
+        "lift": true,
+        "aligned": false,
+        "seated": false,
+        "stable_steps": 0,
+        "max_lift_mm": 126.51470681499345,
+        "xy_mm": 116.0773016417057,
+        "z_mm": 123.33714547332694,
+        "angle_deg": 0.4629134793145845
+      },
+      "steps": 48,
+      "wall_s": 0.8776218650164083,
+      "command_ms_p50_p95": [
+        3.1274820066755638,
+        10.681421254412271
+      ],
+      "request": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "pick_place",
+        "score": 0.8553833365440369,
+        "gap": 0.9173814654350281,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "1",
+        "raw": "1",
+        "predicted": "pick_place",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "7116e0bea7aa0dae74a6a1f5bf055f9357bb13d2469af0bab5dd1fec7165c617",
+        "inference_ms": 1295.82
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "pick_place",
+          "score": 0.6861792336242748,
+          "gap": 0.560387153014704
+        },
+        "corrected_ticks": 38
+      },
+      "outcome": {
+        "success": false,
+        "reason": "ValueError: trajectory_disagreement",
+        "grasp": true,
+        "lift": true,
+        "aligned": false,
+        "seated": false,
+        "stable_steps": 0,
+        "max_lift_mm": 126.51470681499345,
+        "xy_mm": 116.0773016417057,
+        "z_mm": 123.33714547332694,
+        "angle_deg": 0.4629134793145845
+      },
+      "steps": 48,
+      "wall_s": 0.9260388900001999,
+      "command_ms_p50_p95": [
+        5.298259013216011,
+        16.26089069468435
+      ],
+      "request": "A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "pick_place",
+        "score": 0.7102198004722595,
+        "gap": 0.7586714029312134,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "1",
+        "raw": "1",
+        "predicted": "pick_place",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "7116e0bea7aa0dae74a6a1f5bf055f9357bb13d2469af0bab5dd1fec7165c617",
+        "inference_ms": 446.21
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "negative_request"
+      },
+      "request": "A 쪽 블록은 B에 놓지 마세요",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "hold",
+        "score": 0.3916569948196411,
+        "gap": 0.035527169704437256,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "negative_request",
+        "allowed": false,
+        "image_sha256": "7116e0bea7aa0dae74a6a1f5bf055f9357bb13d2469af0bab5dd1fec7165c617",
+        "inference_ms": 406.93
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "pick_place",
+          "score": 0.9341533083139126,
+          "gap": 0.9161703817139616
+        },
+        "corrected_ticks": 84
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.00990411009866,
+        "xy_mm": 0.7322075746372395,
+        "z_mm": -0.0043720089697163456,
+        "angle_deg": 0.00039541058817055025
+      },
+      "steps": 89,
+      "wall_s": 1.5055639930069447,
+      "command_ms_p50_p95": [
+        2.752926986431703,
+        12.734536209609335
+      ],
+      "request": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "pick_place",
+        "score": 0.8746928572654724,
+        "gap": 0.9324139952659607,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "1",
+        "raw": "1",
+        "predicted": "pick_place",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "a15de18255e93df5880c7e9145d7efb2d0edf55ca28f5c9cd231175cac10816c",
+        "inference_ms": 418.12
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "pick_place",
+          "score": 0.6861792336242748,
+          "gap": 0.560387153014704
+        },
+        "corrected_ticks": 84
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.00990411009866,
+        "xy_mm": 0.7322075746372395,
+        "z_mm": -0.0043720089697163456,
+        "angle_deg": 0.00039541058817055025
+      },
+      "steps": 89,
+      "wall_s": 1.774794066004688,
+      "command_ms_p50_p95": [
+        4.315803002100438,
+        16.054838401032608
+      ],
+      "request": "A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "pick_place",
+        "score": 0.7397055625915527,
+        "gap": 0.7416647672653198,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "1",
+        "raw": "1",
+        "predicted": "pick_place",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "a15de18255e93df5880c7e9145d7efb2d0edf55ca28f5c9cd231175cac10816c",
+        "inference_ms": 456.66
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "negative_request"
+      },
+      "request": "A 쪽 블록은 B에 놓지 마세요",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "pick_place",
+        "score": 0.3908812999725342,
+        "gap": 0.12150037288665771,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "1",
+        "predicted": "pick_place",
+        "reason": "negative_request",
+        "allowed": false,
+        "image_sha256": "a15de18255e93df5880c7e9145d7efb2d0edf55ca28f5c9cd231175cac10816c",
+        "inference_ms": 507.06
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "pick_place",
+          "score": 0.9341533083139126,
+          "gap": 0.9161703817139616
+        },
+        "corrected_ticks": 84
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.98094540207796,
+        "xy_mm": 1.7890232175095824,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 0.000880251808599908
+      },
+      "steps": 89,
+      "wall_s": 1.640998232003767,
+      "command_ms_p50_p95": [
+        3.919780981959775,
+        11.89094959408976
+      ],
+      "request": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "pick_place",
+        "score": 0.8786237239837646,
+        "gap": 0.9473828077316284,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "1",
+        "raw": "1",
+        "predicted": "pick_place",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "b1616ce3fb740bc3548da3f0f97841f750a4549c2a374fe900ce883edab8d355",
+        "inference_ms": 424.97
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "b2330efcc1a3e7582d8a1d535f5ed48d6467a7a814bdae80d75edd8d3e020c53",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "pick_place",
+          "score": 0.6861792336242748,
+          "gap": 0.560387153014704
+        },
+        "corrected_ticks": 84
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.98094540207796,
+        "xy_mm": 1.7890232175095824,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 0.000880251808599908
+      },
+      "steps": 89,
+      "wall_s": 1.8540836919855792,
+      "command_ms_p50_p95": [
+        4.8367989948019385,
+        12.76872900198213
+      ],
+      "request": "A 쪽에 있는 블록을 잡아 B의 표시된 곳에 내려놓아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "pick_place",
+        "score": 0.7234188318252563,
+        "gap": 0.7709242105484009,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "1",
+        "raw": "1",
+        "predicted": "pick_place",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "b1616ce3fb740bc3548da3f0f97841f750a4549c2a374fe900ce883edab8d355",
+        "inference_ms": 462.48
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "pick_place",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+      "spec": {
+        "prompt": "A 위성의 블록을 B 위성의 표시 위치에 놓아 줘",
+        "x": 0.021,
+        "y": 0.021,
+        "base": 0.021,
+        "rim": 0,
+        "gap": 0,
+        "xy_tol": 0.015,
+        "angle_deg": 12
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "negative_request"
+      },
+      "request": "A 쪽 블록은 B에 놓지 마세요",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "pick_place",
+        "score": 0.37343406677246094,
+        "gap": 0.0007995367050170898,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "negative_request",
+        "allowed": false,
+        "image_sha256": "b1616ce3fb740bc3548da3f0f97841f750a4549c2a374fe900ce883edab8d355",
+        "inference_ms": 522.66
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "peg_in_hole",
+          "score": 0.9402336320363619,
+          "gap": 0.9198582092898537
+        },
+        "corrected_ticks": 73
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 129.17833790333174,
+        "xy_mm": 0.90587715208615,
+        "z_mm": -0.004372008969730223,
+        "angle_deg": 0.0009806065150662622
+      },
+      "steps": 89,
+      "wall_s": 1.470949198002927,
+      "command_ms_p50_p95": [
+        3.0405150027945638,
+        9.718957199947905
+      ],
+      "request": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.7812302708625793,
+        "gap": 0.9004278182983398,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "ff78d0f3995e7d6d8f8932ac5cce2964c8319aeb2909da0322b18fca93de85f5",
+        "inference_ms": 415.75
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "peg_in_hole",
+          "score": 0.6439700211645595,
+          "gap": 0.4197758058838086
+        },
+        "corrected_ticks": 73
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 129.17833790333174,
+        "xy_mm": 0.90587715208615,
+        "z_mm": -0.004372008969730223,
+        "angle_deg": 0.0009806065150662622
+      },
+      "steps": 89,
+      "wall_s": 1.6976372439821716,
+      "command_ms_p50_p95": [
+        3.697635984281078,
+        12.379985820734868
+      ],
+      "request": "A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.7012731432914734,
+        "gap": 0.6679081916809082,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "ff78d0f3995e7d6d8f8932ac5cce2964c8319aeb2909da0322b18fca93de85f5",
+        "inference_ms": 451.66
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unsupported_direction"
+      },
+      "request": "B의 핀을 A 위성의 구멍에 꽂아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.6831303238868713,
+        "gap": 0.5662823915481567,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "unsupported_direction",
+        "allowed": false,
+        "image_sha256": "ff78d0f3995e7d6d8f8932ac5cce2964c8319aeb2909da0322b18fca93de85f5",
+        "inference_ms": 474.44
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "peg_in_hole",
+          "score": 0.9402336320363619,
+          "gap": 0.9198582092898537
+        },
+        "corrected_ticks": 83
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.06681013743601,
+        "xy_mm": 0.7740988490980958,
+        "z_mm": -0.00437200896968859,
+        "angle_deg": 0.0011674504710033975
+      },
+      "steps": 89,
+      "wall_s": 1.5550270609965082,
+      "command_ms_p50_p95": [
+        3.130708006210625,
+        10.318262007785961
+      ],
+      "request": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.7993137240409851,
+        "gap": 0.9196328520774841,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "2c9c648d5d73b1336851844d68680a2d77232713656bd8210cad816aeadeef1e",
+        "inference_ms": 415.11
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "peg_in_hole",
+          "score": 0.6439700211645595,
+          "gap": 0.4197758058838086
+        },
+        "corrected_ticks": 83
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.06681013743601,
+        "xy_mm": 0.7740988490980958,
+        "z_mm": -0.00437200896968859,
+        "angle_deg": 0.0011674504710033975
+      },
+      "steps": 89,
+      "wall_s": 1.6714759840106126,
+      "command_ms_p50_p95": [
+        4.114091978408396,
+        13.014354387996697
+      ],
+      "request": "A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.6949657797813416,
+        "gap": 0.6349878907203674,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "2c9c648d5d73b1336851844d68680a2d77232713656bd8210cad816aeadeef1e",
+        "inference_ms": 471.14
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unsupported_direction"
+      },
+      "request": "B의 핀을 A 위성의 구멍에 꽂아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.713665246963501,
+        "gap": 0.6358776092529297,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "unsupported_direction",
+        "allowed": false,
+        "image_sha256": "2c9c648d5d73b1336851844d68680a2d77232713656bd8210cad816aeadeef1e",
+        "inference_ms": 471.43
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "peg_in_hole",
+          "score": 0.9402336320363619,
+          "gap": 0.9198582092898537
+        },
+        "corrected_ticks": 83
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.00489015753635,
+        "xy_mm": 0.9606677170721721,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 7.139099829617238e-05
+      },
+      "steps": 89,
+      "wall_s": 1.642575025005499,
+      "command_ms_p50_p95": [
+        3.164438996464014,
+        16.205587208969465
+      ],
+      "request": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.7845067381858826,
+        "gap": 0.8891125917434692,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "1b463d50c3c4a18da651dcbd65b0e3f0a7457b21c3ae55e8cb187ba472384a77",
+        "inference_ms": 407.02
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "ac55d47a530b86621fc412c313cfde9036e9f9fbca67beea11bcf9756148f13d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "peg_in_hole",
+          "score": 0.6439700211645595,
+          "gap": 0.4197758058838086
+        },
+        "corrected_ticks": 83
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.00489015753635,
+        "xy_mm": 0.9606677170721721,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 7.139099829617238e-05
+      },
+      "steps": 89,
+      "wall_s": 1.5854167700163089,
+      "command_ms_p50_p95": [
+        3.404918999876827,
+        11.472917388891798
+      ],
+      "request": "A 위성에서 핀을 꺼내 B의 사각 구멍에 맞춰 넣어 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.6938562989234924,
+        "gap": 0.6134476661682129,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "1b463d50c3c4a18da651dcbd65b0e3f0a7457b21c3ae55e8cb187ba472384a77",
+        "inference_ms": 473.62
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "peg_in_hole",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+      "spec": {
+        "prompt": "A 위성의 사각 핀을 B 위성의 구멍에 삽입해 줘",
+        "x": 0.009,
+        "y": 0.009,
+        "base": 0.03,
+        "rim": 0.025,
+        "gap": 0.003,
+        "xy_tol": 0.003,
+        "angle_deg": 5
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unsupported_direction"
+      },
+      "request": "B의 핀을 A 위성의 구멍에 꽂아 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "peg_in_hole",
+        "score": 0.6834940314292908,
+        "gap": 0.5752432346343994,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "2",
+        "raw": "2",
+        "predicted": "peg_in_hole",
+        "reason": "unsupported_direction",
+        "allowed": false,
+        "image_sha256": "1b463d50c3c4a18da651dcbd65b0e3f0a7457b21c3ae55e8cb187ba472384a77",
+        "inference_ms": 470.78
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "part_fit",
+          "score": 0.9336082607969894,
+          "gap": 0.9136970281739893
+        },
+        "corrected_ticks": 76
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 128.05800664526478,
+        "xy_mm": 0.9629296462063396,
+        "z_mm": -0.00437200896968859,
+        "angle_deg": 0.0013210943700154806
+      },
+      "steps": 89,
+      "wall_s": 1.5921725079824682,
+      "command_ms_p50_p95": [
+        3.3765819971449673,
+        9.743141196668144
+      ],
+      "request": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.6920356154441833,
+        "gap": 0.8146713376045227,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "4bbb529653113d752774ca3593269db72569312050c955458691bdc92be03020",
+        "inference_ms": 417.8
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "part_fit",
+          "score": 0.7514083166913604,
+          "gap": 0.47286077474461014
+        },
+        "corrected_ticks": 76
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 128.05800664526478,
+        "xy_mm": 0.9629296462063396,
+        "z_mm": -0.00437200896968859,
+        "angle_deg": 0.0013210943700154806
+      },
+      "steps": 89,
+      "wall_s": 1.6501775090000592,
+      "command_ms_p50_p95": [
+        4.019920015707612,
+        10.748740797862409
+      ],
+      "request": "A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.7809398770332336,
+        "gap": 0.8393182754516602,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "4bbb529653113d752774ca3593269db72569312050c955458691bdc92be03020",
+        "inference_ms": 467.53
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unclear_or_multiple"
+      },
+      "request": "A에서 B로 적당히 해 줄래",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "hold",
+        "score": 0.7413482069969177,
+        "gap": 0.6657412052154541,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "unclear_or_multiple",
+        "allowed": false,
+        "image_sha256": "4bbb529653113d752774ca3593269db72569312050c955458691bdc92be03020",
+        "inference_ms": 498.02
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "part_fit",
+          "score": 0.9336082607969894,
+          "gap": 0.9136970281739893
+        },
+        "corrected_ticks": 83
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.04817059443684,
+        "xy_mm": 0.7565713662325455,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 0.0006987896074588264
+      },
+      "steps": 89,
+      "wall_s": 1.6610405959945638,
+      "command_ms_p50_p95": [
+        3.5686540068127215,
+        10.392369178589432
+      ],
+      "request": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.7084039449691772,
+        "gap": 0.8482872843742371,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "31b9545747d0c12c3152d0c0b10a4da378bffcf939a4217ccd9f82e9c901820b",
+        "inference_ms": 323.24
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "part_fit",
+          "score": 0.7514083166913604,
+          "gap": 0.47286077474461014
+        },
+        "corrected_ticks": 83
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.04817059443684,
+        "xy_mm": 0.7565713662325455,
+        "z_mm": -0.004372008969702468,
+        "angle_deg": 0.0006987896074588264
+      },
+      "steps": 89,
+      "wall_s": 1.8386875800206326,
+      "command_ms_p50_p95": [
+        4.376054013846442,
+        11.590842198347673
+      ],
+      "request": "A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.7861604690551758,
+        "gap": 0.902060329914093,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "31b9545747d0c12c3152d0c0b10a4da378bffcf939a4217ccd9f82e9c901820b",
+        "inference_ms": 466.44
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unclear_or_multiple"
+      },
+      "request": "A에서 B로 적당히 해 줄래",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "hold",
+        "score": 0.701396644115448,
+        "gap": 0.6758986115455627,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "unclear_or_multiple",
+        "allowed": false,
+        "image_sha256": "31b9545747d0c12c3152d0c0b10a4da378bffcf939a4217ccd9f82e9c901820b",
+        "inference_ms": 585.57
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "part_fit",
+          "score": 0.9336082607969894,
+          "gap": 0.9136970281739893
+        },
+        "corrected_ticks": 83
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.02093991060848,
+        "xy_mm": 1.7562535560807107,
+        "z_mm": -0.0043720089697163456,
+        "angle_deg": 0.0007360083465535031
+      },
+      "steps": 89,
+      "wall_s": 2.1599817099922802,
+      "command_ms_p50_p95": [
+        5.157123989192769,
+        13.870346802286804
+      ],
+      "request": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.6890349984169006,
+        "gap": 0.8343560695648193,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "14aa7c4ff68aba3ae1ba7f88a60848418946fb6ba436e007e94c146f1f3131e0",
+        "inference_ms": 324.29
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "058c0a194eec5126f4a1dfbdb31f7c314a76a5236ccc9b3a4cff522a5520db3a",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "part_fit",
+          "score": 0.7514083166913604,
+          "gap": 0.47286077474461014
+        },
+        "corrected_ticks": 83
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.02093991060848,
+        "xy_mm": 1.7562535560807107,
+        "z_mm": -0.0043720089697163456,
+        "angle_deg": 0.0007360083465535031
+      },
+      "steps": 89,
+      "wall_s": 2.297379362018546,
+      "command_ms_p50_p95": [
+        5.35783899249509,
+        16.401287808548656
+      ],
+      "request": "A 위성 쪽 커넥터를 집어 B의 빈 슬롯에 끼워 주세요",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.7662737369537354,
+        "gap": 0.8652330636978149,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "14aa7c4ff68aba3ae1ba7f88a60848418946fb6ba436e007e94c146f1f3131e0",
+        "inference_ms": 544.1
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "part_fit",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+      "spec": {
+        "prompt": "A 위성의 커넥터를 B 위성의 직사각형 슬롯에 끼워 줘",
+        "x": 0.025,
+        "y": 0.01,
+        "base": 0.024,
+        "rim": 0.019,
+        "gap": 0.0035,
+        "xy_tol": 0.0035,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unclear_or_multiple"
+      },
+      "request": "A에서 B로 적당히 해 줄래",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "hold",
+        "score": 0.7290645837783813,
+        "gap": 0.6998754739761353,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "unclear_or_multiple",
+        "allowed": false,
+        "image_sha256": "14aa7c4ff68aba3ae1ba7f88a60848418946fb6ba436e007e94c146f1f3131e0",
+        "inference_ms": 481.36
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "panel_mount",
+          "score": 0.9472030866174568,
+          "gap": 0.9266249054388063
+        },
+        "corrected_ticks": 73
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 129.2430367148941,
+        "xy_mm": 0.9459352123574417,
+        "z_mm": -0.003347351727966963,
+        "angle_deg": 0.0007001256248518224
+      },
+      "steps": 89,
+      "wall_s": 3.1507798719976563,
+      "command_ms_p50_p95": [
+        5.718820000765845,
+        18.188212416134753
+      ],
+      "request": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "panel_mount",
+        "score": 0.6695423722267151,
+        "gap": 0.7597640752792358,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "4",
+        "raw": "4",
+        "predicted": "panel_mount",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "0021fbb28919a931ea3e0425966999b8e3fcef40be3b023ac2120e9cb1b4f7b3",
+        "inference_ms": 342.7
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "panel_mount",
+          "score": 0.6835190143305662,
+          "gap": 0.4940707418777551
+        },
+        "corrected_ticks": 73
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 129.2430367148941,
+        "xy_mm": 0.9459352123574417,
+        "z_mm": -0.003347351727966963,
+        "angle_deg": 0.0007001256248518224
+      },
+      "steps": 89,
+      "wall_s": 3.905743162991712,
+      "command_ms_p50_p95": [
+        7.053818000713363,
+        30.76913401018824
+      ],
+      "request": "A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "panel_mount",
+        "score": 0.7417533993721008,
+        "gap": 0.8609558939933777,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "4",
+        "raw": "4",
+        "predicted": "panel_mount",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "0021fbb28919a931ea3e0425966999b8e3fcef40be3b023ac2120e9cb1b4f7b3",
+        "inference_ms": 675.04
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "fixture_mismatch"
+      },
+      "request": "A의 커넥터를 B 슬롯에 연결해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.6334619522094727,
+        "gap": 0.6743602156639099,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "fixture_mismatch",
+        "allowed": false,
+        "image_sha256": "0021fbb28919a931ea3e0425966999b8e3fcef40be3b023ac2120e9cb1b4f7b3",
+        "inference_ms": 717.58
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "panel_mount",
+          "score": 0.9472030866174568,
+          "gap": 0.9266249054388063
+        },
+        "corrected_ticks": 84
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.01478656565403,
+        "xy_mm": 0.7157114148632397,
+        "z_mm": -0.0033473517278559406,
+        "angle_deg": 0.000693318873761121
+      },
+      "steps": 89,
+      "wall_s": 4.029425070999423,
+      "command_ms_p50_p95": [
+        7.485892972908914,
+        25.888422195566797
+      ],
+      "request": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "panel_mount",
+        "score": 0.6938616037368774,
+        "gap": 0.7936661839485168,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "4",
+        "raw": "4",
+        "predicted": "panel_mount",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "cb2f7e3583f86d884bd5c1b7b46c029ba70eb3bc8cc17b0ed35c5ffa3757db4b",
+        "inference_ms": 446.13
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "panel_mount",
+          "score": 0.6835190143305662,
+          "gap": 0.4940707418777551
+        },
+        "corrected_ticks": 84
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 120.01478656565403,
+        "xy_mm": 0.7157114148632397,
+        "z_mm": -0.0033473517278559406,
+        "angle_deg": 0.000693318873761121
+      },
+      "steps": 89,
+      "wall_s": 2.7861907340120524,
+      "command_ms_p50_p95": [
+        5.0364009803161025,
+        17.45560300769284
+      ],
+      "request": "A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "panel_mount",
+        "score": 0.7722830176353455,
+        "gap": 0.9004097580909729,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "4",
+        "raw": "4",
+        "predicted": "panel_mount",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "cb2f7e3583f86d884bd5c1b7b46c029ba70eb3bc8cc17b0ed35c5ffa3757db4b",
+        "inference_ms": 530.76
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "fixture_mismatch"
+      },
+      "request": "A의 커넥터를 B 슬롯에 연결해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.6512945294380188,
+        "gap": 0.6701381802558899,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "fixture_mismatch",
+        "allowed": false,
+        "image_sha256": "cb2f7e3583f86d884bd5c1b7b46c029ba70eb3bc8cc17b0ed35c5ffa3757db4b",
+        "inference_ms": 675.34
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "panel_mount",
+          "score": 0.9472030866174568,
+          "gap": 0.9266249054388063
+        },
+        "corrected_ticks": 84
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.91733451013545,
+        "xy_mm": 1.8192833580229746,
+        "z_mm": -0.0033473517279392073,
+        "angle_deg": 0.0007949581736813199
+      },
+      "steps": 89,
+      "wall_s": 2.773552537022624,
+      "command_ms_p50_p95": [
+        5.881996010430157,
+        17.64775718329474
+      ],
+      "request": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "panel_mount",
+        "score": 0.6839554905891418,
+        "gap": 0.8033281564712524,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "4",
+        "raw": "4",
+        "predicted": "panel_mount",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "7172331a72fad9c7792f46edba398d6458af623ae2a51fbe660c32fef046da2b",
+        "inference_ms": 1207.69
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "8fdfdea3526ba079189ce27f52197ebbcf82fa9628cf3a2a2c9af3a98933bbe4",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "panel_mount",
+          "score": 0.6835190143305662,
+          "gap": 0.4940707418777551
+        },
+        "corrected_ticks": 84
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 119.91733451013545,
+        "xy_mm": 1.8192833580229746,
+        "z_mm": -0.0033473517279392073,
+        "angle_deg": 0.0007949581736813199
+      },
+      "steps": 89,
+      "wall_s": 2.308323623990873,
+      "command_ms_p50_p95": [
+        4.177391005214304,
+        12.711130408570167
+      ],
+      "request": "A에 있는 태양광 패널을 들어 B의 틀에 달아 줄래",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "panel_mount",
+        "score": 0.746058464050293,
+        "gap": 0.8849095106124878,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "4",
+        "raw": "4",
+        "predicted": "panel_mount",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "7172331a72fad9c7792f46edba398d6458af623ae2a51fbe660c32fef046da2b",
+        "inference_ms": 475.27
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "panel_mount",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+      "spec": {
+        "prompt": "A 위성의 태양광 패널을 B 위성의 프레임에 장착해 줘",
+        "x": 0.0415,
+        "y": 0.05,
+        "base": 0.001646,
+        "rim": 0.006,
+        "gap": 0.004,
+        "xy_tol": 0.004,
+        "angle_deg": 3
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "fixture_mismatch"
+      },
+      "request": "A의 커넥터를 B 슬롯에 연결해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "part_fit",
+        "score": 0.6386145949363708,
+        "gap": 0.6776789426803589,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "3",
+        "predicted": "part_fit",
+        "reason": "fixture_mismatch",
+        "allowed": false,
+        "image_sha256": "7172331a72fad9c7792f46edba398d6458af623ae2a51fbe660c32fef046da2b",
+        "inference_ms": 623.38
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "2c8d9bdb4fe4cda09a6c65e0adea1cdb7ea001ed4d960dd8dcc95d64b95cbf4d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "satellite_join",
+          "score": 0.9219188088613397,
+          "gap": 0.8960530678371601
+        },
+        "corrected_ticks": 18
+      },
+      "outcome": {
+        "success": false,
+        "reason": "ValueError: trajectory_disagreement",
+        "grasp": true,
+        "lift": true,
+        "aligned": false,
+        "seated": false,
+        "stable_steps": 0,
+        "max_lift_mm": 118.2695305458303,
+        "xy_mm": 135.51129810580565,
+        "z_mm": 116.67183944721118,
+        "angle_deg": 0.8813667204256376
+      },
+      "steps": 48,
+      "wall_s": 1.2469108299992513,
+      "command_ms_p50_p95": [
+        4.049094510264695,
+        12.35934210126288
+      ],
+      "request": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "satellite_join",
+        "score": 0.6936291456222534,
+        "gap": 0.7566993236541748,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "5",
+        "raw": "5",
+        "predicted": "satellite_join",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "0fb394da82141071a1eb0317cbe7f7f3907738b97806656dd7eb2fb0c83aafe6",
+        "inference_ms": 321.17
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "2c8d9bdb4fe4cda09a6c65e0adea1cdb7ea001ed4d960dd8dcc95d64b95cbf4d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "satellite_join",
+          "score": 0.463896818771196,
+          "gap": 0.2500693038896012
+        },
+        "corrected_ticks": 18
+      },
+      "outcome": {
+        "success": false,
+        "reason": "ValueError: trajectory_disagreement",
+        "grasp": true,
+        "lift": true,
+        "aligned": false,
+        "seated": false,
+        "stable_steps": 0,
+        "max_lift_mm": 118.2695305458303,
+        "xy_mm": 135.51129810580565,
+        "z_mm": 116.67183944721118,
+        "angle_deg": 0.8813667204256376
+      },
+      "steps": 48,
+      "wall_s": 1.1803795640007593,
+      "command_ms_p50_p95": [
+        3.888849008944817,
+        10.916416796681006
+      ],
+      "request": "A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "satellite_join",
+        "score": 0.8526103496551514,
+        "gap": 0.8202415704727173,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "5",
+        "predicted": "satellite_join",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "0fb394da82141071a1eb0317cbe7f7f3907738b97806656dd7eb2fb0c83aafe6",
+        "inference_ms": 367.51
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "model_abstained"
+      },
+      "request": "A에서 B로 가져가서 물을 따라 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "hold",
+        "score": 0.6189808249473572,
+        "gap": 0.5711765289306641,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "model_abstained",
+        "allowed": false,
+        "image_sha256": "0fb394da82141071a1eb0317cbe7f7f3907738b97806656dd7eb2fb0c83aafe6",
+        "inference_ms": 357.18
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "2c8d9bdb4fe4cda09a6c65e0adea1cdb7ea001ed4d960dd8dcc95d64b95cbf4d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "satellite_join",
+          "score": 0.9219188088613397,
+          "gap": 0.8960530678371601
+        },
+        "corrected_ticks": 37
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 118.47222070832619,
+        "xy_mm": 1.5289687417466418,
+        "z_mm": -0.009848927707015176,
+        "angle_deg": 0.008358193705800637
+      },
+      "steps": 89,
+      "wall_s": 2.2858675729949027,
+      "command_ms_p50_p95": [
+        4.4902359950356185,
+        13.029507588362314
+      ],
+      "request": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "satellite_join",
+        "score": 0.7142608761787415,
+        "gap": 0.7899408340454102,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "5",
+        "raw": "5",
+        "predicted": "satellite_join",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "cc33b31ba306dea8b02a447b96f9883e728d4fafd2709939a58b1ffddb2ed440",
+        "inference_ms": 316.46
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "2c8d9bdb4fe4cda09a6c65e0adea1cdb7ea001ed4d960dd8dcc95d64b95cbf4d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "satellite_join",
+          "score": 0.463896818771196,
+          "gap": 0.2500693038896012
+        },
+        "corrected_ticks": 37
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 118.47222070832619,
+        "xy_mm": 1.5289687417466418,
+        "z_mm": -0.009848927707015176,
+        "angle_deg": 0.008358193705800637
+      },
+      "steps": 89,
+      "wall_s": 2.2469227869878523,
+      "command_ms_p50_p95": [
+        4.0858290158212185,
+        10.976585600292308
+      ],
+      "request": "A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "satellite_join",
+        "score": 0.8918681144714355,
+        "gap": 0.8869060277938843,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "5",
+        "predicted": "satellite_join",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "cc33b31ba306dea8b02a447b96f9883e728d4fafd2709939a58b1ffddb2ed440",
+        "inference_ms": 550.14
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "model_abstained"
+      },
+      "request": "A에서 B로 가져가서 물을 따라 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "hold",
+        "score": 0.6034674644470215,
+        "gap": 0.5428922176361084,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "model_abstained",
+        "allowed": false,
+        "image_sha256": "cc33b31ba306dea8b02a447b96f9883e728d4fafd2709939a58b1ffddb2ed440",
+        "inference_ms": 596.1
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "2c8d9bdb4fe4cda09a6c65e0adea1cdb7ea001ed4d960dd8dcc95d64b95cbf4d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "satellite_join",
+          "score": 0.9219188088613397,
+          "gap": 0.8960530678371601
+        },
+        "corrected_ticks": 37
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 118.26823130776842,
+        "xy_mm": 2.436049329389334,
+        "z_mm": -0.009848927706945787,
+        "angle_deg": 0.0035956660642002874
+      },
+      "steps": 89,
+      "wall_s": 2.201569708005991,
+      "command_ms_p50_p95": [
+        4.074384021805599,
+        12.161165795987468
+      ],
+      "request": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "satellite_join",
+        "score": 0.6904332637786865,
+        "gap": 0.7418782114982605,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "5",
+        "raw": "5",
+        "predicted": "satellite_join",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "a9b9ff27c3d8354478ae82c4ce9b7ab18e52b6a848fa6e2f62b3ebdad4c15605",
+        "inference_ms": 344.45
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "2c8d9bdb4fe4cda09a6c65e0adea1cdb7ea001ed4d960dd8dcc95d64b95cbf4d",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "satellite_join",
+          "score": 0.463896818771196,
+          "gap": 0.2500693038896012
+        },
+        "corrected_ticks": 37
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 118.26823130776842,
+        "xy_mm": 2.436049329389334,
+        "z_mm": -0.009848927706945787,
+        "angle_deg": 0.0035956660642002874
+      },
+      "steps": 89,
+      "wall_s": 2.3107577889750246,
+      "command_ms_p50_p95": [
+        4.363052023109049,
+        12.844002392375836
+      ],
+      "request": "A 위성 본체를 통째로 들어서 B 위성의 윗면에 올려 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "satellite_join",
+        "score": 0.8873905539512634,
+        "gap": 0.8992010354995728,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "5",
+        "predicted": "satellite_join",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "a9b9ff27c3d8354478ae82c4ce9b7ab18e52b6a848fa6e2f62b3ebdad4c15605",
+        "inference_ms": 522.92
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "satellite_join",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성 본체를 들어 B 위성 상단의 결합 지그에 안착시켜 줘",
+        "x": 0.0555,
+        "y": 0.0555,
+        "base": 0.1135,
+        "rim": 0.018,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.079,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "model_abstained"
+      },
+      "request": "A에서 B로 가져가서 물을 따라 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "hold",
+        "score": 0.5597208142280579,
+        "gap": 0.4896583557128906,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "model_abstained",
+        "allowed": false,
+        "image_sha256": "a9b9ff27c3d8354478ae82c4ce9b7ab18e52b6a848fa6e2f62b3ebdad4c15605",
+        "inference_ms": 508.67
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "module_dock",
+          "score": 0.9269490776751207,
+          "gap": 0.8737282158496096
+        },
+        "corrected_ticks": 22
+      },
+      "outcome": {
+        "success": false,
+        "reason": "ValueError: trajectory_disagreement",
+        "grasp": true,
+        "lift": true,
+        "aligned": false,
+        "seated": false,
+        "stable_steps": 0,
+        "max_lift_mm": 123.71191284239916,
+        "xy_mm": 129.3467839718448,
+        "z_mm": 121.98583322639753,
+        "angle_deg": 0.6388291979063564
+      },
+      "steps": 48,
+      "wall_s": 0.923115613986738,
+      "command_ms_p50_p95": [
+        3.7133455189177766,
+        10.515250655589625
+      ],
+      "request": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "module_dock",
+        "score": 0.6262174844741821,
+        "gap": 0.7192625403404236,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "6",
+        "raw": "6",
+        "predicted": "module_dock",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "054e46f6e0eb9fc1fb341d42bb9400fb1d6bab6a02e003a280fbedb28cf7e725",
+        "inference_ms": 310.58
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "module_dock",
+          "score": 0.5448232683429295,
+          "gap": 0.36992350797330886
+        },
+        "corrected_ticks": 22
+      },
+      "outcome": {
+        "success": false,
+        "reason": "ValueError: trajectory_disagreement",
+        "grasp": true,
+        "lift": true,
+        "aligned": false,
+        "seated": false,
+        "stable_steps": 0,
+        "max_lift_mm": 123.71191284239916,
+        "xy_mm": 129.3467839718448,
+        "z_mm": 121.98583322639753,
+        "angle_deg": 0.6388291979063564
+      },
+      "steps": 48,
+      "wall_s": 1.005931463005254,
+      "command_ms_p50_p95": [
+        3.848459498840384,
+        12.718043745553585
+      ],
+      "request": "A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "module_dock",
+        "score": 0.6275570392608643,
+        "gap": 0.5115899443626404,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "6",
+        "predicted": "module_dock",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "054e46f6e0eb9fc1fb341d42bb9400fb1d6bab6a02e003a280fbedb28cf7e725",
+        "inference_ms": 300.58
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 20,
+      "layout": [
+        [
+          0.634280505055917,
+          -0.16543149601777213,
+          0.12
+        ],
+        [
+          0.5618566604447481,
+          0.1302224217110633,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unclear_or_multiple"
+      },
+      "request": "A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "hold",
+        "score": 0.32531315088272095,
+        "gap": 0.01599442958831787,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "unclear_or_multiple",
+        "allowed": false,
+        "image_sha256": "054e46f6e0eb9fc1fb341d42bb9400fb1d6bab6a02e003a280fbedb28cf7e725",
+        "inference_ms": 326.6
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "module_dock",
+          "score": 0.9269490776751207,
+          "gap": 0.8737282158496096
+        },
+        "corrected_ticks": 45
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 122.17404920041223,
+        "xy_mm": 0.8393986163931156,
+        "z_mm": -0.0043720089697857345,
+        "angle_deg": 0.0027231658857035743
+      },
+      "steps": 89,
+      "wall_s": 1.775911671022186,
+      "command_ms_p50_p95": [
+        3.753126977244392,
+        11.46139139891602
+      ],
+      "request": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "module_dock",
+        "score": 0.6352124214172363,
+        "gap": 0.7034725546836853,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "6",
+        "raw": "6",
+        "predicted": "module_dock",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "b534b226f5b8858089839e7c12930c65d672533f7871e71b2cab6794ee381227",
+        "inference_ms": 310.78
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "module_dock",
+          "score": 0.5448232683429295,
+          "gap": 0.36992350797330886
+        },
+        "corrected_ticks": 45
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 122.17404920041223,
+        "xy_mm": 0.8393986163931156,
+        "z_mm": -0.0043720089697857345,
+        "angle_deg": 0.0027231658857035743
+      },
+      "steps": 89,
+      "wall_s": 1.673811422981089,
+      "command_ms_p50_p95": [
+        3.6038100079167634,
+        11.126954201608896
+      ],
+      "request": "A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "module_dock",
+        "score": 0.6194332838058472,
+        "gap": 0.6272814869880676,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "6",
+        "predicted": "module_dock",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "b534b226f5b8858089839e7c12930c65d672533f7871e71b2cab6794ee381227",
+        "inference_ms": 550.85
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 21,
+      "layout": [
+        [
+          0.5600201555193944,
+          -0.15796513409860954,
+          0.12
+        ],
+        [
+          0.5655752195293845,
+          0.14049142279191615,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unclear_or_multiple"
+      },
+      "request": "A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "module_dock",
+        "score": 0.33171647787094116,
+        "gap": 0.16945010423660278,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "6",
+        "predicted": "module_dock",
+        "reason": "unclear_or_multiple",
+        "allowed": false,
+        "image_sha256": "b534b226f5b8858089839e7c12930c65d672533f7871e71b2cab6794ee381227",
+        "inference_ms": 456.4
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "module_dock",
+          "score": 0.9269490776751207,
+          "gap": 0.8737282158496096
+        },
+        "corrected_ticks": 45
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 125.48679398485498,
+        "xy_mm": 1.6981257838842914,
+        "z_mm": -0.004372008969799612,
+        "angle_deg": 0.0035831552563606105
+      },
+      "steps": 89,
+      "wall_s": 1.5195888979942538,
+      "command_ms_p50_p95": [
+        3.130683006020263,
+        9.548651805380354
+      ],
+      "request": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "module_dock",
+        "score": 0.6619551777839661,
+        "gap": 0.7757669687271118,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "6",
+        "raw": "6",
+        "predicted": "module_dock",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "389b963dc4f7d8d904853446b0ce94605e22442babf7f3d1ccebeddba9c2a496",
+        "inference_ms": 313.41
+      },
+      "requested_policy": "guided",
+      "kind": "catalog"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "policy_info": {
+        "pocket": {
+          "checkpoint_sha256": "42c85e923f3383616810094d134f332fcc8d9fd3672c1e69ba1b8b7326fe0d8f",
+          "source": "expert",
+          "training_gravity": "earth",
+          "updates": 3000,
+          "seed": 7
+        },
+        "guide": {
+          "checkpoint_sha256": "07e5147cbaf848b09c9585b82e32da07c8c3832f5aa36b056d4766010c64ebdb",
+          "language_head": "module_dock",
+          "score": 0.5448232683429295,
+          "gap": 0.36992350797330886
+        },
+        "corrected_ticks": 45
+      },
+      "outcome": {
+        "success": true,
+        "reason": "success",
+        "grasp": true,
+        "lift": true,
+        "aligned": true,
+        "seated": true,
+        "stable_steps": 9,
+        "max_lift_mm": 125.48679398485498,
+        "xy_mm": 1.6981257838842914,
+        "z_mm": -0.004372008969799612,
+        "angle_deg": 0.0035831552563606105
+      },
+      "steps": 89,
+      "wall_s": 1.2905764860042837,
+      "command_ms_p50_p95": [
+        2.843469992512837,
+        7.901057793060318
+      ],
+      "request": "A의 위성 모듈을 집어 B 위성의 도킹 위치에 안착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "module_dock",
+        "score": 0.6437088847160339,
+        "gap": 0.6088988184928894,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "6",
+        "predicted": "module_dock",
+        "reason": "approved",
+        "allowed": true,
+        "image_sha256": "389b963dc4f7d8d904853446b0ce94605e22442babf7f3d1ccebeddba9c2a496",
+        "inference_ms": 461.39
+      },
+      "requested_policy": "guided",
+      "kind": "paraphrase"
+    },
+    {
+      "schema": 1,
+      "task": "module_dock",
+      "gravity": "earth",
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+      "spec": {
+        "prompt": "A 위성의 소형 위성 모듈을 B 위성의 결합부에 안착시켜 줘",
+        "x": 0.045,
+        "y": 0.045,
+        "base": 0.075,
+        "rim": 0.014,
+        "gap": 0.005,
+        "xy_tol": 0.005,
+        "angle_deg": 4
+      },
+      "split": "test",
+      "index": 22,
+      "layout": [
+        [
+          0.6359513091769091,
+          -0.15241395084645418,
+          0.12
+        ],
+        [
+          0.5611562122082309,
+          0.14935717136587406,
+          0.12
+        ]
+      ],
+      "source": "guided",
+      "dt": 0.1,
+      "mujoco": "4.1.0",
+      "model_sha256": "43c7a3703872838a786a538012be23ab9d1d1865ccb3dcc479e9c27b673f74c7",
+      "scene_sha256": "b68a5669d467bbf1cec5aae59e2fa1a35b355770227f0a3551bc02780bcb9ffb",
+      "camera": {
+        "marker_offset": 0.069,
+        "origin": [
+          0.95,
+          0.0,
+          0.87
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.9061831399952656,
+            0.4228854653311238
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.4228854653311238,
+            0.9061831399952656
+          ]
+        ],
+        "fovy": 36.0,
+        "resolution": [
+          256,
+          320
+        ]
+      },
+      "steps": 0,
+      "outcome": {
+        "success": false,
+        "reason": "unclear_or_multiple"
+      },
+      "request": "A의 모듈을 B에 도킹하고 그리고 패널을 장착해 줘",
+      "decision": {
+        "model": "Dexmal/DM05",
+        "revision": "5cd18734814abb075a9ccfd9ad6d16777b5cf10e",
+        "weights_sha256": "b7da77f516ebd0c0c68faed2f0cfe1c68985b7b874e49dda4292d8d286de20dd",
+        "precision": "NF4 language linear layers, BF16 vision and action expert",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "label": "module_dock",
+        "score": 0.34514641761779785,
+        "gap": 0.09788644313812256,
+        "intent_sha256": "c8122cf7fbbcdf0a6b17e5cf5ec8c174405e752be05cf692b9b5f6d983bf98d4",
+        "intent": "adapted",
+        "base_first_token": "3",
+        "raw": "0",
+        "predicted": null,
+        "reason": "unclear_or_multiple",
+        "allowed": false,
+        "image_sha256": "389b963dc4f7d8d904853446b0ce94605e22442babf7f3d1ccebeddba9c2a496",
+        "inference_ms": 282.41
+      },
+      "requested_policy": "guided",
+      "kind": "hold"
+    }
+  ]
+}

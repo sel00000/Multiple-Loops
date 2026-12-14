@@ -1,0 +1,23 @@
+{
+  "ARCHITECTURE.md": {
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA": "runs/fit/lerobot/",
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA/blob/13121a27a17f1e1052dec406de98cfe38a117962/meta/fit.json": "runs/fit/lerobot/meta/fit.json",
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA/blob/13121a27a17f1e1052dec406de98cfe38a117962/traces/bc/bc_62000.npz": "runs/fit/bc/bc_62000.npz",
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA/blob/13121a27a17f1e1052dec406de98cfe38a117962/traces/expert/ik_41000.npz": "runs/fit/expert/ik_41000.npz",
+    "https://huggingface.co/sel0000/Assembly-AI-VLA/blob/26a0291146205290dd53f0f00adb72b4b1bc1537/policy.npz": "results/fit/policy.npz"
+  },
+  "REPORT.md": {
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA": "runs/fit/lerobot/",
+    "https://huggingface.co/sel0000/Assembly-AI-VLA/blob/26a0291146205290dd53f0f00adb72b4b1bc1537/policy.npz": "results/fit/policy.npz"
+  },
+  "SUBMISSION.md": {
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA": "runs/fit/lerobot/",
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA/tree/13121a27a17f1e1052dec406de98cfe38a117962/traces/expert": "runs/fit/expert/",
+    "https://huggingface.co/sel0000/Assembly-AI-VLA/blob/26a0291146205290dd53f0f00adb72b4b1bc1537/policy.npz": "results/fit/policy.npz"
+  },
+  "results/fit/README.md": {
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA": "../../runs/fit/lerobot/",
+    "https://huggingface.co/datasets/sel0000/Assembly-AI-VLA/blob/13121a27a17f1e1052dec406de98cfe38a117962/meta/fit.json": "../../runs/fit/lerobot/meta/fit.json",
+    "https://huggingface.co/sel0000/Assembly-AI-VLA/blob/26a0291146205290dd53f0f00adb72b4b1bc1537/policy.npz": "policy.npz"
+  }
+}

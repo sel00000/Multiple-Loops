@@ -1,0 +1,12 @@
+# Keep the exact verification bytes on Windows and Linux.
+* -text
+*.md text eol=lf
+*.stl binary
+*.png binary
+*.mp4 binary
+*.pdf binary
+*.csv whitespace=cr-at-eol
+*.cmd whitespace=cr-at-eol
+*.webp binary
+*.jpg binary
+*.STEP -diff

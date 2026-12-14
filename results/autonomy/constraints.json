@@ -1,0 +1,1247 @@
+{
+  "scope": "Diagnostic ablation of grasp assistance with the frozen policy. Existing pickup pressure and physical rejection criteria retained. No retraining.",
+  "seed": 8167,
+  "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+  "mujoco": "4.1.0",
+  "catalog": {
+    "not_lifted": 20,
+    "success": 4
+  },
+  "controls": {
+    "peg_in_hole": "success",
+    "pair": "success"
+  },
+  "rows": [
+    {
+      "expected": "case:01",
+      "calls_checked": 1701,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.09493966413603,
+          6.793651647781831
+        ],
+        [
+          4.3837957268557775,
+          6.813117043173137
+        ]
+      ],
+      "result": {
+        "requested": "네 큐브를 교차로 재배치해 줘",
+        "index": 8167,
+        "plan": [
+          "case:01"
+        ],
+        "steps": 85,
+        "events": [],
+        "scores": {
+          "case:01": {
+            "code": "01",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 4,
+            "elapsed_s": 3.4,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:02",
+      "calls_checked": 1821,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.068922028235426,
+          6.999059757887101
+        ]
+      ],
+      "result": {
+        "requested": "큐브로 4단 탑을 만들어 줘",
+        "index": 8167,
+        "plan": [
+          "case:02"
+        ],
+        "steps": 91,
+        "events": [],
+        "scores": {
+          "case:02": {
+            "code": "02",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 4,
+            "elapsed_s": 3.64,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:03",
+      "calls_checked": 1881,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          2.301008877805718,
+          4.162909269738931
+        ]
+      ],
+      "result": {
+        "requested": "밀집된 2단 더미를 나눠 줘",
+        "index": 8167,
+        "plan": [
+          "case:03"
+        ],
+        "steps": 94,
+        "events": [],
+        "scores": {
+          "case:03": {
+            "code": "03",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 8,
+            "elapsed_s": 3.76,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:04",
+      "calls_checked": 1901,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          2.40914053547017,
+          4.6335419773626505
+        ],
+        [
+          2.703423628263078,
+          4.631311732575096
+        ]
+      ],
+      "result": {
+        "requested": "2단 탑 네 쌍을 쌓아 줘",
+        "index": 8167,
+        "plan": [
+          "case:04"
+        ],
+        "steps": 95,
+        "events": [],
+        "scores": {
+          "case:04": {
+            "code": "04",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 8,
+            "elapsed_s": 3.8,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:06",
+      "calls_checked": 7561,
+      "max_active_welds": 0,
+      "jaw_loads_n": [],
+      "result": {
+        "requested": "4×6 퍼즐을 24회 눌러 풀어 줘",
+        "index": 8167,
+        "plan": [
+          "case:06"
+        ],
+        "steps": 378,
+        "events": [],
+        "scores": {
+          "case:06": {
+            "code": "06",
+            "mode": "perturb",
+            "scored": true,
+            "success": true,
+            "reason": "success",
+            "matched": 24,
+            "needed": 24,
+            "elapsed_s": 15.12,
+            "moves": 0,
+            "presses": 11,
+            "check_120s": {},
+            "detached": true,
+            "observations": 2,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": true,
+        "reason": "success",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:07",
+      "calls_checked": 2300,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.427996660565442,
+          7.654532122323063
+        ],
+        [
+          4.689639214433331,
+          8.413918173587481
+        ]
+      ],
+      "result": {
+        "requested": "큐브 10개를 열에 맞춰 옮겨 줘",
+        "index": 8167,
+        "plan": [
+          "case:07"
+        ],
+        "steps": 115,
+        "events": [],
+        "scores": {
+          "case:07": {
+            "code": "07",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 2,
+            "needed": 10,
+            "elapsed_s": 4.6,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:08",
+      "calls_checked": 2440,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.197436361629981,
+          8.043159810062624
+        ]
+      ],
+      "result": {
+        "requested": "외력으로 흐트러진 블록을 다시 배치해 줘",
+        "index": 8167,
+        "plan": [
+          "case:08"
+        ],
+        "steps": 122,
+        "events": [
+          {
+            "type": "face",
+            "time": 0.24000000000000019,
+            "face": 1,
+            "center": [
+              0.4692346176356077,
+              -0.22153219035267832,
+              0.126
+            ]
+          }
+        ],
+        "scores": {
+          "case:08": {
+            "code": "08",
+            "mode": "both",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 4,
+            "needed": 8,
+            "elapsed_s": 4.88,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 3,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:12",
+      "calls_checked": 1840,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.209957961469849,
+          6.401466051351709
+        ],
+        [
+          4.1270967876591484,
+          6.482174652916538
+        ]
+      ],
+      "result": {
+        "requested": "큐브 12개로 웃는 얼굴을 그려 줘",
+        "index": 8167,
+        "plan": [
+          "case:12"
+        ],
+        "steps": 92,
+        "events": [],
+        "scores": {
+          "case:12": {
+            "code": "12",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 12,
+            "elapsed_s": 3.68,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:14",
+      "calls_checked": 2320,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.1092251897362875,
+          8.413330955267948
+        ],
+        [
+          4.329992130698736,
+          6.786028991879564
+        ]
+      ],
+      "result": {
+        "requested": "12개 큐브의 격자 배치를 바꿔 줘",
+        "index": 8167,
+        "plan": [
+          "case:14"
+        ],
+        "steps": 116,
+        "events": [],
+        "scores": {
+          "case:14": {
+            "code": "14",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 8,
+            "needed": 12,
+            "elapsed_s": 4.64,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:15",
+      "calls_checked": 2520,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.026733012730601,
+          8.648408021025153
+        ],
+        [
+          4.081600494898294,
+          6.190987150387937
+        ]
+      ],
+      "result": {
+        "requested": "16개 큐브의 격자 배치를 바꿔 줘",
+        "index": 8167,
+        "plan": [
+          "case:15"
+        ],
+        "steps": 126,
+        "events": [],
+        "scores": {
+          "case:15": {
+            "code": "15",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 12,
+            "needed": 16,
+            "elapsed_s": 5.04,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:16",
+      "calls_checked": 1980,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.247022337628765,
+          7.768706116804175
+        ],
+        [
+          4.7885406365101675,
+          7.448594595977696
+        ]
+      ],
+      "result": {
+        "requested": "블록으로 3단 쌍둥이 탑을 만들어 줘",
+        "index": 8167,
+        "plan": [
+          "case:16"
+        ],
+        "steps": 99,
+        "events": [],
+        "scores": {
+          "case:16": {
+            "code": "16",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 8,
+            "elapsed_s": 3.96,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:17",
+      "calls_checked": 2040,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.436587462675442,
+          6.953917932620126
+        ],
+        [
+          4.770873121946421,
+          8.003823828171551
+        ]
+      ],
+      "result": {
+        "requested": "큐브를 3·2·2·1 계단으로 쌓아 줘",
+        "index": 8167,
+        "plan": [
+          "case:17"
+        ],
+        "steps": 102,
+        "events": [],
+        "scores": {
+          "case:17": {
+            "code": "17",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 8,
+            "elapsed_s": 4.08,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:18",
+      "calls_checked": 1820,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.3673795471933845,
+          7.018276907129975
+        ],
+        [
+          4.552403965405702,
+          7.337238807636288
+        ]
+      ],
+      "result": {
+        "requested": "큐브 8개로 3열 패턴을 만들어 줘",
+        "index": 8167,
+        "plan": [
+          "case:18"
+        ],
+        "steps": 91,
+        "events": [],
+        "scores": {
+          "case:18": {
+            "code": "18",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 8,
+            "elapsed_s": 3.64,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:19",
+      "calls_checked": 1820,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.337648015049549,
+          6.8247358095688515
+        ],
+        [
+          4.740377051698255,
+          7.597308603625553
+        ]
+      ],
+      "result": {
+        "requested": "8개 큐브를 엇갈림 무늬로 배치해 줘",
+        "index": 8167,
+        "plan": [
+          "case:19"
+        ],
+        "steps": 91,
+        "events": [],
+        "scores": {
+          "case:19": {
+            "code": "19",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 8,
+            "elapsed_s": 3.64,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:20",
+      "calls_checked": 2200,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.112433341328853,
+          6.582894823033845
+        ],
+        [
+          4.635827191508055,
+          8.347279776056169
+        ]
+      ],
+      "result": {
+        "requested": "16개 무작위 배치를 정리해 줘",
+        "index": 8167,
+        "plan": [
+          "case:20"
+        ],
+        "steps": 110,
+        "events": [],
+        "scores": {
+          "case:20": {
+            "code": "20",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 16,
+            "elapsed_s": 4.4,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:24",
+      "calls_checked": 2220,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          3.8556857107343157,
+          6.237748724044909
+        ],
+        [
+          4.637352429447086,
+          8.3014216734684
+        ]
+      ],
+      "result": {
+        "requested": "큐브 16개 전 위치를 교환해 줘",
+        "index": 8167,
+        "plan": [
+          "case:24"
+        ],
+        "steps": 111,
+        "events": [],
+        "scores": {
+          "case:24": {
+            "code": "24",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 16,
+            "elapsed_s": 4.44,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:27",
+      "calls_checked": 1700,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.45797708406473,
+          6.432032181619902
+        ],
+        [
+          4.373136919655676,
+          6.543951444537875
+        ]
+      ],
+      "result": {
+        "requested": "큐브로 3층 피라미드를 만들어 줘",
+        "index": 8167,
+        "plan": [
+          "case:27"
+        ],
+        "steps": 85,
+        "events": [],
+        "scores": {
+          "case:27": {
+            "code": "27",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 8,
+            "elapsed_s": 3.4,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:32",
+      "calls_checked": 2220,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.14945261032671,
+          8.174494515623746
+        ],
+        [
+          4.679862955247549,
+          8.388734467846536
+        ]
+      ],
+      "result": {
+        "requested": "큐브 4개의 좌우 간격을 조정해 줘",
+        "index": 8167,
+        "plan": [
+          "case:32"
+        ],
+        "steps": 111,
+        "events": [],
+        "scores": {
+          "case:32": {
+            "code": "32",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 4,
+            "elapsed_s": 4.44,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:33",
+      "calls_checked": 2120,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.343923996290201,
+          6.48730692691063
+        ],
+        [
+          4.745753410817763,
+          8.175230627008377
+        ]
+      ],
+      "result": {
+        "requested": "큐브 4개를 안쪽으로 옮겨 줘",
+        "index": 8167,
+        "plan": [
+          "case:33"
+        ],
+        "steps": 106,
+        "events": [],
+        "scores": {
+          "case:33": {
+            "code": "33",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 4,
+            "elapsed_s": 4.24,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:34",
+      "calls_checked": 1820,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          2.4392150051553636,
+          4.392884812763791
+        ]
+      ],
+      "result": {
+        "requested": "쌓인 큐브 4개를 따로 놓아 줘",
+        "index": 8167,
+        "plan": [
+          "case:34"
+        ],
+        "steps": 91,
+        "events": [],
+        "scores": {
+          "case:34": {
+            "code": "34",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 0,
+            "needed": 4,
+            "elapsed_s": 3.64,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:35",
+      "calls_checked": 2160,
+      "max_active_welds": 0,
+      "jaw_loads_n": [
+        [
+          4.190169067986684,
+          8.053957372454134
+        ]
+      ],
+      "result": {
+        "requested": "8개 큐브로 빈칸 패턴을 만들어 줘",
+        "index": 8167,
+        "plan": [
+          "case:35"
+        ],
+        "steps": 108,
+        "events": [],
+        "scores": {
+          "case:35": {
+            "code": "35",
+            "mode": "perturb",
+            "scored": true,
+            "success": false,
+            "reason": "not_lifted",
+            "matched": 4,
+            "needed": 8,
+            "elapsed_s": 4.32,
+            "moves": 0,
+            "presses": 0,
+            "check_120s": {},
+            "detached": true,
+            "observations": 1,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": false,
+        "reason": "not_lifted",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:36",
+      "calls_checked": 7241,
+      "max_active_welds": 0,
+      "jaw_loads_n": [],
+      "result": {
+        "requested": "4×6 혼합색 퍼즐을 맞춰 줘",
+        "index": 8167,
+        "plan": [
+          "case:36"
+        ],
+        "steps": 362,
+        "events": [],
+        "scores": {
+          "case:36": {
+            "code": "36",
+            "mode": "perturb",
+            "scored": true,
+            "success": true,
+            "reason": "success",
+            "matched": 24,
+            "needed": 24,
+            "elapsed_s": 14.48,
+            "moves": 0,
+            "presses": 8,
+            "check_120s": {},
+            "detached": true,
+            "observations": 2,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": true,
+        "reason": "success",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:37",
+      "calls_checked": 9581,
+      "max_active_welds": 0,
+      "jaw_loads_n": [],
+      "result": {
+        "requested": "4×6 퍼즐의 색을 전체 반전해 줘",
+        "index": 8167,
+        "plan": [
+          "case:37"
+        ],
+        "steps": 479,
+        "events": [],
+        "scores": {
+          "case:37": {
+            "code": "37",
+            "mode": "perturb",
+            "scored": true,
+            "success": true,
+            "reason": "success",
+            "matched": 24,
+            "needed": 24,
+            "elapsed_s": 19.16,
+            "moves": 0,
+            "presses": 15,
+            "check_120s": {},
+            "detached": true,
+            "observations": 2,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": true,
+        "reason": "success",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "case:38",
+      "calls_checked": 6620,
+      "max_active_welds": 0,
+      "jaw_loads_n": [],
+      "result": {
+        "requested": "4×6 퍼즐을 대각선 형태로 맞춰 줘",
+        "index": 8167,
+        "plan": [
+          "case:38"
+        ],
+        "steps": 331,
+        "events": [],
+        "scores": {
+          "case:38": {
+            "code": "38",
+            "mode": "perturb",
+            "scored": true,
+            "success": true,
+            "reason": "success",
+            "matched": 24,
+            "needed": 24,
+            "elapsed_s": 13.24,
+            "moves": 0,
+            "presses": 7,
+            "check_120s": {},
+            "detached": true,
+            "observations": 2,
+            "reference": "rendered"
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": true,
+        "reason": "success",
+        "rig": "A0912_V"
+      }
+    },
+    {
+      "expected": "peg_in_hole",
+      "calls_checked": 108,
+      "max_active_welds": 0,
+      "jaw_loads_n": [],
+      "result": {
+        "requested": "사각 핀을 구멍에 끼워 줘",
+        "index": 8167,
+        "plan": [
+          "peg_in_hole"
+        ],
+        "steps": 107,
+        "events": [
+          {
+            "type": "observe",
+            "time_s": 0.2,
+            "rgb_sha256": "2c60188e26e0f508c67ceaed1855ebd87bc17511e09918634857c4951197a863",
+            "regions": {
+              "peg_in_hole": {
+                "source": [
+                  0.6412473471256281,
+                  -0.12710917175448697,
+                  0.168995756149292
+                ],
+                "goal": [
+                  0.6336145129251072,
+                  0.14523193404821932,
+                  0.16899999999999998
+                ],
+                "offset": [
+                  0.0,
+                  0.0
+                ],
+                "done": false
+              }
+            }
+          },
+          {
+            "type": "execute",
+            "clause": "사각 핀을 구멍에 끼워 줘",
+            "attempt": 1,
+            "executive": {
+              "key": "peg_in_hole",
+              "score": 1.0977246107382663,
+              "gap": 1.0449639038003269,
+              "action": "approach"
+            },
+            "motor": {
+              "key": "peg_in_hole",
+              "motor_score": 1.0,
+              "binding": 0.9999796266955439,
+              "correction_mm": [
+                0.0,
+                0.0
+              ]
+            },
+            "trajectory_sha256": "5176f16e65f5e7786d21c6115c0eb76cb928b4d1fc782a4b4dc8b4d50efe2139"
+          },
+          {
+            "type": "observe",
+            "time_s": 10.9,
+            "rgb_sha256": "15ddcb3198e1b4919e9e87e2fa327a19c6d453b2e304bd33ecdc45ac6ef15948",
+            "regions": {
+              "peg_in_hole": {
+                "source": [
+                  0.633671303776023,
+                  0.14562838883129964,
+                  0.168995756149292
+                ],
+                "goal": [
+                  0.6336145129251072,
+                  0.14523193404821932,
+                  0.16899999999999998
+                ],
+                "offset": [
+                  0.0,
+                  0.0
+                ],
+                "done": true
+              }
+            }
+          },
+          {
+            "type": "verified",
+            "key": "peg_in_hole"
+          }
+        ],
+        "scores": {
+          "peg_in_hole": {
+            "success": true,
+            "reason": "success",
+            "grasp": true,
+            "lift": true,
+            "aligned": true,
+            "seated": true,
+            "stable_steps": 27,
+            "max_lift_mm": 119.96140574124323,
+            "xy_mm": 0.09250701936585298,
+            "z_mm": -0.004372008969674712,
+            "angle_deg": 0.0009549113778898093
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": true,
+        "reason": "success",
+        "rig": "A0912_table",
+        "split": "test"
+      }
+    },
+    {
+      "expected": "pair",
+      "calls_checked": 8982,
+      "max_active_welds": 0,
+      "jaw_loads_n": [],
+      "result": {
+        "requested": "양팔로 두 블록을 동시에 소켓에 끼워 줘",
+        "index": 8167,
+        "plan": [
+          "pair"
+        ],
+        "steps": 449,
+        "events": [
+          {
+            "type": "dual",
+            "rgb_sha256": "0058eac83ffe53280a5f2faa21d3a4fa24e5dc6145f3507d630955a45c6de50a",
+            "action_sha256": "d198bea95d1865fb6a89f3d452da454d4c652f28630d65732cdfa608d68e5f39",
+            "coupler_margin": 0.0005
+          }
+        ],
+        "scores": {
+          "pair": {
+            "seed": 8167,
+            "layout": [
+              [
+                0.45960484607747304,
+                -0.17181381507574445
+              ],
+              [
+                0.44896141229082404,
+                0.1883084159147006
+              ],
+              [
+                0.6920402765143756,
+                -0.15112293886453687
+              ],
+              [
+                0.6755607523888033,
+                0.14472866892484265
+              ]
+            ],
+            "peak_speed_fraction": 0.8483501151204109,
+            "success": true,
+            "reason": "success",
+            "failures": [],
+            "max_xy_mm": 0.38041679595794015,
+            "max_deg": 0.041723689244190704,
+            "min_depth_mm": 18.009836086785675,
+            "min_margin_mm": 1.5941770784627107,
+            "lift_mm": [
+              132.8562288462144,
+              132.86919170422624
+            ],
+            "paired_lift_s": 5.2,
+            "hold_samples": 26
+          }
+        },
+        "model_sha256": "0f48b493c97500cefc1308ae8670da1a9e049772ab3fb9f6892ecd8ce399efca",
+        "success": true,
+        "reason": "success",
+        "rig": "A0912_V"
+      }
+    }
+  ]
+}
