@@ -7,8 +7,13 @@ process.chdir(__dirname)
 const read = p => JSON.parse(fs.readFileSync('../../' + p, 'utf8'))
 const log = p => read('results/autonomy/' + p + '.json')
 const adapt = log('adapt'), suite = log('suite/report'), friction = log('friction')
-const independent = log('independent'), meta = read('runs/autonomy/unified.json')
-const scores = log('dex/report'), demos = meta.demonstrations
+const plates = require('./plates.cjs')
+const samples = read('docs/diagrams/samples/evidence.json')
+const release = read('release/p1.json')
+const independent = log('independent')
+const meta = release.files.find(r => r.path==='runs/autonomy/unified.npz')
+assert.equal(meta.sha256,samples.model)
+const scores = log('dex/report'), demos = samples.demonstrations
 const dex = fs.readFileSync('../../results/autonomy/dex/episodes.jsonl', 'utf8').trim().split('\n').map(x => JSON.parse(x))
 const table = read('results/campaign/lerobot.json'), pair = read('results/campaign/lerobot_pair.json')
 const fast = friction.rows.filter(e => e.success && e.seconds <= 120).length
@@ -62,76 +67,6 @@ function finish(foot,source) {
   text(56,851,foot,23,600,ink,1025)
   text(1544,851,source,20,550,gray,435,'end',true)
   pages.at(-1).svg = svg+'</svg>'
-}
-function architecture() {
-  begin('architecture',1,tr('자율 조립 시스템 구조','Assembly system architecture'),
-    tr('한국어 지시를 해석한 뒤 작업에 맞는 제어기를 선택합니다. 세 경로 모두 AprilTag 없이 MuJoCo에서 실행됩니다.',
-       'A Korean instruction selects one of three controllers. All three run in MuJoCo without AprilTags.'))
-  card(56,201,375,169,ink,tr('입력','INPUT'),tr('한국어 지시','Korean instruction'),
-    [tr('작업 순서 또는 부품 개수','Named steps or a part count'),tr('선택 입력 · 작업대 또는 목표','Optional scene or goal')])
-  card(56,399,375,171,ink,tr('실행 진입점','ENTRY POINT'),'scripts.assemble',
-    [tr('문법 검사와 의도 추정','Parse and check intent'),tr('개수 지시는 관측 후 계획','Plan count goals from vision')],true)
-  card(56,599,375,169,ink,tr('동결된 가중치','FROZEN WEIGHTS'),'unified.npz',
-    [tr('명령 선택과 운동 정책','Intent and motion policies'),tr('JSON으로 해시 대조','Verify against JSON digest')])
-  arrow(243,371,243,394)
-  arrow(243,598,243,575)
-  path('M431 484 H475 M475 285 V684')
-  dot(475,484,6,gray)
-  const rows = [
-    [blue,tr('단팔   /   10 Hz','SINGLE ARM   /   10 Hz'),tr('RGB-D로 부품 선택','RGB-D part selection'),
-     tr('상위 정책이 다음 행동을 제안','The executive proposes an action'),tr('운동 정책이 부품을 독립적으로 선택','The motor policy selects a part'),
-     tr('두 정책의 선택이 일치할 때','WHEN THE POLICIES AGREE'),tr('역기구학과 재관측','IK and visual feedback'),
-     tr('89시점 경로를 관절 명령으로 변환','Convert 89 poses to joint commands'),tr('배치 후 확인하고 남은 순서 재계획','Check placement and replan count goals')],
-    [teal,tr('V자 양팔   /   25 Hz','V-FRAME PAIR   /   25 Hz'),tr('첫 RGB 영상과 관절 상태','Initial RGB and joint state'),
-     tr('두 블록과 소켓 위치를 검출','Locate both blocks and sockets'),tr('팔별 다항 회귀로 동작 추정','Predict actions with per-arm regressors'),
-     tr('동시 삽입','PAIRED INSERTION'),tr('449시점 개루프 제어','449 open-loop steps'),
-     tr('첫 관측으로 두 팔의 동작을 결정','Predict both arms from one view'),tr('삽입 깊이와 해제 후 안정성 검사','Check depth and stability after release')],
-    [purple,tr('큐브와 버튼   /   task','CUBES AND BUTTONS   /   task'),tr('목표와 현재 장면 비교','Goal and current scene'),
-     tr('여러 시점의 RGB-D로 배치 추정','Estimate layout from RGB-D views'),tr('장애물과 지지 관계로 순서 결정','Plan around obstacles and supports'),
-     tr('장면 갱신','SCENE UPDATE'),tr('마찰 파지 또는 누르기','Friction grasp or press'),
-     tr('이송 후 재관측하고 필요하면 다시 파지','Observe after moves and regrasp if needed'),tr('큐브 위치 또는 버튼 상태 확인','Check cube poses or button states')]
-  ]
-  rows.forEach(([c,a,b,d,e,f,g,h,i],j) => {
-    const y=201+j*199
-    arrow(475,y+84,514,y+84)
-    card(519,y,474,169,c,a,b,[d,e])
-    arrow(994,y+84,1046,y+84)
-    card(1051,y,493,169,c,f,g,[h,i])
-  })
-  finish(tr('해석이 불확실하거나 두 정책이 다른 부품을 선택하면 동작을 보류합니다.','Uncertain instructions or conflicting part selections halt execution.'),'scripts/assemble.py')
-}
-function pipeline() {
-  begin('pipeline',2,tr('전문가 시연에서 정책까지','From demonstrations to a policy'),
-    tr('단팔과 양팔의 관측·행동을 에피소드별로 저장하고, 서로 다른 제어 주기를 유지한 채 학습합니다.',
-       'The two robots keep their own observation formats and control rates throughout training.'))
-  const tableRow=[
-    [tr('단팔   /   전문가 시연','SINGLE ARM   /   EXPERT'),tr('6가지 작업 × 8회','6 tasks × 8 trials'),tr('역기구학으로 생성한 48개 시연','48 episodes from scripted IK'),tr('한 시연에 89시점','89 steps per episode')],
-    ['LeRobot v3   /   10 Hz',tr('4,272프레임','4,272 frames'),tr('상단 RGB-D와 관절 상태','Overhead RGB-D and joint state'),tr('7차원 행동과 목표 TCP 기록','7D actions and target TCP poses')],
-    [tr('단팔 정책 학습','SINGLE-ARM FIT'),tr('공통 궤적 기저','Shared trajectory basis'),tr('접근점과 안착점으로 최소제곱 회귀','Least squares from pick and seat anchors'),tr('TCP 위치와 그리퍼 명령 예측','Predict TCP position and grip commands')]]
-  const pairRow=[
-    [tr('V자 양팔   /   전문가 시연','V-FRAME PAIR   /   EXPERT'),tr('동시 삽입 96회','96 paired insertions'),tr('블록 두 개를 각 소켓으로 이동','Move two blocks into matching sockets'),tr('한 시연에 449시점','449 steps per episode')],
-    ['LeRobot v3   /   25 Hz',tr('43,104프레임','43,104 frames'),tr('전방 RGB와 두 팔의 관절 상태','Head RGB and both arms’ joint states'),tr('두 그리퍼를 포함한 14차원 행동','14D actions including both grippers')],
-    [tr('양팔 정책 학습','DUAL-ARM FIT'),tr('팔별 행동복제','Per-arm imitation'),tr('첫 관측에서 물체와 소켓 위치 추출','Extract block and socket locations'),tr('다항 회귀로 두 팔의 명령열 학습','Learn action sequences by regression')]]
-  ;[tableRow,pairRow].forEach((row,r) => {
-    const y=197+201*r
-    row.forEach(([a,b,c,d],i) => {
-      const x=[56,550,1060][i]
-      card(x,y,[438,454,484][i],169,r?teal:blue,a,b,[c,d])
-      if(i) arrow(x-55,y+84,x-5,y+84)
-    })
-  })
-  path('M1544 281 H1571 V681 H1550',gray,true)
-  path('M1544 482 H1571')
-  dot(1571,482,5,gray)
-  card(56,599,438,169,purple,tr('추가 입력','OTHER INPUTS'),tr('한국어 예문과 동작 시간','Korean text and timing'),
-    [tr('지시문 예시와 부품 이름','Prompt examples and part names'),tr('기존 양팔 궤적의 단계별 시간 곡선','Phase timing from a prior dual policy')])
-  arrow(495,683,545,683)
-  card(550,599,454,169,purple,tr('언어와 동작','LANGUAGE AND MOTION'),tr('의도와 대상 분리','Intent and part selection'),
-    [tr('문자 1~4그램과 부품 분류 신경망','Character n-grams and a part classifier'),tr('큐브 이송에 시간 곡선 사용','Reuse timing curves for cube moves')])
-  arrow(1005,683,1055,683)
-  card(1060,599,484,169,ink,tr('학습 후 별도 검증','SEPARATE VALIDATION'),'base.npz  →  unified.npz',
-    [tr('센서 파지 보정 검증 후 새 버전 저장','Validate sensor correction before export'),tr('시연별 해시와 이력을 JSON으로 보관','Record demo hashes and model lineage')],true)
-  finish(tr('task 영상 26개는 평가 과제를 정의하는 데 사용했습니다. 학습 시연 144개와 구분합니다.','The 26 task clips define evaluation cases. The 144 training episodes come from simulation.'),'assembly/unified_train.py')
 }
 function adaptation() {
   begin('adaptation',3,tr('비대칭 센서의 삽입 오차 보정','Correcting an off-centre sensor grasp'),
@@ -229,17 +164,25 @@ function mermaid(index) {
     cases --> plan["${tr("마찰 파지 또는 누르기","Friction grasp or press")}"]
     ik --> score["${tr("물리 결과 판정","Physical scoring")}"]
     bc --> score
-    plan --> score`,
+    plan --> score
+    ik -.-> table
+    plan -.-> cases`,
     `flowchart TD
-    single["${tr("단팔 시연 48개","48 single-arm demos")}"] --> table["LeRobot v3 · 4,272 × 7D"]
-    dual["${tr("양팔 시연 96개","96 dual-arm demos")}"] --> pair["LeRobot v3 · 43,104 × 14D"]
+    single["L0 · ${tr("단팔 시연 48개","48 single-arm demos")}"] --> t1["L1 · 10 Hz"]
+    dual["L0 · ${tr("양팔 시연 96개","96 dual-arm demos")}"] --> p1["L1 · 25 Hz"]
+    t1 --> t2["L2 · ${tr("깊이와 관절 한계","Depth and joint limits")}"]
+    p1 --> p2["L2 · ${tr("시드와 첫 영상 중복 검사","Check for duplicate seeds and frames")}"]
+    t2 --> table["L3 · LeRobot v3 · 4,272 × 7D"]
+    p2 --> pair["L3 · LeRobot v3 · 43,104 × 14D"]
     table --> basis["${tr("공통 궤적 기저","Trajectory basis")}"]
     pair --> poly["${tr("팔별 다항 회귀","Per-arm regressors")}"]
     basis --> base["base.npz"]
     poly --> base
     language["${tr("한국어 학습 예문과 동작 시간 곡선","Korean prompt corpus and timing curves")}"] --> base
-    base --> sensor["${tr("센서 보정과 검증","Sensor correction and validation")}"]
-    sensor --> unified["unified.npz + JSON"]`,
+    base --> sensor["L4 · ${tr("센서 보정과 검증","Sensor correction and validation")}"]
+    sensor --> unified["unified.npz + JSON"]
+    unified --> test["${tr("가중치를 고정하고 과제 평가","Run tasks with frozen weights")}"]
+    cases["${tr("참조 영상 26개에서 목표 수동 정의","Goals transcribed from 26 clips")}"] --> test`,
     `flowchart TD
     base["base.npz"] --> explore["${tr("보정 계수 6개 × 훈련 배치 4개","6 gains × 4 training layouts")}"]
     explore --> select{"${tr("유일한 만점 후보","One perfect candidate")}"}
@@ -263,34 +206,58 @@ function mermaid(index) {
 
 async function render(browser,locale) {
   lang=locale
-  pages=[]
-  architecture()
-  pipeline()
+  const evidence={lang,samples,table,pair,suite,friction,adapt,fast}
+  pages=plates(evidence)
   adaptation()
   evaluation()
+  const sheets = pages.concat(plates(evidence,true))
+  const paperSizes = pages.map(p=>'@page '+p.name+'{size:'+(p.width||W)+'px '+(p.height||H)+'px;margin:0}').join('')
   fs.mkdirSync(lang,{recursive:true})
   const tab=await browser.newPage()
   await tab.setViewport({width:W,height:H})
   await tab.setContent('<!doctype html><html lang="'+lang+'"><head><title>p1 · '+tr('조립 시스템 도해','Assembly diagrams')+
-    '</title><style>@page{size:1600px 900px;margin:0}body{margin:0}section{break-after:page}section:last-child{break-after:auto}svg{display:block}</style></head><body>'+
-    pages.map(p=>'<section>'+p.svg.replaceAll('id="tip"','id="'+p.name+'"').replaceAll('url(#tip)','url(#'+p.name+')')+'</section>').join('')+'</body></html>')
+    '</title><style>'+paperSizes+'body{margin:0}section{width:max-content}svg{display:block}@media print{.mobile{display:none}}</style></head><body>'+
+    sheets.map((p,i)=>'<section '+(i<pages.length?'style="page:'+p.name+'"':'class="mobile"')+'>'+p.svg.replaceAll('id="tip"','id="'+p.name+'"').replaceAll('url(#tip)','url(#'+p.name+')')+'</section>').join('')+'</body></html>')
   const layout=await tab.evaluate(async()=>{
     await document.fonts.ready
     const small=[]
+    for (const img of document.querySelectorAll('svg image')) {
+      const source = new Image()
+      source.src = img.getAttribute('href')
+      await source.decode()
+    }
     for(const el of document.querySelectorAll('text[data-limit]')){
       const size = +el.getAttribute('font-size')
       const adjusted = Math.min(size,Math.floor(size*el.dataset.limit/el.getComputedTextLength()))
-      if(adjusted < 18) small.push([el.textContent,adjusted])
+      if(adjusted < (el.closest('svg').hasAttribute('data-plate') ? 20 : 18)) small.push([el.textContent,adjusted])
       el.setAttribute('font-size',adjusted)
       if(el.getComputedTextLength()>Number(el.dataset.limit)+1) throw new Error(el.textContent)
+    }
+    for(const svg of document.querySelectorAll('svg[data-plate]')) {
+      const outer=svg.getBoundingClientRect()
+      const seen=[]
+      for(const el of svg.querySelectorAll('text, image')) {
+        const r=el.getBoundingClientRect()
+        if(r.x<outer.x || r.y<outer.y || r.right>outer.right || r.bottom>outer.bottom) {
+          throw Error('Outside figure: '+el.textContent)
+        }
+        for(const item of seen) {
+          const u=item.bounds
+          if(Math.min(u.right,r.right)-Math.max(u.x,r.x)>2 &&
+             Math.min(u.bottom,r.bottom)-Math.max(u.y,r.y)>4)
+            throw Error('Overlap: '+el.textContent+' / '+item.label)
+        }
+        seen.push({bounds:r,label:el.textContent||'frame'})
+      }
     }
     return small
   })
   assert.deepEqual(layout,[])
   const sections=await tab.$$('section')
-  for(let i=0;i<pages.length;i++){
-    const file=lang+'/'+pages[i].name
+  for(let i=0;i<sheets.length;i++){
+    const file=lang+'/'+sheets[i].name
     await sections[i].screenshot({path:file+'.png'})
+    if(i>=pages.length) continue
     const output = await sections[i].evaluate(el=>el.firstChild.outerHTML)
     fs.writeFileSync(file+'.svg',output+'\n')
   }
@@ -304,19 +271,47 @@ async function render(browser,locale) {
     ['assembly/unified_train.py','runs/autonomy/unified.json','results/campaign/lerobot.json','results/campaign/lerobot_pair.json'],
     ['assembly/adapt.py','results/autonomy/adapt.json','results/autonomy/suite/report.json'],
     ['results/autonomy/independent.json','results/autonomy/friction.json','results/autonomy/dex/report.json','Benchmark/autodex/README.md']]
+  const captions = [
+    tr('상위 정책은 연속된 1~4개 문자를 특징으로 사용해 의도를 추정합니다. 단팔의 부품 분류기는 은닉 유닛 64개로 7종을 구분하고 깊이 관측과 대조합니다. 두 정책의 선택이 다르면 동작을 보류합니다. 부품 수만 지정한 경우 [목표 계획기](../../scripts/goal_assembly.py)가 매번 남은 순서를 다시 정합니다.',
+       'The executive uses character n-grams of lengths 1 through 4 to estimate intent. A separate single-arm classifier with 64 hidden units distinguishes seven part types and checks them against depth observations. The arm stops on disagreement. The [goal planner](../../scripts/goal_assembly.py) replans after each placement for count-only goals.'),
+    tr('맨 위의 영상은 단팔 패널 장착 시연 24번과 양팔 동시 삽입 시연 0번의 RGB 관측입니다. 점은 왼쪽부터 각 영상에 해당하는 시점입니다. J1은 첫 번째 관절의 실제 각도이며, 양팔은 1번 팔을 표시했습니다. 두 그래프의 축 범위가 다릅니다.',
+       'The RGB frames come from single-arm solar panel episode 24 and paired insertion episode 0. Dots mark these frames in order. J1 is the measured first joint angle, using arm 1 for the pair. The two plots use different scales.')]
   for(let i=0;i<pages.length;i++) {
     const p=pages[i], base=lang+'/'+p.name
-    md.push('## '+(i+1)+'. '+p.title,p.desc,'!['+p.title+']('+base+'.png)',
-      '[SVG]('+base+'.svg) · '+refs[i].map(file=>'[`'+file+'`]('+(file.startsWith('runs/')?'https://huggingface.co/sel0000/p1/blob/main/':'../../')+file+')').join(' · '),
+    const figure=i<2?'<a href="'+base+'.png"><picture><source media="(max-width: 740px)" srcset="'+base+'-mobile.png"><img width="100%" src="'+base+'.png" alt="'+p.title+'"></picture></a>':'!['+p.title+']('+base+'.png)'
+    md.push('## '+(i+1)+'. '+p.title,p.desc,figure)
+    if(i<2) md.push(captions[i])
+    const hub='https://huggingface.co/'+release.repo_id+'/blob/'+release.revisions.model+'/'
+    md.push('[SVG]('+base+'.svg) · '+refs[i].map(file=>'[`'+file+'`]('+(file.startsWith('runs/')?hub:'../../')+file+')').join(' · '),
       '<details><summary>'+tr('수정 가능한 Mermaid 흐름도','Editable Mermaid flowchart')+'</summary>',
       '```mermaid\n'+mermaid(i)+'\n```','</details>')
   }
-  md.push('## '+tr('그림 다시 만들기','Rebuilding the figures'),
-    tr('모델 파일을 복원한 뒤 이 디렉터리에서 아래 명령을 실행합니다. Chromium과 Noto Sans KR 글꼴이 필요합니다.',
-       'Restore the model first. Run these commands in this directory with Chromium and the Noto Sans KR font installed.'),
+  md.push('## '+tr('SPHEREx 설계 참고자료','SPHEREx design references'),
+    tr('세 논문의 도식에서 입력과 출력, 병렬 처리, 보정과 검증의 배치를 참고했습니다. 아래의 [L0–L4 정의](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙)는 p1의 로봇 데이터에 맞춘 것입니다.',
+       'Three SPHEREx figures informed the layout of inputs, outputs, parallel paths and calibration. The [L0–L4 definitions](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙) below are specific to p1 robot data.'),
+    ['- [The SPHEREx Sky Simulator · Fig. 1](https://arxiv.org/abs/2505.24856v1) — '+tr('관측 입력, 시뮬레이터 모듈, 산출물을 분리했습니다.','Separate inputs, simulation modules and outputs.'),
+     '- [The SPHEREx Satellite Mission · Fig. 14](https://arxiv.org/abs/2511.02985v2) — '+tr('처리 단계마다 남는 자료를 표시했습니다.','Identify the products retained at each processing level.'),
+     '- [The SPHEREx Image and Spectrophotometry Processing Pipeline · Fig. 1](https://arxiv.org/abs/2511.15823v2) — '+tr('병렬 입력과 보정 경로를 구분했습니다.','Distinguish parallel data sources and calibration paths.')].join('\n'),
+    tr(['| 단계 | p1 산출물 | 확인 기준 |','|---|---|---|',
+       '| L0 | 단팔 RGB-D와 양팔 RGB, 관절 상태, 행동 | 시연별 출처와 원본 보존 |',
+       '| L1 | 10 Hz 단팔과 25 Hz 양팔 에피소드 | 시각, 프레임 순서, 에피소드 경계 |',
+       '| L2 | 학습에 사용할 수 있는 관측과 행동 | 단팔 깊이와 관절 한계, 양팔 시드와 첫 영상의 중복, 배열 차원과 해시 |',
+       '| L3 | 학습용 LeRobot v3 두 세트와 `base.npz` | 에피소드 단위로 학습 분할과 프레임 수 확인 |',
+       '| L4 | 보정 검증 기록, `unified.npz`, 시행별 시험표 | 검증 배치에서 개선 후 가중치 고정, 별도 시험과 실패 원인 기록 |'],
+      ['| Level | p1 output | Check |','|---|---|---|',
+       '| L0 | Single-arm RGB-D, paired RGB, joint states and actions | Preserve each original and its source |',
+       '| L1 | Episodes at 10 Hz and 25 Hz | Timestamps, frame order and episode boundaries |',
+       '| L2 | Observations and actions ready for fitting | Depth and joint limits for the single arm, duplicate seeds and first frames for the pair, array shapes and hashes |',
+       '| L3 | Two LeRobot v3 training sets and `base.npz` | Training split and frame counts by episode |',
+       '| L4 | Calibration trials, `unified.npz` and test records | Require improvement on validation, freeze weights and log separate tests and failures |']).join('\n'),
+    tr('학습 시연은 MuJoCo에서 생성했습니다. `task/` 참조 영상은 [과제 정의](../../assembly/transfer_cases.py)에 사용했습니다. 실행기는 미리 정의한 과제 이름과 목표 관계를 사용합니다. 동작 학습에는 참조 영상을 쓰지 않았습니다.',
+       'MuJoCo generated the training demonstrations. We transcribed the `task/` reference clips into [task definitions](../../assembly/transfer_cases.py). The runtime uses known task names and goal relations. The clips did not train the motion policies.'),
+    '## '+tr('그림 다시 만들기','Rebuilding the figures'),
+    tr('저장소에 포함된 [관측 기록](samples/evidence.json), 검증 로그와 프레임으로 그림을 다시 그릴 수 있습니다. [plates.cjs](plates.cjs)가 처음 두 그림을 구성하고 [render.cjs](render.cjs)가 PNG, SVG, PDF와 Mermaid 문서를 만듭니다. Node.js, Chromium, Ubuntu Sans와 Noto Sans KR을 설치한 뒤 이 디렉터리에서 실행하세요.',
+       'Rebuild from the included [observations](samples/evidence.json), frames and trial logs. [plates.cjs](plates.cjs) lays out the first two figures. [render.cjs](render.cjs) exports PNG, SVG, PDF and Mermaid. Run from this directory with Node.js, Chromium, Ubuntu Sans and Noto Sans KR.'),
     '```bash\nnpm ci\nCHROME_BIN="$(command -v chromium)" node render.cjs\n```',
-    tr('원본은 [render.cjs](render.cjs)에 있습니다. 정적 그림은 GitHub에서 바로 열 수 있습니다. Mermaid 11.12.2의 밝은 테마와 어두운 테마에서 흐름도를 검사합니다.',
-       '[render.cjs](render.cjs) contains the figure source. The static figures work without Mermaid. The script checks the flowcharts in Mermaid 11.12.2 with light and dark themes.'))
+    tr('관측값까지 새로 추출하려면 모델과 시연을 복원하고 저장소 루트에서 [학습 환경](../../README.md#학습-재현)으로 `python -m scripts.diagram_samples`를 실행한 뒤 다시 렌더링하세요. [추출 코드](../../scripts/diagram_samples.py)는 두 시연의 해시와 두 시뮬레이션의 성공 여부를 검사합니다. 과제 27과 38의 종료 장면은 [과제 갤러리](../tasks/ko.md)에서 가져옵니다.',
+       'To refresh the observations, restore the model and demos and run `python -m scripts.diagram_samples` from the repository root in the [training environment](../../README.en.md#reproduce-training), then render again. The [collector](../../scripts/diagram_samples.py) checks two expert episode hashes and two successful simulation runs. Final frames for tasks 27 and 38 come from the [task gallery](../tasks/en.md).'))
   fs.writeFileSync(lang+'.md',md.join('\n\n')+'\n')
   for(const theme of ['default','dark']){
     const test=await browser.newPage()
@@ -332,7 +327,7 @@ async function render(browser,locale) {
     },theme,pages.map((_,i)=>mermaid(i)))
     await test.close()
   }
-  console.log(lang,'4 diagrams, PDF, SVG and Mermaid verified')
+  console.log(lang,'4 figures, 2 mobile layouts, PDF, SVG and Mermaid verified')
 }
 async function main() {
   const browser=await puppeteer.launch({executablePath:process.env.CHROME_BIN,headless:true,

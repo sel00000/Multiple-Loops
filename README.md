@@ -11,13 +11,51 @@
 
 <a href="results/autonomy/A0912-autonomous.mp4"><img src="docs/overview.webp" width="100%" alt="p1의 위성 부품 연속 조립과 V자 양팔 동시 삽입"></a>
 
-[39초 시연 영상](results/autonomy/A0912-autonomous.mp4) · [시스템 도해](docs/diagrams/ko.md) · [전체 과제 갤러리](docs/tasks/ko.md)
+[39초 시연 영상](results/autonomy/A0912-autonomous.mp4) · [모델 아키텍처](#모델-아키텍처) · [데이터 파이프라인](#데이터-파이프라인) · [PDF](docs/diagrams/p1-ko.pdf) · [전체 과제 갤러리](docs/tasks/ko.md)
 
 </div>
 
 **p1**은 한국어 지시를 받아 두산 A0912와 Robotiq 2F-85로 조립 작업을 수행하는 모델입니다. 고정 테이블에서는 부품을 찾아 위성 본체, 태양광 패널, 커넥터를 순서대로 장착합니다. V자 양팔은 블록 두 개를 동시에 삽입하거나 큐브와 버튼 과제를 수행합니다.
 
 **MuJoCo 4.1.0 시뮬레이션**에서 통합 가중치 한 벌로 실행합니다. 기본 경로에는 Astra, 외부 API, AprilTag, 원격 조작이 필요 없습니다. 이 페이지의 애니메이션은 실제 시뮬레이션을 빠르게 재생한 장면입니다.
+
+## 모델 아키텍처
+
+`p1`은 한국어 지시를 해석하고 **단팔 조립, 양팔 동시 삽입, 큐브·버튼 조작** 중 한 경로를 선택합니다. 점선은 로봇이 동작한 뒤 카메라로 결과를 다시 확인하는 경로입니다.
+
+<p align="center"><a href="docs/diagrams/ko/architecture.png">
+  <picture>
+    <source media="(max-width: 740px)" srcset="docs/diagrams/ko/architecture-mobile.png">
+    <img width="100%" src="docs/diagrams/ko/architecture.png" alt="한국어 지시와 고정 가중치로 단팔 조립, 양팔 동시 삽입, 큐브·버튼 제어 중 하나를 선택하는 구조">
+  </picture>
+</a></p>
+
+**A · 단팔 조립**　상위 정책은 다음 행동을 고르고, 별도의 신경망은 한국어와 RGB-D 관측으로 부품을 고릅니다. 두 정책이 같은 부품을 가리키면 역기구학을 이용해 학습한 경로를 관절 명령으로 바꿉니다. 개수만 지정하면 부품을 놓을 때마다 남은 순서를 다시 계획합니다.
+
+**B · 양팔 동시 삽입**　첫 RGB 영상에서 두 블록과 소켓을 찾습니다. 초기 관절 상태와 검출 위치를 바탕으로 팔마다 449단계의 동작을 한 번에 예측하고, 실행 후 두 블록의 안착을 검사합니다.
+
+**C · 큐브와 버튼**　관측한 장면과 목표를 비교해 이송하거나 누를 순서를 정합니다. 큐브는 그리퍼와의 마찰로 집습니다.
+
+기본 모델은 학습한 정책과 기하 계획을 결합합니다. 대형 VLA 여러 개를 연결하는 방식은 구현하지 않았습니다. OpenDM, PocketDP3, ACT, UMI는 [별도 실험](CAMPAIGN.md)에서 다룹니다.
+
+[벡터 원본](docs/diagrams/ko/architecture.svg) · [세로형](docs/diagrams/ko/architecture-mobile.png) · [실행 코드](scripts/assemble.py) · [제어 경로 상세](docs/diagrams/ko.md#1-모델-아키텍처)
+
+## 데이터 파이프라인
+
+**전문가 시연 144개, 총 47,376프레임**을 LeRobot v3에 기록했습니다. 그림의 점은 각 장면을 촬영한 시점이고, 선은 해당 시연에서 측정한 첫 번째 관절의 각도입니다.
+
+<p align="center"><a href="docs/diagrams/ko/pipeline.png">
+  <picture>
+    <source media="(max-width: 740px)" srcset="docs/diagrams/ko/pipeline-mobile.png">
+    <img width="100%" src="docs/diagrams/ko/pipeline.png" alt="단팔과 양팔의 카메라·관절 관측을 정렬하고 검사해 LeRobot v3로 학습한 뒤 센서 보정을 검증하고 독립 평가하는 과정">
+  </picture>
+</a></p>
+
+단팔은 6가지 작업을 8회씩, 양팔은 동시 삽입을 96회 시연했습니다. 한국어 예문으로 의도와 부품을 구분하는 두 모델을 학습합니다. 비대칭 센서의 파지 오차를 보정한 뒤 별도 검증을 통과한 가중치를 `unified.npz`로 저장합니다.
+
+`task/` 영상 26개는 평가할 목표를 정하는 데 사용했습니다. 학습 시연 144개에는 포함되지 않습니다. [SPHEREx를 참고한 L0–L4 설계](docs/diagrams/ko.md#spherex-설계-참고자료)에서 단계별 산출물과 검증 기준을 확인할 수 있습니다.
+
+[벡터 원본](docs/diagrams/ko/pipeline.svg) · [세로형](docs/diagrams/ko/pipeline-mobile.png) · [관측 기록](docs/diagrams/samples/evidence.json) · [센서 보정](docs/diagrams/ko/adaptation.png) · [학습 재현](#학습-재현)
 
 ## p1이 수행한 task 과제
 
@@ -89,14 +127,6 @@
 
 > **평가 범위**　DexBench의 동결된 배치 조건을 A0912의 사각 핀과 커넥터 삽입에 적용했습니다. 로봇·물체·판정 기준이 달라 공식 DexBench 점수로 사용할 수 없습니다. [변환 명세](Benchmark/autodex/README.md) · [평가 도해](docs/diagrams/ko/evaluation.png)
 
-## 모델 아키텍처
-
-![한국어 지시가 세 제어기로 분기하는 구조](docs/diagrams/ko/architecture.png)
-
-단팔은 상위 정책이 다음 행동을 고르고, 하위 정책이 한국어와 RGB-D를 바탕으로 부품을 고릅니다. 두 정책이 일치하면 학습한 궤적과 역기구학으로 움직입니다. 부품 개수만 지시하면 관측 결과와 조립 순서를 바탕으로 매 단계 다시 계획합니다.
-
-양팔 동시 삽입은 첫 RGB 영상과 관절 상태에서 449시점 동작을 예측합니다. 큐브와 버튼은 기하 계획과 사전 정의한 과제 관계를 사용합니다. 큐브 파지에 물체를 손에 묶는 제약을 쓰지 않습니다. **기본 실행은 여러 대형 VLA를 합친 신경망이 아닙니다.** OpenDM 의도 승인과 PocketDP3, ACT, UMI는 별도 실험입니다.
-
 ## 모델 가중치와 데이터셋
 
 GitHub에는 코드와 검증 기록을, Hugging Face에는 학습 가중치와 데이터를 저장합니다. [파일 목록과 SHA-256](release/p1.json)에 두 저장소의 버전을 고정했습니다.
@@ -145,11 +175,7 @@ uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/
 bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 ```
 
-## 학습과 데이터 파이프라인
-
-![전문가 시연과 문장 예시에서 통합 정책을 만드는 과정](docs/diagrams/ko/pipeline.png)
-
-LeRobot v3에 **144개 에피소드, 47,376프레임**을 기록했습니다. 단팔은 6종 × 8회, 양팔은 동시 삽입 96회입니다. 한국어 예문으로 의도 회귀와 부품 분류기를 따로 학습합니다. 센서는 알려진 형상에서 보정 계수 하나를 선택하며 별도 검증에 통과한 경우에만 새 모델로 저장합니다. [보정 절차](docs/diagrams/ko/adaptation.png)
+## 학습 재현
 
 전체 복원 후 별도 학습 환경에서 아래 명령을 실행합니다. 학습 결과는 새 경로에 저장합니다.
 

@@ -11,13 +11,51 @@
 
 <a href="results/autonomy/A0912-autonomous.mp4"><img src="docs/overview.webp" width="100%" alt="p1 assembles satellite parts and inserts two blocks with a pair of arms"></a>
 
-[39-second video](results/autonomy/A0912-autonomous.mp4) · [System diagrams](docs/diagrams/en.md) · [All task replays](docs/tasks/en.md)
+[39-second video](results/autonomy/A0912-autonomous.mp4) · [Model architecture](#model-architecture) · [Data pipeline](#data-pipeline) · [PDF](docs/diagrams/p1-en.pdf) · [All task replays](docs/tasks/en.md)
 
 </div>
 
 **p1** is a Korean-instruction assembly model for the Doosan A0912 and Robotiq 2F-85. A table-mounted arm places a satellite body, solar panel and connector in sequence. A V-frame pair inserts two blocks simultaneously and handles cube and button tasks.
 
 **MuJoCo 4.1.0 simulation** uses a single set of runtime weights. The default controller runs without Astra, external APIs, AprilTags or teleoperation. The animations on this page show accelerated simulation runs.
+
+## Model architecture
+
+A Korean instruction selects **single-arm assembly, paired insertion, or cube and button handling**. Dashed lines mark paths that use a new camera observation after motion.
+
+<p align="center"><a href="docs/diagrams/en/architecture.png">
+  <picture>
+    <source media="(max-width: 740px)" srcset="docs/diagrams/en/architecture-mobile.png">
+    <img width="100%" src="docs/diagrams/en/architecture.png" alt="Korean instructions and frozen weights select single-arm assembly, paired insertion, or cube and button control">
+  </picture>
+</a></p>
+
+**A · Single-arm assembly**　The executive proposes an action. A separate neural network matches Korean text to a part in the RGB-D observation. When both policies select the same part, inverse kinematics converts a learned trajectory to joint commands. For count-only goals, p1 replans after each placement.
+
+**B · Paired insertion**　Each arm uses the initial RGB view and joint state to predict 449 commands in one pass. The controller checks both blocks after release.
+
+**C · Cubes and buttons**　A geometric planner compares the current scene with a target pattern to order moves or presses. The gripper holds cubes by friction.
+
+The default model combines compact learned policies with geometric planning. It does not stack multiple large VLAs. OpenDM, PocketDP3, ACT and UMI belong to [separate experiments](CAMPAIGN.md).
+
+[Vector figure](docs/diagrams/en/architecture.svg) · [Portrait view](docs/diagrams/en/architecture-mobile.png) · [Runtime](scripts/assemble.py) · [Controller details](docs/diagrams/en.md#1-model-architecture)
+
+## Data pipeline
+
+The LeRobot v3 training sets contain **144 demonstrations and 47,376 frames**. The curves show measured joint 1 angles. Each dot marks a frame in the camera sequence above it.
+
+<p align="center"><a href="docs/diagrams/en/pipeline.png">
+  <picture>
+    <source media="(max-width: 740px)" srcset="docs/diagrams/en/pipeline-mobile.png">
+    <img width="100%" src="docs/diagrams/en/pipeline.png" alt="Two expert recordings and joint traces pass through alignment, quality checks, LeRobot training, sensor calibration and separate testing">
+  </picture>
+</a></p>
+
+The single arm contributes eight trials for each of six skills. The two arms contribute 96 paired insertions. Korean examples train separate intent and part classifiers. The system saves `unified.npz` after validating a grasp correction for an asymmetric sensor on separate layouts.
+
+The 26 reference videos in `task/` define evaluation goals and are excluded from the 144 training episodes. [The SPHEREx design notes](docs/diagrams/en.md#spherex-design-references) explain the outputs and checks at levels L0–L4.
+
+[Vector figure](docs/diagrams/en/pipeline.svg) · [Portrait view](docs/diagrams/en/pipeline-mobile.png) · [Observation data](docs/diagrams/samples/evidence.json) · [Sensor correction](docs/diagrams/en/adaptation.png) · [Reproduce training](#reproduce-training)
 
 ## p1 on the task collection
 
@@ -89,14 +127,6 @@ Some tasks appear in multiple experiments. Results are reported separately.
 
 > **Scope**　The spatial study transfers frozen DexBench layouts to square-peg and connector insertion on A0912. Different robots, objects and success criteria preclude reporting an official DexBench score. [Protocol](Benchmark/autodex/README.md) · [Evaluation diagram](docs/diagrams/en/evaluation.png)
 
-## Model architecture
-
-![Korean instructions dispatch to three controllers](docs/diagrams/en/architecture.png)
-
-For single-arm tasks, the executive chooses the next action while a second policy maps Korean text and RGB-D regions to a part. Agreement enables a learned trajectory and inverse kinematics. For count-only goals, p1 observes the workcell and replans after each placement.
-
-Paired insertion predicts 449 commands per arm from the initial RGB view and joint state. Cube and button tasks use geometric planning and predefined relations. Cube grasps rely on friction. The default runtime combines compact learned policies and rules. OpenDM intent checks, PocketDP3, ACT and UMI belong to separate experiments.
-
 ## Model checkpoints and datasets
 
 GitHub hosts code and evidence. Hugging Face hosts the weights and data. The [manifest](release/p1.json) pins both revisions and the SHA-256 of each file.
@@ -145,11 +175,7 @@ uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/
 bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 ```
 
-## Training and data pipeline
-
-![From demonstrations and Korean prompts to a unified policy](docs/diagrams/en/pipeline.png)
-
-The LeRobot v3 data contain **144 episodes and 47,376 frames**. Six single-arm skills have eight demonstrations each. Paired insertion has 96 demonstrations. Korean examples train separate intent and part classifiers. On a known asymmetric sensor, p1 selects one correction gain and saves a new version only after validation. [Adaptation procedure](docs/diagrams/en/adaptation.png)
+## Reproduce training
 
 After a full restore, use a separate training environment and write new checkpoints to a fresh directory.
 
