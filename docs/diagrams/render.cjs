@@ -54,9 +54,9 @@ function begin(name,idx,title,desc) {
   svg='<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name desc" lang="'+lang+'" width="1600" height="900" viewBox="0 0 1600 900" font-family="Ubuntu Sans,Noto Sans KR,Arial,sans-serif"><title id="name">'+esc(title)+'</title><desc id="desc">'+esc(desc)+'</desc>'+
     '<defs><marker id="tip" orient="auto" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="'+gray+'" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>'
   box(0,0,W,H,'white','none',0)
-  box(56,37,74,50,ink,'none',11)
-  text(93,72,'p1',33,800,'white',65,'middle')
-  text(153,74,title,44,750,ink,1090)
+  box(56,37,234,50,ink,'none',11)
+  text(173,72,'Multiple Loops',29,760,'#79F0CE',206,'middle')
+  text(315,74,title,44,750,ink,935)
   text(1544,72,'A0912   /   0'+idx+'  —  04',23,650,blue,275,'end',true)
   text(57,134,desc,26,500,muted,1482)
   path('M56 167 H1544',light,false,2)
@@ -215,7 +215,7 @@ async function render(browser,locale) {
   fs.mkdirSync(lang,{recursive:true})
   const tab=await browser.newPage()
   await tab.setViewport({width:W,height:H})
-  await tab.setContent('<!doctype html><html lang="'+lang+'"><head><title>p1 · '+tr('조립 시스템 도해','Assembly diagrams')+
+  await tab.setContent('<!doctype html><html lang="'+lang+'"><head><title>Multiple Loops · '+tr('조립 시스템 도해','Assembly diagrams')+
     '</title><style>'+paperSizes+'body{margin:0}section{width:max-content}svg{display:block}@media print{.mobile{display:none}}</style></head><body>'+
     sheets.map((p,i)=>'<section '+(i<pages.length?'style="page:'+p.name+'"':'class="mobile"')+'>'+p.svg.replaceAll('id="tip"','id="'+p.name+'"').replaceAll('url(#tip)','url(#'+p.name+')')+'</section>').join('')+'</body></html>')
   const layout=await tab.evaluate(async()=>{
@@ -263,7 +263,7 @@ async function render(browser,locale) {
   }
   await tab.pdf({path:'p1-'+lang+'.pdf',preferCSSPageSize:true,printBackground:true})
   await tab.close()
-  const md = ['# p1 · '+tr('시스템 도해','System diagrams'),
+  const md = ['# Multiple Loops · '+tr('시스템 도해','System diagrams'),
     tr('[English](en.md) · [발표용 PDF](p1-ko.pdf) · [처음으로](../../README.md)',
        '[한국어](ko.md) · [Presentation PDF](p1-en.pdf) · [Home](../../README.en.md)')]
   const refs = [
@@ -287,18 +287,18 @@ async function render(browser,locale) {
       '```mermaid\n'+mermaid(i)+'\n```','</details>')
   }
   md.push('## '+tr('SPHEREx 설계 참고자료','SPHEREx design references'),
-    tr('세 논문의 도식에서 입력과 출력, 병렬 처리, 보정과 검증의 배치를 참고했습니다. 아래의 [L0–L4 정의](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙)는 p1의 로봇 데이터에 맞춘 것입니다.',
-       'Three SPHEREx figures informed the layout of inputs, outputs, parallel paths and calibration. The [L0–L4 definitions](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙) below are specific to p1 robot data.'),
+    tr('세 논문의 도식에서 입력과 출력, 병렬 처리, 보정과 검증의 배치를 참고했습니다. 아래의 [L0–L4 정의](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙)는 이 프로젝트의 로봇 데이터에 맞춘 것입니다.',
+       'Three SPHEREx figures informed the layout of inputs, outputs, parallel paths and calibration. The [L0–L4 definitions](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙) below are specific to these robot demonstrations.'),
     ['- [The SPHEREx Sky Simulator · Fig. 1](https://arxiv.org/abs/2505.24856v1) — '+tr('관측 입력, 시뮬레이터 모듈, 산출물을 분리했습니다.','Separate inputs, simulation modules and outputs.'),
      '- [The SPHEREx Satellite Mission · Fig. 14](https://arxiv.org/abs/2511.02985v2) — '+tr('처리 단계마다 남는 자료를 표시했습니다.','Identify the products retained at each processing level.'),
      '- [The SPHEREx Image and Spectrophotometry Processing Pipeline · Fig. 1](https://arxiv.org/abs/2511.15823v2) — '+tr('병렬 입력과 보정 경로를 구분했습니다.','Distinguish parallel data sources and calibration paths.')].join('\n'),
-    tr(['| 단계 | p1 산출물 | 확인 기준 |','|---|---|---|',
+    tr(['| 단계 | 산출물 | 확인 기준 |','|---|---|---|',
        '| L0 | 단팔 RGB-D와 양팔 RGB, 관절 상태, 행동 | 시연별 출처와 원본 보존 |',
        '| L1 | 10 Hz 단팔과 25 Hz 양팔 에피소드 | 시각, 프레임 순서, 에피소드 경계 |',
        '| L2 | 학습에 사용할 수 있는 관측과 행동 | 단팔 깊이와 관절 한계, 양팔 시드와 첫 영상의 중복, 배열 차원과 해시 |',
        '| L3 | 학습용 LeRobot v3 두 세트와 `base.npz` | 에피소드 단위로 학습 분할과 프레임 수 확인 |',
        '| L4 | 보정 검증 기록, `unified.npz`, 시행별 시험표 | 검증 배치에서 개선 후 가중치 고정, 별도 시험과 실패 원인 기록 |'],
-      ['| Level | p1 output | Check |','|---|---|---|',
+      ['| Level | Output | Check |','|---|---|---|',
        '| L0 | Single-arm RGB-D, paired RGB, joint states and actions | Preserve each original and its source |',
        '| L1 | Episodes at 10 Hz and 25 Hz | Timestamps, frame order and episode boundaries |',
        '| L2 | Observations and actions ready for fitting | Depth and joint limits for the single arm, duplicate seeds and first frames for the pair, array shapes and hashes |',
@@ -311,7 +311,7 @@ async function render(browser,locale) {
        'Rebuild from the included [observations](samples/evidence.json), frames and trial logs. [plates.cjs](plates.cjs) lays out the first two figures. [render.cjs](render.cjs) exports PNG, SVG, PDF and Mermaid. Run from this directory with Node.js, Chromium, Ubuntu Sans and Noto Sans KR.'),
     '```bash\nnpm ci\nCHROME_BIN="$(command -v chromium)" node render.cjs\n```',
     tr('관측값까지 새로 추출하려면 모델과 시연을 복원하고 저장소 루트에서 [학습 환경](../../README.md#학습-재현)으로 `python -m scripts.diagram_samples`를 실행한 뒤 다시 렌더링하세요. [추출 코드](../../scripts/diagram_samples.py)는 두 시연의 해시와 두 시뮬레이션의 성공 여부를 검사합니다. 과제 27과 38의 종료 장면은 [과제 갤러리](../tasks/ko.md)에서 가져옵니다.',
-       'To refresh the observations, restore the model and demos and run `python -m scripts.diagram_samples` from the repository root in the [training environment](../../README.en.md#reproduce-training), then render again. The [collector](../../scripts/diagram_samples.py) checks two expert episode hashes and two successful simulation runs. Final frames for tasks 27 and 38 come from the [task gallery](../tasks/en.md).'))
+       'To refresh the observations, restore the model and demos and run `python -m scripts.diagram_samples` from the repository root in the [training environment](../../README.en.md#training), then render again. The [collector](../../scripts/diagram_samples.py) checks two expert episode hashes and two successful simulation runs. Final frames for tasks 27 and 38 come from the [task gallery](../tasks/en.md).'))
   fs.writeFileSync(lang+'.md',md.join('\n\n')+'\n')
   for(const theme of ['default','dark']){
     const test=await browser.newPage()

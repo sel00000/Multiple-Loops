@@ -5,28 +5,232 @@
   <img src="docs/banners/telepix-en.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship Project (Robotics &amp; Physical AI Engineer)">
 </picture>
 
-# Multiple Loops
+<h1>Multiple Loops</h1>
 
-[한국어](README.md) · [English](README.en.md)
+<p><strong>Satellite assembly and dual-arm insertion<br>from Korean instructions</strong></p>
+<p>Doosan A0912 · Robotiq 2F-85 · MuJoCo 4.1.0</p>
 
-[![Hugging Face Model](docs/badges/model.svg)](https://huggingface.co/sel0000/Multiple-Loops)
-[![Hugging Face Dataset](docs/badges/data.svg)](https://huggingface.co/datasets/sel0000/Multiple-Loops)
-[![26 tasks](docs/badges/tasks.svg)](docs/tasks/en.md)
-[![Results PDF](docs/badges/report.svg)](results/autonomy/A0912-autonomy.pdf)
+<p>
+  <a href="https://github.com/sel00000">Kyung-Bo Kim</a>
+  &nbsp;&middot;&nbsp; TelePIX Co., Ltd. Fellowship
+</p>
 
-<a href="results/autonomy/A0912-autonomous.mp4"><img src="docs/overview.webp" width="100%" alt="p1 assembles satellite parts and inserts two blocks with a pair of arms"></a>
+<p>
+  <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" alt="Hugging Face Model"></a>
+  <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" alt="Hugging Face Dataset"></a>
+  <a href="docs/tasks/en.md"><img src="docs/badges/tasks.svg" alt="26 task replays"></a>
+  <a href="results/autonomy/A0912-autonomy.pdf"><img src="docs/badges/report.svg" alt="Results PDF"></a>
+</p>
 
-[39-second video](results/autonomy/A0912-autonomous.mp4) · [Model architecture](#model-architecture) · [Data pipeline](#data-pipeline) · [PDF](docs/diagrams/p1-en.pdf) · [All task replays](docs/tasks/en.md) · [Sources](#sources-and-credits)
+<p>
+  <a href="#demo">Demo</a> &middot;
+  <a href="#installation"><strong>Installation</strong></a> &middot;
+  <a href="#data">Data</a> &middot;
+  <a href="#training">Training</a> &middot;
+  <a href="#evaluation">Evaluation</a><br>
+  <a href="#method">Method</a> &middot;
+  <a href="#results">Results</a> &middot;
+  <a href="#sources-and-credits">Sources</a> &middot;
+  <a href="README.md">한국어</a>
+</p>
 
 </div>
 
-**p1** is a Korean-instruction assembly model for the Doosan A0912 and Robotiq 2F-85. A table-mounted arm places a satellite body, solar panel and connector in sequence. A V-frame pair inserts two blocks simultaneously and handles cube and button tasks.
+## News
 
-**MuJoCo 4.1.0 simulation** uses a single set of runtime weights. The default controller runs without Astra, external APIs, AprilTags or teleoperation. The animations on this page show accelerated simulation runs.
+- **2026-12-15**　The [model weights](https://huggingface.co/sel0000/Multiple-Loops), [144 LeRobot demonstrations](https://huggingface.co/datasets/sel0000/Multiple-Loops) and [26 evaluation clips](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task) are public. All downloads work without signing in.
 
-## Model architecture
+## Demo
 
-A Korean instruction selects **single-arm assembly, paired insertion, or cube and button handling**. Dashed lines mark paths that use a new camera observation after motion.
+<p align="center">
+  <a href="results/autonomy/A0912-autonomous.mp4"><img src="docs/overview.webp" width="100%" alt="One arm places three satellite components in sequence. Two arms in a V frame then insert two blocks simultaneously in MuJoCo."></a>
+</p>
+<p align="center">
+  <a href="results/autonomy/A0912-autonomous.mp4">39-second video</a> &nbsp;&middot;&nbsp;
+  <a href="docs/tasks/en.md">All 26 task replays</a> &nbsp;&middot;&nbsp;
+  <a href="docs/diagrams/p1-en.pdf">System diagrams PDF</a>
+</p>
+
+> **“위성 본체를 결합하고 태양광 패널을 장착한 다음 커넥터를 끼워 줘.”**
+>
+> “Fit the satellite body, mount the solar panel, then insert the connector.”
+
+In the first scene, one arm places the three parts into separate fixtures on the same worktable. In the second, two arms in a V frame each lift a block and insert them simultaneously. The preview shows accelerated simulation footage.
+
+## Why Multiple Loops?
+
+When the instruction specifies only a count, such as “assemble all three parts on the table,” the robot has to decide what to move first. Each placement changes what the camera sees. **When should the controller look again, and when can it execute an entire sequence from the first observation?**
+
+- **Single-arm assembly** checks each placement and replans the remaining sequence.
+- **Cube rearrangement** compares the scene with the goal after each move. In [task 08](docs/tasks/08/run.webp), the controller finds a cube displaced by a push and returns it to its slot.
+- **Paired insertion** predicts 449 commands per arm from the initial RGB frame and joint positions. Both arms execute open loop. The controller checks the seating of both blocks after release.
+
+<p align="center">
+  <strong>144 expert demonstrations</strong> &nbsp;&middot;&nbsp;
+  <strong>47,376 frames</strong> &nbsp;&middot;&nbsp;
+  <strong>0.93 MB runtime download</strong>
+</p>
+
+## Results and models at a glance
+
+| Question | MuJoCo result | Model and evidence |
+|---|---|---|
+| Can the controller execute valid commands and reject invalid ones? | **36/36** completed, **12/12** rejected | [Runtime weights](https://huggingface.co/sel0000/Multiple-Loops/tree/main/runs/autonomy) · [Responses](results/autonomy/independent.json) |
+| Does correcting the sensor grasp help? | **0/10 → 10/10** on the same held-out layouts | [Calibration](results/autonomy/adapt.json) · [Test record](results/autonomy/suite/report.json) |
+| Can it reach the goals from the clips across three layouts? | **72/72** completed, **51/72** within 120 s | [Trial log](results/autonomy/friction.json) · [Scoring](#results) |
+
+## Implementation and reproduction
+
+<a name="quick-start"></a>
+
+### Installation
+
+Use Git, [uv](https://docs.astral.sh/uv/), EGL and `libseccomp.so.2` on **Linux x86-64 or WSL Ubuntu**. These commands create a Python 3.11 environment, install [MuJoCo 4.1.0 and the runtime dependencies](scripts/requirements-autonomy.txt), then run both demos on the CPU.
+
+```bash
+git clone https://github.com/sel00000/Multiple-Loops.git
+cd Multiple-Loops
+uv venv --python 3.11 .venv
+uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
+.venv/bin/python scripts/fetch_p1.py --check
+bash scripts/autonomous_demo.sh --headless
+```
+
+Look for `"success": true` in both JSON reports.
+
+| Demo | `rig` | `steps` | Expected motion |
+|---|---|---:|---|
+| Single arm | `A0912_table` | 321 | Satellite body → solar panel → connector |
+| Dual arm | `A0912_V` | 449 | Insert both blocks simultaneously, then open the grippers |
+
+The default download contains `unified.npz` and `unified.json`. The demos run offline after setup. For a graphical view on a desktop or WSLg, run `bash scripts/autonomous_demo.sh view`.
+
+### Data
+
+Run the remaining commands from `Multiple-Loops/`. The [downloader](scripts/fetch_p1.py) fetches missing files and verifies the [pinned revisions and SHA-256 digests](release/p1.json). It stops if an existing file has different contents.
+
+```text
+Multiple-Loops/
+├── runs/autonomy/         unified.npz, unified.json, base.npz, base.json
+├── runs/table/lerobot/    48 single-arm demonstrations
+├── runs/fit/lerobot/      96 dual-arm demonstrations
+└── results/earth_dual/    dual.npz
+task/                      26 reference clips
+VLA/                       PocketDP3, OpenDM
+```
+
+| Goal | `fetch_p1.py` arguments | Files |
+|---|---|---|
+| [Run the demos](#installation) | None | Runtime weights and metadata |
+| [Reproduce training](#training) | `training demos` | Base model, timing curves and LeRobot demonstrations |
+| [Verify the archived suite](#evaluation) | `training task` | Base model and 26 reference videos |
+| [Restore everything](#checkpoints) | `all` | 399 public files and 85 source files for earlier experiments |
+
+### Smoke tests
+
+Ask the controller to choose the order for three parts. Then run the cube recovery task on layout `39205`. The controller accepts Korean commands.
+
+```bash
+bash scripts/offline_autonomy.sh -m scripts.assemble \
+  '작업대의 부품 세 개를 모두 조립해 줘' --world examples/autonomy/power.json
+bash scripts/offline_autonomy.sh -m scripts.assemble \
+  '외력으로 흐트러진 블록을 다시 배치해 줘' --index 39205
+```
+
+`--world` specifies the parts on the worktable and `--index` selects the layout. Expect `satellite_join → panel_mount → part_fit` in the first plan and `case:08` in the second. Append `--out trial.json` to save observations and actions to a new file. See the [instruction set](Benchmark/challenge.json) for more examples.
+
+<a name="reproduce-training"></a>
+
+### Training
+
+#### 1. Fit the base model
+
+Fetch 48 single-arm and 96 dual-arm demonstrations. Install the training dependencies in a separate environment. Choose unused output filenames under `rerun/`.
+
+```bash
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py training demos
+.venv/bin/python scripts/fetch_p1.py --check training demos
+uv venv --python 3.11 .venv-train
+uv pip install --python .venv-train/bin/python -r scripts/requirements-dm05.txt
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
+  .venv-train/bin/python -m assembly.unified_train --output rerun/base.npz
+```
+
+#### 2. Calibrate the off-centre sensor grasp
+
+The controller measures the offset between the sensor housing and its handle. It tests six correction gains on four training layouts, then checks the only gain that succeeds on all four against four separate validation layouts.
+
+```bash
+bash scripts/offline_autonomy.sh -m assembly.adapt \
+  --source rerun/base.npz --output rerun/unified.npz --jobs 4
+cmp rerun/unified.npz runs/autonomy/unified.npz
+```
+
+A silent `cmp` with exit code 0 means the new checkpoint matches the published weights byte for byte. [Training code](assembly/unified_train.py) · [Calibration code](assembly/adapt.py) · [Calibration results](docs/diagrams/en/adaptation.png)
+
+### Evaluation
+
+| Check | Command | Extra downloads |
+|---|---|---|
+| Validate 240 archived A0912 spatial trials and scores | `Benchmark.autodex --verify` | None |
+| Rerun the physics for all 240 trials | `Benchmark.autodex --replay --jobs 4` | None |
+| Verify the main suite and the reference clip hashes | `assembly.autonomy_eval --verify` | `training task` |
+
+```bash
+# Check the spatial trial records
+bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
+
+# Optional · rerun all 240 spatial trials
+bash scripts/offline_autonomy.sh -m Benchmark.autodex --replay --jobs 4
+
+# Check the main suite and reference clips
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py training task
+bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
+```
+
+`--verify` checks the saved records. `--replay` runs the simulation again and can expose differences in floating-point arithmetic. [Success criteria](AUTONOMY.md) · [A0912 adaptation](Benchmark/autodex/README.md)
+
+<a name="checkpoints"></a>
+
+### Model checkpoints and datasets
+
+Every download includes `runtime`. Each size below counts only the files assigned to that group.
+
+| Download group | Contents | Size |
+|---|---|---:|
+| [`runtime`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | Runtime `unified.npz` and JSON | 0.93 MB |
+| [`training`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | Pre-adaptation model and timing curves | 1.11 MB |
+| [`legacy`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/table) | PocketDP3, ACT, intent head and earlier models | 16.93 MB |
+| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | Two LeRobot v3 training sets | 614.91 MB |
+| [`task`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 26 original reference videos | 105.82 MB |
+| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | Raw episodes and supplementary traces | 271.27 MB |
+
+A full restore downloads about 1.01 GB from Hugging Face and the [pinned PocketDP3 and OpenDM sources](release/vla.json) from GitHub. The second command checks all files offline.
+
+```bash
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py all
+.venv/bin/python scripts/fetch_p1.py --check all
+```
+
+<details>
+<summary>Earlier AprilTag demos and the optional OpenDM check</summary>
+
+After a full restore and training environment setup, run the earlier single- and dual-arm demos together.
+
+```bash
+ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headless
+```
+
+Both earlier demos use AprilTags. The [OpenDM instruction check](README_CAMPAIGN.md) requires a BF16-capable CUDA GPU and about 11 GB of [Dexmal DM0.5 weights](https://huggingface.co/Dexmal/DM05/tree/5cd18734814abb075a9ccfd9ad6d16777b5cf10e). Download the weights separately with `.venv-train/bin/python -m assembly.dm05`.
+
+</details>
+
+## Method
+
+### Model architecture
+
+The [entry point](scripts/assemble.py) selects one of three controllers from the Korean instruction. Dashed arrows show where the controller takes another camera observation after motion.
 
 <p align="center"><a href="docs/diagrams/en/architecture.png">
   <picture>
@@ -35,19 +239,19 @@ A Korean instruction selects **single-arm assembly, paired insertion, or cube an
   </picture>
 </a></p>
 
-**A · Single-arm assembly**　The executive proposes an action. A separate neural network matches Korean text to a part in the RGB-D observation. When both policies select the same part, inverse kinematics converts a learned trajectory to joint commands. For count-only goals, p1 replans after each placement.
+| Controller | Observation and decision | Action |
+|---|---|---|
+| A · Single arm | The action policy and a separate network that matches Korean text to RGB-D observations must select the same part. | Convert the learned path to joint commands using inverse kinematics and verify each placement. |
+| B · Paired insertion | Locate both blocks and sockets in the initial RGB image. | Predict both trajectories from those detections and the initial joint states, then execute at 25 Hz. |
+| C · Cubes and buttons | Compare the current scene with the target to choose the next cube or button. | Grip cubes by friction and check supports and obstacles again after each move. |
 
-**B · Paired insertion**　Each arm uses the initial RGB view and joint state to predict 449 commands in one pass. The controller checks both blocks after release.
+The default demo runs without an external API, teleoperation or AprilTags. [OpenDM, PocketDP3, ACT and UMI](CAMPAIGN.md) belong to separate experiments.
 
-**C · Cubes and buttons**　A geometric planner compares the current scene with a target pattern to order moves or presses. The gripper holds cubes by friction.
+[Vector figure](docs/diagrams/en/architecture.svg) · [Portrait view](docs/diagrams/en/architecture-mobile.png) · [Controller details](docs/diagrams/en.md#1-model-architecture)
 
-The default model combines compact learned policies with geometric planning. It does not stack multiple large VLAs. OpenDM, PocketDP3, ACT and UMI belong to [separate experiments](CAMPAIGN.md).
+### Data pipeline
 
-[Vector figure](docs/diagrams/en/architecture.svg) · [Portrait view](docs/diagrams/en/architecture-mobile.png) · [Runtime](scripts/assemble.py) · [Controller details](docs/diagrams/en.md#1-model-architecture)
-
-## Data pipeline
-
-The LeRobot v3 training sets contain **144 demonstrations and 47,376 frames**. The curves show measured joint 1 angles. Each dot marks a frame in the camera sequence above it.
+The two setups use different control rates, so each has its own LeRobot v3 dataset. The curves show the measured angle of the first joint. Each dot marks the capture time of a frame shown above it.
 
 <p align="center"><a href="docs/diagrams/en/pipeline.png">
   <picture>
@@ -56,27 +260,51 @@ The LeRobot v3 training sets contain **144 demonstrations and 47,376 frames**. T
   </picture>
 </a></p>
 
-The single arm contributes eight trials for each of six skills. The two arms contribute 96 paired insertions. Korean examples train separate intent and part classifiers. The system saves `unified.npz` after validating a grasp correction for an asymmetric sensor on separate layouts.
+| Setup | Expert demonstrations | Control rate | Frames |
+|---|---:|---:|---:|
+| [Single arm](results/campaign/lerobot.json) | 6 skills × 8 trials | 10 Hz | 4,272 |
+| [V-frame pair](results/campaign/lerobot_pair.json) | 96 paired insertions | 25 Hz | 43,104 |
 
-The 26 reference videos in `task/` define evaluation goals and are excluded from the 144 training episodes. [The SPHEREx design notes](docs/diagrams/en.md#spherex-design-references) explain the outputs and checks at levels L0–L4.
+Korean examples train separate intent and part classifiers. We manually transcribed colours, layouts and stacking order from 26 reference videos into [evaluation goals](assembly/transfer_cases.py). The 144 motion training episodes exclude those videos.
 
-[Vector figure](docs/diagrams/en/pipeline.svg) · [Portrait view](docs/diagrams/en/pipeline-mobile.png) · [Observation data](docs/diagrams/samples/evidence.json) · [Sensor correction](docs/diagrams/en/adaptation.png) · [Reproduce training](#reproduce-training)
+[Vector figure](docs/diagrams/en/pipeline.svg) · [Portrait view](docs/diagrams/en/pipeline-mobile.png) · [Recorded samples](docs/diagrams/samples/evidence.json) · [Processing levels L0–L4](docs/diagrams/en.md#spherex-design-references)
 
-## p1 on the task collection
+## Results
 
-We manually transcribed colour, layout and stacking relations from 26 reference videos. The clips below show **p1 running on layout `39205`**. Each gallery entry links separately to the original reference.
+### Evaluation results
 
-| **02** · Build a four-level tower | **08** · Recover after a lateral disturbance | **12** · Arrange twelve cubes into a smile |
+All measurements come from **MuJoCo simulation**. Some tests share scenarios, so the table reports each experiment separately.
+
+| Test | Result | Conditions |
+|---|---:|---|
+| [Isolated run](results/autonomy/independent.json) | 36/36 | Korean action prompts. Two explorations excluded |
+| [Invalid instructions](results/autonomy/independent.json) | 12/12 | Refused before issuing commands |
+| [Single arm](results/autonomy/suite/report.json) | 70/70 | 7 skills × 10 layouts |
+| [Sequential assembly](results/autonomy/suite/report.json) | 20/20 | 4 orders × 5 layouts |
+| [V-frame pair](results/autonomy/suite/report.json) | 10/10 | Simultaneous insertion of two blocks |
+| [Three-part planning](results/autonomy/novel/report.json) | 35/35 | All three-part subsets of seven parts |
+| [External goals](results/autonomy/novel/unassisted.json) | 3/3 | Independent scoring of new RGB-D goals |
+| [Sensor correction](results/autonomy/suite/report.json) | 0/10 → 10/10 | Paired held-out layouts |
+| [Task reconstructions](results/autonomy/friction.json) | 72/72 | 51/72 within 120 seconds |
+| [A0912 spatial transfer](results/autonomy/dex/report.json) | 240/240 | Transferred m1 and m2 spatial conditions |
+
+> **Scope**　The local test applies the m1 and m2 spatial conditions from DexBench v1 to square-peg and connector insertion with the A0912. The robot, objects and success criteria differ from the official benchmark. The 240 trials measure this local adaptation only. [Protocol](Benchmark/autodex/README.md) · [Evaluation diagram](docs/diagrams/en/evaluation.png)
+
+### Replays for the 26 reference clips
+
+The controller completed **72 of 72 trials** for 24 scored tasks across three layouts. It finished 51 within 120 simulated seconds. Regrasping and longer moves contributed to the other 21 exceeding that threshold. Select any replay below to open its trial record for layout `39205`.
+
+| **02** · Four-level tower | **08** · Recover after a push | **12** · Twelve-cube smile |
 |:---:|:---:|:---:|
-| [![Build a four-level tower](docs/tasks/02/run.webp)](docs/tasks/02/trial.json) | [![Recover after a lateral disturbance](docs/tasks/08/run.webp)](docs/tasks/08/trial.json) | [![Arrange twelve cubes into a smile](docs/tasks/12/run.webp)](docs/tasks/12/trial.json) |
+| [![Four-level tower](docs/tasks/02/run.webp)](docs/tasks/02/trial.json) | [![Recover after a push](docs/tasks/08/run.webp)](docs/tasks/08/trial.json) | [![Twelve-cube smile](docs/tasks/12/run.webp)](docs/tasks/12/trial.json) |
 | 48.80 s · completed | 66.04 s · completed | 136.20 s · completed |
 
-| **27** · Build a 3–2–1 brick pyramid | **24** · Move all sixteen cubes to different slots | **38** · Match the diagonal button pattern |
+| **27** · Brick pyramid | **24** · Swap all 16 cubes | **38** · Diagonal pattern |
 |:---:|:---:|:---:|
-| [![Build a 3–2–1 brick pyramid](docs/tasks/27/run.webp)](docs/tasks/27/trial.json) | [![Move all sixteen cubes to different slots](docs/tasks/24/run.webp)](docs/tasks/24/trial.json) | [![Match the diagonal button pattern](docs/tasks/38/run.webp)](docs/tasks/38/trial.json) |
+| [![Brick pyramid](docs/tasks/27/run.webp)](docs/tasks/27/trial.json) | [![Swap all 16 cubes](docs/tasks/24/run.webp)](docs/tasks/24/trial.json) | [![Diagonal pattern](docs/tasks/38/run.webp)](docs/tasks/38/trial.json) |
 | 149.08 s · completed | 204.28 s · completed | 19.16 s · completed |
 
-**[Start, replay, end and log for all 26 cases](docs/tasks/en.md)** · All 72 scored trials finished across three layouts. 51 finished within 120 simulated seconds. Regrasping and extended transport contributed to the other 21 exceeding that threshold.
+[Start, replay and final frames](docs/tasks/en.md) · [26 original clips](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task) · [Full log](results/autonomy/friction.json)
 
 <details><summary>Expand results for all 26 tasks</summary>
 
@@ -113,112 +341,21 @@ Layout `0` is the baseline, `8167` was used in development, and `39205` is an ad
 
 </details>
 
-## Evaluation results
+## Limitations and documentation
 
-Some tasks appear in multiple experiments. Results are reported separately.
+The controller assumes calibrated cameras, known part colours and shapes, and a limited Korean grammar. The single arm places parts in separate fixtures on the same table. The experiments do not test mechanical fastening or electrical contact on a flight unit, physical A0912 performance or generalisation to unknown parts.
 
-| Test | Result | Conditions |
-|---|---:|---|
-| [Isolated run](results/autonomy/independent.json) | 36/36 | Korean action prompts. Two explorations excluded |
-| [Invalid instructions](results/autonomy/independent.json) | 12/12 | Refused before issuing commands |
-| [Single arm](results/autonomy/suite/report.json) | 70/70 | 7 skills × 10 layouts |
-| [Sequential assembly](results/autonomy/suite/report.json) | 20/20 | 4 orders × 5 layouts |
-| [V-frame pair](results/autonomy/suite/report.json) | 10/10 | Simultaneous insertion of two blocks |
-| [Three-part planning](results/autonomy/novel/report.json) | 35/35 | All three-part subsets of seven parts |
-| [External goals](results/autonomy/novel/unassisted.json) | 3/3 | Independent scoring of new RGB-D goals |
-| [Sensor correction](results/autonomy/suite/report.json) | 0/10 → 10/10 | Paired held-out layouts |
-| [Task reconstructions](results/autonomy/friction.json) | 72/72 | 51/72 within 120 seconds |
-| [A0912 spatial transfer](results/autonomy/dex/report.json) | 240/240 | Transferred m1 and m2 spatial conditions |
-
-> **Scope**　The spatial study transfers frozen DexBench layouts to square-peg and connector insertion on A0912. Different robots, objects and success criteria preclude reporting an official DexBench score. [Protocol](Benchmark/autodex/README.md) · [Evaluation diagram](docs/diagrams/en/evaluation.png)
-
-## Model checkpoints and datasets
-
-GitHub hosts code and evidence. Hugging Face hosts the weights and data. The [manifest](release/p1.json) pins both revisions and the SHA-256 of each file.
-
-All model and dataset files are available without signing in.
-
-| Download group | Contents | Size |
-|---|---|---:|
-| [`runtime`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | Runtime `unified.npz` and JSON | 0.93 MB |
-| [`training`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | Pre-adaptation model and timing curves | 1.11 MB |
-| [`legacy`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/table) | PocketDP3, ACT, intent head and earlier models | 16.93 MB |
-| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | Two LeRobot v3 training sets | 614.91 MB |
-| [`task`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 26 original reference videos | 105.82 MB |
-| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | Raw episodes and supplementary traces | 271.27 MB |
-
-<a name="installation"></a>
-
-## Quick start
-
-Use Linux x86-64 or WSL Ubuntu with Python 3.11, `uv`, Git, EGL and `libseccomp.so.2`. You can download the code and run the default demo without signing in to GitHub or Hugging Face.
-
-```bash
-git clone https://github.com/sel00000/Multiple-Loops.git
-cd Multiple-Loops
-uv venv --python 3.11 .venv
-uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
-bash scripts/autonomous_demo.sh --headless
-```
-
-The default download fetches only `runtime`. The demo then runs offline. For a graphical view on a desktop or WSLg, run `bash scripts/autonomous_demo.sh view`.
-
-## Inference and verification
-
-Change the Korean command or layout index to try a different trial. `--verify` checks 240 archived rows. Use `--replay --jobs 4` to rerun the physics.
-
-```bash
-bash scripts/offline_autonomy.sh -m scripts.assemble '작업대의 부품 세 개를 모두 조립해 줘' --world examples/autonomy/power.json
-bash scripts/offline_autonomy.sh -m scripts.assemble '외력으로 흐트러진 블록을 다시 배치해 줘' --index 39205
-bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
-```
-
-A full restore retrieves about 1.01 GB from Hugging Face and the earlier experiment sources from GitHub. Clips go to `../task` and external code to `../VLA` beside the checkout. A conflicting local file stops the restore. The following commands check all files and the archived suite.
-
-```bash
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py all
-.venv/bin/python scripts/fetch_p1.py --check all
-bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
-```
-
-## Reproduce training
-
-After a full restore, use a separate training environment and write new checkpoints to a fresh directory.
-
-```bash
-uv venv --python 3.11 .venv-train
-uv pip install --python .venv-train/bin/python -r scripts/requirements-dm05.txt
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv-train/bin/python -m assembly.unified_train --output rerun/base.npz
-bash scripts/offline_autonomy.sh -m assembly.adapt --source rerun/base.npz --output rerun/unified.npz --jobs 4
-cmp rerun/unified.npz runs/autonomy/unified.npz
-```
-
-## Restore the earlier experiments
-
-`all` and `legacy` also restore 85 [pinned PocketDP3 and OpenDM files](release/vla.json) from GitHub into `../VLA`. Use `--check` to verify each file offline. With the training environment above, run both earlier demos using the following command.
-
-```bash
-ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headless
-```
-
-These two demos use AprilTag. The optional [OpenDM instruction check](README_CAMPAIGN.md) needs a BF16-capable CUDA GPU and about 11 GB of [Dexmal DM0.5 weights](https://huggingface.co/Dexmal/DM05/tree/5cd18734814abb075a9ccfd9ad6d16777b5cf10e). Download them separately with `.venv-train/bin/python -m assembly.dm05`.
-
-## Documentation and limitations
-
-The controller assumes calibrated cameras, known part colours and shapes, and a limited Korean grammar. Hardware performance and arbitrary unseen assembly tasks remain untested. Real deployment requires measuring lighting, friction, occlusion, control timing and camera latency.
-
-- [Architecture and data flow](docs/diagrams/en.md) · [English PDF](docs/diagrams/p1-en.pdf) · [한국어 PDF](docs/diagrams/p1-ko.pdf)
-- [Runtime, success criteria and failure analysis in Korean](AUTONOMY.md) · [Design criteria](architecture/autonomy-spec.md)
-- [Earlier experiments](README_CAMPAIGN.md) · [PocketDP3, OpenDM, ACT, UMI and sim-to-real notes](CAMPAIGN.md)
+- [System diagrams](docs/diagrams/en.md) · [English PDF](docs/diagrams/p1-en.pdf) · [한국어 PDF](docs/diagrams/p1-ko.pdf)
+- [Isolated execution and failure analysis](AUTONOMY.md) · [Experiment design](architecture/autonomy-spec.md)
+- [Earlier experiments](README_CAMPAIGN.md) · [Hardware transfer notes](CAMPAIGN.md)
 
 ## Sources and credits
 
-p1 builds on the [dual-arm experiments](README_4.0.1.md) in [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA). The p1 implementation covers [planning from Korean instructions](assembly/mission.py), [unified policy training](assembly/unified_train.py), [sensor offset correction](assembly/adapt.py) and [evaluation in simulation](assembly/autonomy_eval.py).
+Multiple Loops builds on the [dual-arm experiments](README_4.0.1.md) in [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA). The project covers [planning from Korean instructions](assembly/mission.py), [unified policy training](assembly/unified_train.py), [sensor offset correction](assembly/adapt.py) and [evaluation in simulation](assembly/autonomy_eval.py).
 
 ### Simulation and data
 
-| Source | How p1 uses it |
+| Source | Use in Multiple Loops |
 |---|---|
 | [Google DeepMind · MuJoCo](https://github.com/google-deepmind/mujoco) | [Physics simulation and camera rendering](assembly/workcell.py) |
 | [Doosan Robotics · A0912](https://github.com/DoosanRobotics/doosan-robot2/tree/8a17c43590f30ed21b229fa9beb0047e66def641/dsr_description2) · [License](models/doosan-robot2/LICENSE) | The [robot builder](assembly/robot_model.py) combines the manufacturer's URDF and STL meshes with the gripper. |
@@ -241,8 +378,4 @@ p1 builds on the [dual-arm experiments](README_4.0.1.md) in [Assembly-AI-VLA](ht
 
 ### Data processing and figure design
 
-- **SPHEREx**　[Crill et al., Sky Simulator, Fig. 1](https://arxiv.org/abs/2505.24856v1) informed the separation of inputs and outputs. [Bock et al., Satellite Mission, Fig. 14](https://arxiv.org/abs/2511.02985v2) informed the products retained at each level. [Akeson et al., Processing Pipeline, Fig. 1](https://arxiv.org/abs/2511.15823v2) informed the parallel calibration paths. We defined the [L0–L4 robot records and checks](docs/diagrams/en.md#spherex-design-references) for p1.
-
----
-
-**Author: Kyung-Bo Kim**
+- **SPHEREx**　[Crill et al., Sky Simulator, Fig. 1](https://arxiv.org/abs/2505.24856v1) informed the separation of inputs and outputs. [Bock et al., Satellite Mission, Fig. 14](https://arxiv.org/abs/2511.02985v2) informed the products retained at each level. [Akeson et al., Processing Pipeline, Fig. 1](https://arxiv.org/abs/2511.15823v2) informed the parallel calibration paths. We defined the [L0–L4 robot records and checks](docs/diagrams/en.md#spherex-design-references) for Multiple Loops.

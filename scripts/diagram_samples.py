@@ -1,4 +1,4 @@
-"""Collect the small, reproducible evidence set used by the p1 README figures."""
+"""Collect the small, reproducible evidence set used by the Multiple Loops README figures."""
 
 import hashlib
 import json
@@ -97,7 +97,7 @@ def main():
     (out / "evidence.json").write_text(
         json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    print("Verified two expert episodes and two p1 runs", model.sha256)
+    print("Verified two expert episodes and two simulation runs", model.sha256)
 
 
 if __name__ == "__main__":

@@ -5,28 +5,241 @@
   <img src="docs/banners/telepix-ko.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship 과제 (로봇 Physical AI 엔지니어)">
 </picture>
 
-# Multiple Loops
+<h1>Multiple Loops</h1>
 
-[한국어](README.md) · [English](README.en.md)
+<p><strong>한국어로 지시하는 위성 부품 조립과 양팔 삽입</strong></p>
+<p>두산 A0912 · Robotiq 2F-85 · MuJoCo 4.1.0</p>
 
-[![Hugging Face Model](docs/badges/model.svg)](https://huggingface.co/sel0000/Multiple-Loops)
-[![Hugging Face Dataset](docs/badges/data.svg)](https://huggingface.co/datasets/sel0000/Multiple-Loops)
-[![26 tasks](docs/badges/tasks.svg)](docs/tasks/ko.md)
-[![Results PDF](docs/badges/report.svg)](results/autonomy/A0912-autonomy.pdf)
+<p>
+  <a href="https://github.com/sel00000">Kyung-Bo Kim</a>
+  &nbsp;&middot;&nbsp; TelePIX Co., Ltd. Fellowship
+</p>
 
-<a href="results/autonomy/A0912-autonomous.mp4"><img src="docs/overview.webp" width="100%" alt="p1의 위성 부품 연속 조립과 V자 양팔 동시 삽입"></a>
+<p>
+  <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" alt="Hugging Face Model"></a>
+  <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" alt="Hugging Face Dataset"></a>
+  <a href="docs/tasks/ko.md"><img src="docs/badges/tasks.svg" alt="26개 과제"></a>
+  <a href="results/autonomy/A0912-autonomy.pdf"><img src="docs/badges/report.svg" alt="결과 보고서 PDF"></a>
+</p>
 
-[39초 시연 영상](results/autonomy/A0912-autonomous.mp4) · [모델 아키텍처](#모델-아키텍처) · [데이터 파이프라인](#데이터-파이프라인) · [PDF](docs/diagrams/p1-ko.pdf) · [전체 과제 갤러리](docs/tasks/ko.md) · [출처](#출처)
+<p>
+  <a href="#demo">시연</a> &middot;
+  <a href="#installation"><strong>설치</strong></a> &middot;
+  <a href="#data">데이터</a> &middot;
+  <a href="#training">학습</a> &middot;
+  <a href="#evaluation">평가</a><br>
+  <a href="#method">제어 방식</a> &middot;
+  <a href="#results">결과</a> &middot;
+  <a href="#출처">출처</a> &middot;
+  <a href="README.en.md">English</a>
+</p>
 
 </div>
 
-**p1**은 한국어 지시를 받아 두산 A0912와 Robotiq 2F-85로 조립 작업을 수행하는 모델입니다. 고정 테이블에서는 부품을 찾아 위성 본체, 태양광 패널, 커넥터를 순서대로 장착합니다. V자 양팔은 블록 두 개를 동시에 삽입하거나 큐브와 버튼 과제를 수행합니다.
+## 소식
 
-**MuJoCo 4.1.0 시뮬레이션**에서 통합 가중치 한 벌로 실행합니다. 기본 경로에는 Astra, 외부 API, AprilTag, 원격 조작이 필요 없습니다. 이 페이지의 애니메이션은 실제 시뮬레이션을 빠르게 재생한 장면입니다.
+- **2026-12-15**　[모델 가중치](https://huggingface.co/sel0000/Multiple-Loops), [LeRobot 시연 144개](https://huggingface.co/datasets/sel0000/Multiple-Loops), [평가용 원본 영상 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task)를 공개했습니다.
 
-## 모델 아키텍처
+<a name="demo"></a>
 
-`p1`은 한국어 지시를 해석하고 **단팔 조립, 양팔 동시 삽입, 큐브·버튼 조작** 중 한 경로를 선택합니다. 점선은 로봇이 동작한 뒤 카메라로 결과를 다시 확인하는 경로입니다.
+## 시연 영상
+
+<p align="center">
+  <a href="results/autonomy/A0912-autonomous.mp4"><img src="docs/overview.webp" width="100%" alt="단팔이 위성 부품 세 개를 순서대로 놓고, V자 양팔이 블록 두 개를 동시에 끼우는 MuJoCo 시연"></a>
+</p>
+<p align="center">
+  <a href="results/autonomy/A0912-autonomous.mp4">39초 영상</a> &nbsp;&middot;&nbsp;
+  <a href="docs/tasks/ko.md">26개 과제 다시 보기</a> &nbsp;&middot;&nbsp;
+  <a href="docs/diagrams/p1-ko.pdf">시스템 도해 PDF</a>
+</p>
+
+> **“위성 본체를 결합하고 태양광 패널을 장착한 다음 커넥터를 끼워 줘.”**
+
+첫 장면에서 로봇팔 한 대가 같은 작업대에서 세 부품을 각각의 고정 장치에 차례로 놓습니다. 다음 장면에서는 V자로 배치한 두 팔이 블록을 하나씩 들어 동시에 소켓에 끼웁니다. 위 미리보기는 시뮬레이션을 빠르게 재생한 장면입니다.
+
+## 왜 Multiple Loops인가요?
+
+“작업대의 부품 세 개를 모두 조립해 줘”처럼 개수만 말하면 로봇이 작업 순서를 정해야 합니다. 부품 하나를 놓고 나면 카메라에 보이는 장면도 달라집니다. **카메라로 언제 다시 확인해야 할까요?** 과제마다 답이 다릅니다.
+
+- **단팔 조립**에서는 부품을 놓을 때마다 안착을 확인하고 남은 순서를 다시 정합니다.
+- **큐브 재배치**에서는 이송 후 목표와 현재 장면을 다시 비교합니다. [과제 08](docs/tasks/08/run.webp)에서는 옆으로 밀려난 큐브를 찾아 원래 자리에 돌려놓습니다.
+- **양팔 동시 삽입**에서는 첫 RGB 영상과 관절 상태로 팔마다 449개의 명령을 한 번에 예측합니다. 동작 중에는 경로를 갱신하지 않고, 두 블록을 놓은 뒤 결과를 검사합니다.
+
+<p align="center">
+  <strong>전문가 시연 144개</strong> &nbsp;&middot;&nbsp;
+  <strong>47,376프레임</strong> &nbsp;&middot;&nbsp;
+  <strong>기본 다운로드 0.93 MB</strong>
+</p>
+
+## 주요 결과와 모델
+
+| 확인할 내용 | MuJoCo 결과 | 관련 자료 |
+|---|---|---|
+| 한국어 지시를 수행하고 잘못된 지시를 거부하는가? | 조작 **36/36** 완료, 잘못된 지시 **12/12** 거부 | [실행 가중치](https://huggingface.co/sel0000/Multiple-Loops/tree/main/runs/autonomy) · [응답 기록](results/autonomy/independent.json) |
+| 센서 손잡이의 위치 차이를 보정하면 어떻게 달라지는가? | 같은 시험 배치에서 **0/10 → 10/10** | [보정 과정](results/autonomy/adapt.json) · [시험 기록](results/autonomy/suite/report.json) |
+| 영상에서 옮긴 목표를 세 가지 배치에서 달성하는가? | **72/72** 완료, 그중 **51/72**가 120초 이내 | [과제별 기록](results/autonomy/friction.json) · [채점 범위](#results) |
+
+## 구현과 재현
+
+<a name="빠른-시작"></a>
+<a name="installation"></a>
+
+### 설치
+
+**Linux x86-64 또는 WSL Ubuntu**에서 Git, [uv](https://docs.astral.sh/uv/), EGL, `libseccomp.so.2`를 준비하세요. 아래 명령으로 Python 3.11 환경을 만들고 [MuJoCo 4.1.0과 실행 패키지](scripts/requirements-autonomy.txt)를 설치한 뒤 두 시연을 실행합니다. 로그인이나 GPU 없이 실행할 수 있습니다.
+
+```bash
+git clone https://github.com/sel00000/Multiple-Loops.git
+cd Multiple-Loops
+uv venv --python 3.11 .venv
+uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
+.venv/bin/python scripts/fetch_p1.py --check
+bash scripts/autonomous_demo.sh --headless
+```
+
+터미널에 JSON 두 건이 출력됩니다. 각각 `"success": true`이면 설치와 시연이 끝난 것입니다.
+
+| 시연 | `rig` | `steps` | 확인할 동작 |
+|---|---|---:|---|
+| 단팔 | `A0912_table` | 321 | 위성 본체 → 태양광 패널 → 커넥터 |
+| 양팔 | `A0912_V` | 449 | 두 블록을 동시에 삽입한 뒤 그리퍼 열기 |
+
+기본 다운로드는 `unified.npz`와 `unified.json` 두 파일입니다. 설치가 끝나면 오프라인으로 실행할 수 있습니다. 데스크톱이나 WSLg에서 동작을 직접 보려면 `bash scripts/autonomous_demo.sh view`를 실행하세요.
+
+<a name="data"></a>
+
+### 데이터
+
+아래 명령은 모두 `Multiple-Loops/`에서 실행합니다. [다운로드 스크립트](scripts/fetch_p1.py)는 필요한 파일만 받고 [버전과 SHA-256](release/p1.json)을 대조합니다. 같은 경로에 내용이 다른 파일이 있으면 덮어쓰기 전에 중단합니다.
+
+```text
+Multiple-Loops/
+├── runs/autonomy/         unified.npz, unified.json, base.npz, base.json
+├── runs/table/lerobot/    단팔 시연 48개
+├── runs/fit/lerobot/      양팔 시연 96개
+└── results/earth_dual/    dual.npz
+task/                      원본 영상 26개
+VLA/                       PocketDP3, OpenDM
+```
+
+| 목적 | `fetch_p1.py` 인수 | 필요한 자료 |
+|---|---|---|
+| [기본 시연](#installation) | 생략 | 실행 가중치와 메타데이터 |
+| [학습 재현](#training) | `training demos` | 보정 전 모델, 동작 시간 곡선, LeRobot 시연 |
+| [저장된 평가 검증](#evaluation) | `training task` | 보정 전 모델과 원본 영상 26개 |
+| [전체 복원](#checkpoints) | `all` | 공개 파일 399개와 이전 실험 소스 85개 |
+
+<a name="smoke-tests"></a>
+
+### 실행 확인
+
+첫 번째 명령은 로봇이 작업대의 세 부품을 보고 조립 순서를 정하게 합니다. 두 번째 명령은 옆으로 밀려난 큐브를 찾아 다시 배치하게 합니다.
+
+```bash
+bash scripts/offline_autonomy.sh -m scripts.assemble \
+  '작업대의 부품 세 개를 모두 조립해 줘' --world examples/autonomy/power.json
+bash scripts/offline_autonomy.sh -m scripts.assemble \
+  '외력으로 흐트러진 블록을 다시 배치해 줘' --index 39205
+```
+
+`--world`는 작업대의 부품 목록을, `--index`는 배치를 지정합니다. 첫 명령의 `plan`은 `satellite_join → panel_mount → part_fit`, 두 번째는 `case:08`입니다. 끝에 `--out trial.json`을 붙이면 관측과 행동을 새 파일에 저장합니다. [지원하는 지시문](Benchmark/challenge.json)에서 다른 예시를 볼 수 있습니다.
+
+<a name="training"></a>
+
+### 학습 재현
+
+#### 1. 시연 데이터로 기본 모델 학습
+
+단팔 시연 48개와 양팔 시연 96개를 받습니다. 학습 패키지는 별도 환경에 설치합니다. `rerun/` 아래의 출력 파일은 새 이름이어야 합니다.
+
+```bash
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py training demos
+.venv/bin/python scripts/fetch_p1.py --check training demos
+uv venv --python 3.11 .venv-train
+uv pip install --python .venv-train/bin/python -r scripts/requirements-dm05.txt
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
+  .venv-train/bin/python -m assembly.unified_train --output rerun/base.npz
+```
+
+#### 2. 비대칭 센서의 파지 위치 보정
+
+센서 몸체와 손잡이의 중심 차이를 관측해 여섯 가지 보정 계수를 비교합니다. 훈련용 배치 네 곳에서 모두 성공한 계수를 다른 네 곳에서 검증한 뒤 가중치를 저장합니다.
+
+```bash
+bash scripts/offline_autonomy.sh -m assembly.adapt \
+  --source rerun/base.npz --output rerun/unified.npz --jobs 4
+cmp rerun/unified.npz runs/autonomy/unified.npz
+```
+
+`cmp`가 출력 없이 종료 코드 0을 반환하면 다시 만든 가중치가 배포본과 바이트 단위로 일치합니다. [학습 코드](assembly/unified_train.py) · [보정 코드](assembly/adapt.py) · [보정 결과](docs/diagrams/ko/adaptation.png)
+
+<a name="evaluation"></a>
+
+### 평가
+
+| 확인할 항목 | 명령 | 추가 다운로드 |
+|---|---|---|
+| A0912 공간 변동 시험 240건의 기록과 점수 | `Benchmark.autodex --verify` | 없음 |
+| 같은 조건에서 물리 시뮬레이션 240회 재실행 | `Benchmark.autodex --replay --jobs 4` | 없음 |
+| 기본 시험 기록과 원본 영상 해시 | `assembly.autonomy_eval --verify` | `training task` |
+
+```bash
+# 저장된 공간 변동 시험 검증
+bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
+
+# 선택 사항 · 물리 시뮬레이션 240회 재실행
+bash scripts/offline_autonomy.sh -m Benchmark.autodex --replay --jobs 4
+
+# 기본 시험 기록과 원본 영상 대조
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py training task
+bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
+```
+
+`--verify`는 저장된 기록을 다시 검사합니다. 시뮬레이션까지 다시 실행하는 `--replay`에서는 부동소수점 연산 환경의 차이가 결과에 나타날 수 있습니다. [시험별 판정 기준](AUTONOMY.md) · [A0912 변환 명세](Benchmark/autodex/README.md)
+
+<a name="checkpoints"></a>
+
+### 모델 가중치와 데이터셋
+
+모든 명령은 `runtime`을 기본으로 포함합니다. 아래 용량은 각 그룹에 속한 파일만 합한 값입니다.
+
+| 다운로드 그룹 | 내용 | 용량 |
+|---|---|---:|
+| [`runtime`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 기본 추론용 `unified.npz`와 JSON | 0.93 MB |
+| [`training`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 보정 전 모델과 양팔 시간 곡선 | 1.11 MB |
+| [`legacy`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/table) | PocketDP3, ACT, 의도 분류기 등 | 16.93 MB |
+| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 두 LeRobot v3 학습 데이터셋 | 614.91 MB |
+| [`task`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 원본 참조 영상 26개 | 105.82 MB |
+| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 원시 에피소드와 추가 실행 기록 | 271.27 MB |
+
+전체 복원은 Hugging Face에서 약 1.01 GB를 받고 GitHub에서 [고정 버전의 PocketDP3와 OpenDM 소스](release/vla.json)도 가져옵니다. 두 번째 명령은 네트워크 없이 로컬 파일을 검사합니다.
+
+```bash
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py all
+.venv/bin/python scripts/fetch_p1.py --check all
+```
+
+<details>
+<summary>이전 AprilTag 시연과 선택 사항인 OpenDM 검사</summary>
+
+전체 복원과 학습 환경 설치를 마쳤다면 다음 명령으로 이전 단팔·양팔 시연을 실행할 수 있습니다.
+
+```bash
+ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headless
+```
+
+이 두 시연은 AprilTag를 사용합니다. [OpenDM 한국어 지시 검사](README_CAMPAIGN.md)에는 BF16을 지원하는 CUDA GPU와 [Dexmal DM0.5 가중치](https://huggingface.co/Dexmal/DM05/tree/5cd18734814abb075a9ccfd9ad6d16777b5cf10e) 약 11 GB가 추가로 필요합니다. `.venv-train/bin/python -m assembly.dm05`로 따로 받습니다.
+
+</details>
+
+<a name="method"></a>
+
+## 제어 방식
+
+### 모델 아키텍처
+
+[실행기](scripts/assemble.py)는 한국어 지시를 해석해 세 경로 중 하나를 선택합니다. 그림의 점선은 동작 후 카메라로 결과를 다시 확인하는 경로입니다.
 
 <p align="center"><a href="docs/diagrams/ko/architecture.png">
   <picture>
@@ -35,19 +248,19 @@
   </picture>
 </a></p>
 
-**A · 단팔 조립**　상위 정책은 다음 행동을 고르고, 별도의 신경망은 한국어와 RGB-D 관측으로 부품을 고릅니다. 두 정책이 같은 부품을 가리키면 역기구학을 이용해 학습한 경로를 관절 명령으로 바꿉니다. 개수만 지정하면 부품을 놓을 때마다 남은 순서를 다시 계획합니다.
+| 경로 | 관측과 판단 | 동작 |
+|---|---|---|
+| A · 단팔 조립 | 상위 정책이 고른 부품과 별도 신경망이 한국어·RGB-D 관측으로 찾은 부품이 일치해야 합니다. | 학습한 경로를 역기구학으로 관절 명령으로 바꾸고 놓은 부품의 안착을 확인합니다. |
+| B · 양팔 동시 삽입 | 첫 RGB 영상에서 각 팔이 다룰 블록과 소켓을 찾습니다. | 시작 관절 상태를 포함해 두 팔의 궤적을 예측하고 25 Hz로 실행합니다. |
+| C · 큐브와 버튼 | 현재 장면과 목표를 대조해 옮길 큐브나 누를 버튼을 고릅니다. | 두 그리퍼 패드의 마찰로 큐브를 집고 이송 뒤 지지 관계와 장애물을 다시 확인합니다. |
 
-**B · 양팔 동시 삽입**　첫 RGB 영상에서 두 블록과 소켓을 찾습니다. 초기 관절 상태와 검출 위치를 바탕으로 팔마다 449단계의 동작을 한 번에 예측하고, 실행 후 두 블록의 안착을 검사합니다.
+기본 시연에는 외부 API, 원격 조작, AprilTag가 필요 없습니다. [OpenDM, PocketDP3, ACT, UMI 실험](CAMPAIGN.md)은 별도로 실행합니다.
 
-**C · 큐브와 버튼**　관측한 장면과 목표를 비교해 이송하거나 누를 순서를 정합니다. 큐브는 그리퍼와의 마찰로 집습니다.
+[벡터 원본](docs/diagrams/ko/architecture.svg) · [세로형](docs/diagrams/ko/architecture-mobile.png) · [제어 경로 상세](docs/diagrams/ko.md#1-모델-아키텍처)
 
-기본 모델은 학습한 정책과 기하 계획을 결합합니다. 대형 VLA 여러 개를 연결하는 방식은 구현하지 않았습니다. OpenDM, PocketDP3, ACT, UMI는 [별도 실험](CAMPAIGN.md)에서 다룹니다.
+### 데이터 파이프라인
 
-[벡터 원본](docs/diagrams/ko/architecture.svg) · [세로형](docs/diagrams/ko/architecture-mobile.png) · [실행 코드](scripts/assemble.py) · [제어 경로 상세](docs/diagrams/ko.md#1-모델-아키텍처)
-
-## 데이터 파이프라인
-
-**전문가 시연 144개, 총 47,376프레임**을 LeRobot v3에 기록했습니다. 그림의 점은 각 장면을 촬영한 시점이고, 선은 해당 시연에서 측정한 첫 번째 관절의 각도입니다.
+두 로봇 구성의 제어 주기가 달라 시연을 두 개의 LeRobot v3 데이터셋으로 저장했습니다. 아래 곡선은 첫 번째 관절의 각도이며, 점은 위쪽 영상의 촬영 시점입니다.
 
 <p align="center"><a href="docs/diagrams/ko/pipeline.png">
   <picture>
@@ -56,15 +269,41 @@
   </picture>
 </a></p>
 
-단팔은 6가지 작업을 8회씩, 양팔은 동시 삽입을 96회 시연했습니다. 한국어 예문으로 의도와 부품을 구분하는 두 모델을 학습합니다. 비대칭 센서의 파지 오차를 보정한 뒤 별도 검증을 통과한 가중치를 `unified.npz`로 저장합니다.
+| 구성 | 전문가 시연 | 제어 주기 | 프레임 |
+|---|---:|---:|---:|
+| [단팔](results/campaign/lerobot.json) | 6가지 작업 × 8회 | 10 Hz | 4,272 |
+| [V자 양팔](results/campaign/lerobot_pair.json) | 동시 삽입 96회 | 25 Hz | 43,104 |
 
-`task/` 영상 26개는 평가할 목표를 정하는 데 사용했습니다. 학습 시연 144개에는 포함되지 않습니다. [SPHEREx를 참고한 L0–L4 설계](docs/diagrams/ko.md#spherex-설계-참고자료)에서 단계별 산출물과 검증 기준을 확인할 수 있습니다.
+한국어 예문으로 의도와 부품을 분류하는 두 모델을 학습합니다. 원본 영상 26개에서는 색상과 목표 배치, 쌓는 순서를 수동으로 옮겨 [평가 과제](assembly/transfer_cases.py)를 정의했습니다. 이 영상은 동작 학습에 사용한 144개 시연에서 제외했습니다.
 
-[벡터 원본](docs/diagrams/ko/pipeline.svg) · [세로형](docs/diagrams/ko/pipeline-mobile.png) · [관측 기록](docs/diagrams/samples/evidence.json) · [센서 보정](docs/diagrams/ko/adaptation.png) · [학습 재현](#학습-재현)
+[벡터 원본](docs/diagrams/ko/pipeline.svg) · [세로형](docs/diagrams/ko/pipeline-mobile.png) · [관측 기록](docs/diagrams/samples/evidence.json) · [L0–L4 처리 단계](docs/diagrams/ko.md#spherex-설계-참고자료)
 
-## p1이 수행한 task 과제
+<a name="results"></a>
 
-참조 영상 26개에서 색상, 배치와 쌓는 순서를 수동으로 옮겼습니다. 아래는 **p1이 새 배치 `39205`에서 실제 실행한 장면**입니다. 원본 영상은 개별 과제 페이지에서 별도로 확인할 수 있습니다.
+## 결과
+
+### 성능과 평가 조건
+
+모든 수치는 **MuJoCo 시뮬레이션**에서 측정했습니다. 일부 시험에 같은 과제가 포함되어 있어 성공 횟수는 시험별로 구분했습니다.
+
+| 시험 | 결과 | 평가 조건 |
+|---|---:|---|
+| [독립 실행](results/autonomy/independent.json) | 36/36 | 한국어 조작 지시 완료. 탐색 2건 별도 |
+| [잘못된 지시](results/autonomy/independent.json) | 12/12 | 동작 전 거부 |
+| [단팔](results/autonomy/suite/report.json) | 70/70 | 7종 × 10배치 |
+| [연속 조립](results/autonomy/suite/report.json) | 20/20 | 4가지 순서 × 5배치 |
+| [V자 양팔](results/autonomy/suite/report.json) | 10/10 | 두 블록 동시 삽입 |
+| [세 부품 자동 계획](results/autonomy/novel/report.json) | 35/35 | 7종에서 세 부품을 고르는 모든 조합 |
+| [외부 목표](results/autonomy/novel/unassisted.json) | 3/3 | 새 RGB-D 목표를 별도로 채점 |
+| [센서 보정 전후](results/autonomy/suite/report.json) | 0/10 → 10/10 | 동일한 보류 배치에서 비교 |
+| [영상 기반 과제](results/autonomy/friction.json) | 72/72 | 120초 이내 51/72 |
+| [A0912 공간 변동](results/autonomy/dex/report.json) | 240/240 | DexBench v1의 m1·m2 공간 조건 변환 |
+
+> **평가 범위**　DexBench v1의 m1·m2 공간 조건을 A0912의 사각 핀과 커넥터 삽입에 적용했습니다. 로봇과 물체, 성공 조건이 달라 공식 DexBench 점수로 사용할 수 없습니다. [변환 명세](Benchmark/autodex/README.md) · [평가 도해](docs/diagrams/ko/evaluation.png)
+
+### 영상에서 옮긴 과제 26개
+
+채점 대상 24가지를 세 배치에서 실행해 **72회 모두 완료**했습니다. 이 중 51회는 시뮬레이션 시간 120초 안에 끝났고, 나머지 21회는 재파지와 이송 등에 시간이 더 걸렸습니다. 아래는 배치 `39205`에서 실행한 장면입니다. 각 이미지를 누르면 해당 실행 기록이 열립니다.
 
 | **02** · 4단 탑 | **08** · 외력 후 재배치 | **12** · 12개 웃는 얼굴 |
 |:---:|:---:|:---:|
@@ -76,7 +315,7 @@
 | [![벽돌 피라미드 3·2·1](docs/tasks/27/run.webp)](docs/tasks/27/trial.json) | [![16개 전 위치 교환](docs/tasks/24/run.webp)](docs/tasks/24/trial.json) | [![4×6 퍼즐 · 대각선](docs/tasks/38/run.webp)](docs/tasks/38/trial.json) |
 | 149.08 s · 완료 | 204.28 s · 완료 | 19.16 s · 완료 |
 
-**[26개 과제의 시작·동작·종료 장면과 실행 로그](docs/tasks/ko.md)** · 채점 24종은 세 배치에서 72회 모두 완료했고, 그중 51회가 시뮬레이션 시간 120초 이내였습니다. 나머지 21회는 재파지와 이송 등에 시간이 더 필요했습니다.
+[과제별 시작·실행·종료 장면](docs/tasks/ko.md) · [원본 영상 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task) · [전체 로그](results/autonomy/friction.json)
 
 <details><summary>과제 26개 전체 결과 펼치기</summary>
 
@@ -113,112 +352,21 @@
 
 </details>
 
-## 성능과 평가 조건
+## 한계와 추가 문서
 
-각 실험은 일부 과제가 겹치므로 결과를 합산하지 않습니다.
+카메라 보정값과 부품의 색상·형상을 알고 있으며, 지원하는 한국어 문법 안에서 지시한다고 가정합니다. 단팔은 부품별로 분리된 고정 장치를 사용합니다. 실제 위성의 체결과 전기 접촉, 실물 A0912의 성능, 미등록 부품에 대한 일반화는 검증하지 않았습니다.
 
-| 시험 | 결과 | 평가 조건 |
-|---|---:|---|
-| [독립 실행](results/autonomy/independent.json) | 36/36 | 한국어 조작 지시 완료. 탐색 2건 별도 |
-| [잘못된 지시](results/autonomy/independent.json) | 12/12 | 동작 전 거부 |
-| [단팔](results/autonomy/suite/report.json) | 70/70 | 7종 × 10배치 |
-| [연속 조립](results/autonomy/suite/report.json) | 20/20 | 4가지 순서 × 5배치 |
-| [V자 양팔](results/autonomy/suite/report.json) | 10/10 | 두 블록 동시 삽입 |
-| [세 부품 자동 계획](results/autonomy/novel/report.json) | 35/35 | 7종에서 세 부품을 고르는 모든 조합 |
-| [외부 목표](results/autonomy/novel/unassisted.json) | 3/3 | 새 RGB-D 목표를 별도로 채점 |
-| [센서 보정 전후](results/autonomy/suite/report.json) | 0/10 → 10/10 | 동일한 보류 배치에서 비교 |
-| [task 영상 대응](results/autonomy/friction.json) | 72/72 | 120초 이내 51/72 |
-| [A0912 공간 변동](results/autonomy/dex/report.json) | 240/240 | DexBench v1의 m1·m2 공간 조건 변환 |
-
-> **평가 범위**　DexBench의 동결된 배치 조건을 A0912의 사각 핀과 커넥터 삽입에 적용했습니다. 로봇·물체·판정 기준이 달라 공식 DexBench 점수로 사용할 수 없습니다. [변환 명세](Benchmark/autodex/README.md) · [평가 도해](docs/diagrams/ko/evaluation.png)
-
-## 모델 가중치와 데이터셋
-
-GitHub에는 코드와 검증 기록을, Hugging Face에는 학습 가중치와 데이터를 저장합니다. [파일 목록과 SHA-256](release/p1.json)에 두 저장소의 버전을 고정했습니다.
-
-모델과 데이터셋은 모든 그룹을 로그인 없이 받을 수 있습니다.
-
-| 다운로드 그룹 | 내용 | 용량 |
-|---|---|---:|
-| [`runtime`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 기본 추론용 `unified.npz`와 JSON | 0.93 MB |
-| [`training`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 보정 전 모델과 양팔 시간 곡선 | 1.11 MB |
-| [`legacy`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/table) | PocketDP3, ACT, 의도 분류기 등 | 16.93 MB |
-| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 두 LeRobot v3 학습 데이터셋 | 614.91 MB |
-| [`task`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 원본 참조 영상 26개 | 105.82 MB |
-| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 원시 에피소드와 추가 실행 기록 | 271.27 MB |
-
-<a name="installation"></a>
-
-## 빠른 시작
-
-Linux x86-64 또는 WSL Ubuntu에서 Python 3.11, `uv`, Git, EGL과 `libseccomp.so.2`를 준비합니다. GitHub와 Hugging Face에 로그인하지 않고도 코드를 받고 기본 시연을 실행할 수 있습니다.
-
-```bash
-git clone https://github.com/sel00000/Multiple-Loops.git
-cd Multiple-Loops
-uv venv --python 3.11 .venv
-uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
-bash scripts/autonomous_demo.sh --headless
-```
-
-기본 다운로드는 `runtime`만 받습니다. 이후 시연은 네트워크 없이 가능합니다. 창을 보려면 WSLg 또는 데스크톱에서 `bash scripts/autonomous_demo.sh view`를 실행합니다.
-
-## 추론과 검증
-
-한국어 명령과 배치 번호를 바꾸어 실행합니다. `--verify`는 저장된 240행을 검사합니다. 같은 조건에서 물리를 다시 실행하려면 `--replay --jobs 4`를 사용합니다.
-
-```bash
-bash scripts/offline_autonomy.sh -m scripts.assemble '작업대의 부품 세 개를 모두 조립해 줘' --world examples/autonomy/power.json
-bash scripts/offline_autonomy.sh -m scripts.assemble '외력으로 흐트러진 블록을 다시 배치해 줘' --index 39205
-bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
-```
-
-전체 복원은 Hugging Face에서 약 1.01GB를 받고 GitHub에서 이전 실험의 소스도 가져옵니다. 원본 영상은 `../task`, 외부 코드는 `../VLA`에 저장합니다. 이름이 같은 파일의 내용이 다르면 중단합니다. 다음 명령은 전체 자료와 기존 실험 기록을 대조합니다.
-
-```bash
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py all
-.venv/bin/python scripts/fetch_p1.py --check all
-bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
-```
-
-## 학습 재현
-
-전체 복원 후 별도 학습 환경에서 아래 명령을 실행합니다. 학습 결과는 새 경로에 저장합니다.
-
-```bash
-uv venv --python 3.11 .venv-train
-uv pip install --python .venv-train/bin/python -r scripts/requirements-dm05.txt
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv-train/bin/python -m assembly.unified_train --output rerun/base.npz
-bash scripts/offline_autonomy.sh -m assembly.adapt --source rerun/base.npz --output rerun/unified.npz --jobs 4
-cmp rerun/unified.npz runs/autonomy/unified.npz
-```
-
-## 이전 실험 복원
-
-`all`과 `legacy`는 [고정한 버전](release/vla.json)의 PocketDP3와 OpenDM 소스 85개도 GitHub에서 `../VLA`로 복원합니다. `--check`는 네트워크 없이 각 파일을 검사합니다. 위 학습 환경을 설치했다면 다음 명령으로 이전 단팔·양팔 시연을 실행할 수 있습니다.
-
-```bash
-ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headless
-```
-
-이 두 시연은 AprilTag를 사용합니다. 선택 사항인 [OpenDM 한국어 지시 검사](README_CAMPAIGN.md)는 BF16 지원 CUDA GPU와 [Dexmal의 DM0.5 원본 가중치](https://huggingface.co/Dexmal/DM05/tree/5cd18734814abb075a9ccfd9ad6d16777b5cf10e) 약 11GB가 필요합니다. `.venv-train/bin/python -m assembly.dm05`로 따로 받습니다.
-
-## 문서와 한계
-
-카메라 보정, 알려진 부품의 색상·형상, 제한된 한국어 문법을 전제로 합니다. 실물 A0912의 성능이나 임의의 새 조립 작업에 대한 일반화는 검증하지 않았습니다. 실제 이전 시 조명, 마찰, 가림, 제어 주기와 카메라 지연을 다시 측정해야 합니다.
-
-- [아키텍처와 데이터 흐름](docs/diagrams/ko.md) · [한국어 PDF](docs/diagrams/p1-ko.pdf) · [English PDF](docs/diagrams/p1-en.pdf)
-- [독립 실행, 판정 기준과 실패 분석](AUTONOMY.md) · [실험 계획](architecture/autonomy-spec.md)
-- [이전 실험 실행법](README_CAMPAIGN.md) · [PocketDP3, OpenDM, ACT, UMI와 실물 이전](CAMPAIGN.md)
+- [시스템 도해](docs/diagrams/ko.md) · [한국어 PDF](docs/diagrams/p1-ko.pdf) · [English PDF](docs/diagrams/p1-en.pdf)
+- [독립 실행과 실패 분석](AUTONOMY.md) · [실험 설계](architecture/autonomy-spec.md)
+- [이전 실험 실행법](README_CAMPAIGN.md) · [실물 이전 검토](CAMPAIGN.md)
 
 ## 출처
 
-p1은 [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA)의 [양팔 조립 실험](README_4.0.1.md)을 바탕으로 개발했습니다. 이 프로젝트에서 [한국어 작업 계획](assembly/mission.py), [통합 정책 학습](assembly/unified_train.py), [센서 오차 보정](assembly/adapt.py), [시뮬레이션 검증](assembly/autonomy_eval.py)을 구현했습니다.
+Multiple Loops는 [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA)의 [양팔 조립 실험](README_4.0.1.md)을 바탕으로 개발했습니다. 이 프로젝트에서 [한국어 작업 계획](assembly/mission.py), [통합 정책 학습](assembly/unified_train.py), [센서 오차 보정](assembly/adapt.py), [시뮬레이션 검증](assembly/autonomy_eval.py)을 구현했습니다.
 
 ### 시뮬레이션과 데이터
 
-| 원본 | p1에서 사용한 부분 |
+| 원본 | 프로젝트에서 활용한 부분 |
 |---|---|
 | [Google DeepMind · MuJoCo](https://github.com/google-deepmind/mujoco) | [물리 시뮬레이션과 카메라 렌더링](assembly/workcell.py) |
 | [Doosan Robotics · A0912](https://github.com/DoosanRobotics/doosan-robot2/tree/8a17c43590f30ed21b229fa9beb0047e66def641/dsr_description2) · [라이선스](models/doosan-robot2/LICENSE) | 제조사의 URDF와 STL을 사용해 [로봇팔과 그리퍼를 결합](assembly/robot_model.py)했습니다. |
@@ -241,8 +389,4 @@ p1은 [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA)의 [양팔 
 
 ### 데이터 처리와 그림 설계
 
-- **SPHEREx**　[Crill 외, Sky Simulator 그림 1](https://arxiv.org/abs/2505.24856v1)의 입출력 구분, [Bock 외, Satellite Mission 그림 14](https://arxiv.org/abs/2511.02985v2)의 단계별 산출물, [Akeson 외, Processing Pipeline 그림 1](https://arxiv.org/abs/2511.15823v2)의 병렬 보정 경로를 참고했습니다. [L0–L4의 로봇 데이터와 검사 기준](docs/diagrams/ko.md#spherex-설계-참고자료)은 p1에서 정의했습니다.
-
----
-
-**Author: Kyung-Bo Kim**
+- **SPHEREx**　[Crill 외, Sky Simulator 그림 1](https://arxiv.org/abs/2505.24856v1)의 입출력 구분, [Bock 외, Satellite Mission 그림 14](https://arxiv.org/abs/2511.02985v2)의 단계별 산출물, [Akeson 외, Processing Pipeline 그림 1](https://arxiv.org/abs/2511.15823v2)의 병렬 보정 경로를 참고했습니다. [L0–L4의 로봇 데이터와 검사 기준](docs/diagrams/ko.md#spherex-설계-참고자료)은 이 프로젝트에서 정의했습니다.

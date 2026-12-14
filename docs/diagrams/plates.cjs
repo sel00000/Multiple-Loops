@@ -72,12 +72,6 @@ module.exports = function plates({lang,samples,table,pair,suite,friction,adapt,f
     put('</clipPath><image x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+
       '" preserveAspectRatio="xMidYMid slice" href="'+photos[key]+'" clip-path="url(#'+clip+')"/>')
   }
-  // Original p1 mark, a continuous stem on the lower-case p and a split baseline.
-  function logo(x,y,s) {
-    put('<g transform="translate('+x+' '+y+') scale('+s+')" fill="'+mint+'">'+
-      '<path fill-rule="evenodd" d="M0 1 H5 V2 H6 V5 H5 V6 H2 V8 H0 Z M2 2.5 V4.5 H4.3 V2.5 Z"/>'+
-      '<path d="M8 0 H10 V5 H11.5 V6 H7 V5 H8.25 V2 H6.9 V1 H8 Z"/></g>')
-  }
   // Icons use a local 40 × 40 coordinate system.
   function icon(type,x,y,c) {
     const paths={
@@ -105,8 +99,13 @@ module.exports = function plates({lang,samples,table,pair,suite,friction,adapt,f
     rect(0,0,w,h,white)
     const top=narrow?88:108
     rect(0,0,w,top,navy)
-    logo(narrow?20:39,narrow?24:28,narrow?5.5:7.4)
-    const left=narrow?101:164
+    if (narrow) {
+      text(18,39,'Multiple',22,91,mint,760)
+      text(18,63,'Loops',22,91,mint,760)
+    } else {
+      text(38,66,'Multiple Loops',34,243,mint,760)
+    }
+    const left=narrow?124:310
     line('M'+left+' 23 V'+(top-23),'#496178')
     text(left+(narrow?20:36),narrow?56:70,title,narrow?35:46,w-left-(narrow?40:684),white,760)
     if(!narrow) right(w-40,65,subtitle,26,590,mint,650)
@@ -200,8 +199,8 @@ module.exports = function plates({lang,samples,table,pair,suite,friction,adapt,f
   }
   function architecture() {
     start('architecture',t('모델 아키텍처','Model architecture'),
-      t('p1은 한국어 지시를 세 제어 경로로 나눕니다. 단팔 조립과 큐브 조작은 결과를 다시 관측하고, 양팔 동시 삽입은 첫 관측으로 동작을 결정합니다.',
-        'p1 routes Korean commands to three controllers. Single-arm assembly and cube handling use feedback. Paired insertion uses only the initial observation.'),
+      t('한국어 지시에 따라 세 제어 경로 중 하나를 선택합니다. 단팔 조립과 큐브 조작은 결과를 다시 관측하고, 양팔 동시 삽입은 첫 관측으로 동작을 결정합니다.',
+        'Multiple Loops routes Korean commands to three controllers. Single-arm assembly and cube handling use feedback. Paired insertion uses only the initial observation.'),
       narrow?552:1560,narrow?2800:1220,'Doosan A0912  ×  Robotiq 2F-85    /    MuJoCo 4.1.0')
     const left=t('한국어 지시','Korean command'), weight=t('고정 가중치','Frozen weights')
     const route=t('작업 선택','Task selection'), detail=t('문법 검사 · 34개 의도 분류','Goal grammar · 34 intent classes')
@@ -318,7 +317,7 @@ module.exports = function plates({lang,samples,table,pair,suite,friction,adapt,f
     const count=table.episodes+pair.episodes, nFrames=(table.frames_verified+pair.frames_verified).toLocaleString('en-US')
     const totals=t('시연 '+count+'개   /   '+nFrames+'프레임',count+' demonstrations   /   '+nFrames+' frames')
     const detail=t('단팔과 양팔의 시연을 서로 다른 주기로 기록해 각각 학습합니다. 센서 보정을 검증하고 가중치를 고정한 뒤 정해진 배치에서 평가합니다.',
-      'Each rig retains its own sampling rate. p1 combines the fitted policies, validates a sensor correction and freezes the weights for evaluation.')
+      'Each rig retains its own sampling rate. The system combines the fitted policies, validates a sensor correction and freezes the weights for evaluation.')
     start('pipeline',t('데이터 파이프라인','Data pipeline'),detail,narrow?680:1560,narrow?2330:1380,totals)
     const from={ko:'한국어 예문 · 시간 곡선', en:'Korean prompts · timing curves'}[lang]
     const total=t('보정 전 정책','Base policy')
@@ -394,8 +393,8 @@ module.exports = function plates({lang,samples,table,pair,suite,friction,adapt,f
       line('M632 1184 V1282','#597085')
       score(674,1203,378,friction.passed,complete)
       score(1106,1203,380,fast,clock)
-      text(36,1354,t('L0–L4는 SPHEREx의 처리 단계를 p1의 로봇 데이터에 맞게 정의한 것입니다.',
-        'L0–L4 adapt the SPHEREx processing levels to p1 robot data.'),23,1320,slate,560)
+      text(36,1354,t('L0–L4는 SPHEREx의 처리 단계를 이 프로젝트의 로봇 데이터에 맞게 정의한 것입니다.',
+        'L0–L4 adapt the SPHEREx processing levels to the robot demonstrations.'),23,1320,slate,560)
       right(1524,1354,'02 / 04',24,135,slate,650,true)
     } else {
       mid(340,130,totals,29,635,ink,680)

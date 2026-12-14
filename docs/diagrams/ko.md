@@ -1,10 +1,10 @@
-# p1 · 시스템 도해
+# Multiple Loops · 시스템 도해
 
 [English](en.md) · [발표용 PDF](p1-ko.pdf) · [처음으로](../../README.md)
 
 ## 1. 모델 아키텍처
 
-p1은 한국어 지시를 세 제어 경로로 나눕니다. 단팔 조립과 큐브 조작은 결과를 다시 관측하고, 양팔 동시 삽입은 첫 관측으로 동작을 결정합니다.
+한국어 지시에 따라 세 제어 경로 중 하나를 선택합니다. 단팔 조립과 큐브 조작은 결과를 다시 관측하고, 양팔 동시 삽입은 첫 관측으로 동작을 결정합니다.
 
 <a href="ko/architecture.png"><picture><source media="(max-width: 740px)" srcset="ko/architecture-mobile.png"><img width="100%" src="ko/architecture.png" alt="모델 아키텍처"></picture></a>
 
@@ -17,7 +17,7 @@ p1은 한국어 지시를 세 제어 경로로 나눕니다. 단팔 조립과 �
 ```mermaid
 flowchart TD
     accTitle: 모델 아키텍처
-    accDescr: p1은 한국어 지시를 세 제어 경로로 나눕니다. 단팔 조립과 큐브 조작은 결과를 다시 관측하고, 양팔 동시 삽입은 첫 관측으로 동작을 결정합니다.
+    accDescr: 한국어 지시에 따라 세 제어 경로 중 하나를 선택합니다. 단팔 조립과 큐브 조작은 결과를 다시 관측하고, 양팔 동시 삽입은 첫 관측으로 동작을 결정합니다.
     command["한국어 지시"] --> dispatch["scripts.assemble"]
     weights["unified.npz + JSON"] --> dispatch
     dispatch --> table["단팔 · RGB-D · 두 정책 일치"]
@@ -122,13 +122,13 @@ flowchart TD
 
 ## SPHEREx 설계 참고자료
 
-세 논문의 도식에서 입력과 출력, 병렬 처리, 보정과 검증의 배치를 참고했습니다. 아래의 [L0–L4 정의](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙)는 p1의 로봇 데이터에 맞춘 것입니다.
+세 논문의 도식에서 입력과 출력, 병렬 처리, 보정과 검증의 배치를 참고했습니다. 아래의 [L0–L4 정의](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙)는 이 프로젝트의 로봇 데이터에 맞춘 것입니다.
 
 - [The SPHEREx Sky Simulator · Fig. 1](https://arxiv.org/abs/2505.24856v1) — 관측 입력, 시뮬레이터 모듈, 산출물을 분리했습니다.
 - [The SPHEREx Satellite Mission · Fig. 14](https://arxiv.org/abs/2511.02985v2) — 처리 단계마다 남는 자료를 표시했습니다.
 - [The SPHEREx Image and Spectrophotometry Processing Pipeline · Fig. 1](https://arxiv.org/abs/2511.15823v2) — 병렬 입력과 보정 경로를 구분했습니다.
 
-| 단계 | p1 산출물 | 확인 기준 |
+| 단계 | 산출물 | 확인 기준 |
 |---|---|---|
 | L0 | 단팔 RGB-D와 양팔 RGB, 관절 상태, 행동 | 시연별 출처와 원본 보존 |
 | L1 | 10 Hz 단팔과 25 Hz 양팔 에피소드 | 시각, 프레임 순서, 에피소드 경계 |

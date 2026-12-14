@@ -1,4 +1,4 @@
-"""Render the README overview directly from the two p1 simulations."""
+"""Render the README overview directly from the two Multiple Loops simulations."""
 
 from scripts import autonomy_movie as movie
 from scripts.assemble import execute

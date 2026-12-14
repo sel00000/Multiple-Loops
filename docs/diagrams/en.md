@@ -1,10 +1,10 @@
-# p1 · System diagrams
+# Multiple Loops · System diagrams
 
 [한국어](ko.md) · [Presentation PDF](p1-en.pdf) · [Home](../../README.en.md)
 
 ## 1. Model architecture
 
-p1 routes Korean commands to three controllers. Single-arm assembly and cube handling use feedback. Paired insertion uses only the initial observation.
+Multiple Loops routes Korean commands to three controllers. Single-arm assembly and cube handling use feedback. Paired insertion uses only the initial observation.
 
 <a href="en/architecture.png"><picture><source media="(max-width: 740px)" srcset="en/architecture-mobile.png"><img width="100%" src="en/architecture.png" alt="Model architecture"></picture></a>
 
@@ -17,7 +17,7 @@ The executive uses character n-grams of lengths 1 through 4 to estimate intent. 
 ```mermaid
 flowchart TD
     accTitle: Model architecture
-    accDescr: p1 routes Korean commands to three controllers. Single-arm assembly and cube handling use feedback. Paired insertion uses only the initial observation.
+    accDescr: Multiple Loops routes Korean commands to three controllers. Single-arm assembly and cube handling use feedback. Paired insertion uses only the initial observation.
     command["Korean command"] --> dispatch["scripts.assemble"]
     weights["unified.npz + JSON"] --> dispatch
     dispatch --> table["Single arm · RGB-D · policy agreement"]
@@ -37,7 +37,7 @@ flowchart TD
 
 ## 2. Data pipeline
 
-Each rig retains its own sampling rate. p1 combines the fitted policies, validates a sensor correction and freezes the weights for evaluation.
+Each rig retains its own sampling rate. The system combines the fitted policies, validates a sensor correction and freezes the weights for evaluation.
 
 <a href="en/pipeline.png"><picture><source media="(max-width: 740px)" srcset="en/pipeline-mobile.png"><img width="100%" src="en/pipeline.png" alt="Data pipeline"></picture></a>
 
@@ -50,7 +50,7 @@ The RGB frames come from single-arm solar panel episode 24 and paired insertion 
 ```mermaid
 flowchart TD
     accTitle: Data pipeline
-    accDescr: Each rig retains its own sampling rate. p1 combines the fitted policies, validates a sensor correction and freezes the weights for evaluation.
+    accDescr: Each rig retains its own sampling rate. The system combines the fitted policies, validates a sensor correction and freezes the weights for evaluation.
     single["L0 · 48 single-arm demos"] --> t1["L1 · 10 Hz"]
     dual["L0 · 96 dual-arm demos"] --> p1["L1 · 25 Hz"]
     t1 --> t2["L2 · Depth and joint limits"]
@@ -122,13 +122,13 @@ flowchart TD
 
 ## SPHEREx design references
 
-Three SPHEREx figures informed the layout of inputs, outputs, parallel paths and calibration. The [L0–L4 definitions](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙) below are specific to p1 robot data.
+Three SPHEREx figures informed the layout of inputs, outputs, parallel paths and calibration. The [L0–L4 definitions](../../architecture/learning_math.md#4-spherex에서-가져온-데이터-처리-원칙) below are specific to these robot demonstrations.
 
 - [The SPHEREx Sky Simulator · Fig. 1](https://arxiv.org/abs/2505.24856v1) — Separate inputs, simulation modules and outputs.
 - [The SPHEREx Satellite Mission · Fig. 14](https://arxiv.org/abs/2511.02985v2) — Identify the products retained at each processing level.
 - [The SPHEREx Image and Spectrophotometry Processing Pipeline · Fig. 1](https://arxiv.org/abs/2511.15823v2) — Distinguish parallel data sources and calibration paths.
 
-| Level | p1 output | Check |
+| Level | Output | Check |
 |---|---|---|
 | L0 | Single-arm RGB-D, paired RGB, joint states and actions | Preserve each original and its source |
 | L1 | Episodes at 10 Hz and 25 Hz | Timestamps, frame order and episode boundaries |
@@ -147,4 +147,4 @@ npm ci
 CHROME_BIN="$(command -v chromium)" node render.cjs
 ```
 
-To refresh the observations, restore the model and demos and run `python -m scripts.diagram_samples` from the repository root in the [training environment](../../README.en.md#reproduce-training), then render again. The [collector](../../scripts/diagram_samples.py) checks two expert episode hashes and two successful simulation runs. Final frames for tasks 27 and 38 come from the [task gallery](../tasks/en.md).
+To refresh the observations, restore the model and demos and run `python -m scripts.diagram_samples` from the repository root in the [training environment](../../README.en.md#training), then render again. The [collector](../../scripts/diagram_samples.py) checks two expert episode hashes and two successful simulation runs. Final frames for tasks 27 and 38 come from the [task gallery](../tasks/en.md).

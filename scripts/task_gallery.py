@@ -1,4 +1,4 @@
-"""Replay p1 in MuJoCo and render the poses observed during each verified run."""
+"""Replay Multiple Loops in MuJoCo and render the poses observed during each verified run."""
 
 import argparse
 import hashlib
