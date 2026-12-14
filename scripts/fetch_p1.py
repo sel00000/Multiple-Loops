@@ -1,4 +1,4 @@
-"""Restore pinned p1 artifacts and, for legacy/all, the two upstream source trees."""
+"""Restore pinned Multiple Loops artifacts and, for legacy/all, the two upstream source trees."""
 
 import argparse
 import hashlib
@@ -15,7 +15,7 @@ from tempfile import TemporaryDirectory
 from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = "sel0000/p1"
+REPO = "sel0000/Multiple-Loops"
 VLA = {
     "jhz1192/PocketDP3": ("Diffusion_Policy-PocketDP3-main", 39),
     "dexmal/opendm": ("VLA-opendm-main", 46),

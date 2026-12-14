@@ -23,7 +23,7 @@ bash scripts/offline_autonomy.sh -m scripts.assemble '작업대의 부품 세 �
 
 ## GitHub에서 이전 실험 복원하기
 
-[빠른 시작](README.md#빠른-시작)에 따라 로그인한 뒤 저장소 루트에서 실행합니다. `legacy`는 시연 가중치와 [PocketDP3·OpenDM의 버전별 파일](release/vla.json)을 복원합니다. 전체 학습 데이터와 `task` 영상도 필요하면 `legacy` 대신 `all`을 사용합니다.
+[설치 안내](README.md#installation)에 따라 저장소를 복제한 뒤 루트에서 실행합니다. 로그인은 필요 없습니다. `legacy`는 시연 가중치와 [PocketDP3·OpenDM의 버전별 파일](release/vla.json)을 복원합니다. 전체 학습 데이터와 `task` 영상도 필요하면 `legacy` 대신 `all`을 사용합니다.
 
 ```bash
 uv venv --python 3.11 .venv-train

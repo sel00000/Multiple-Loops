@@ -43,7 +43,7 @@ flowchart TD
 
 맨 위의 영상은 단팔 패널 장착 시연 24번과 양팔 동시 삽입 시연 0번의 RGB 관측입니다. 점은 왼쪽부터 각 영상에 해당하는 시점입니다. J1은 첫 번째 관절의 실제 각도이며, 양팔은 1번 팔을 표시했습니다. 두 그래프의 축 범위가 다릅니다.
 
-[SVG](ko/pipeline.svg) · [`assembly/unified_train.py`](../../assembly/unified_train.py) · [`runs/autonomy/unified.json`](https://huggingface.co/sel0000/p1/blob/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy/unified.json) · [`results/campaign/lerobot.json`](../../results/campaign/lerobot.json) · [`results/campaign/lerobot_pair.json`](../../results/campaign/lerobot_pair.json)
+[SVG](ko/pipeline.svg) · [`assembly/unified_train.py`](../../assembly/unified_train.py) · [`runs/autonomy/unified.json`](https://huggingface.co/sel0000/Multiple-Loops/blob/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy/unified.json) · [`results/campaign/lerobot.json`](../../results/campaign/lerobot.json) · [`results/campaign/lerobot_pair.json`](../../results/campaign/lerobot_pair.json)
 
 <details><summary>수정 가능한 Mermaid 흐름도</summary>
 

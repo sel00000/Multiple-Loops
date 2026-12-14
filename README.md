@@ -5,12 +5,12 @@
   <img src="docs/banners/telepix-ko.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship 과제 (로봇 Physical AI 엔지니어)">
 </picture>
 
-# p1
+# Multiple Loops
 
 [한국어](README.md) · [English](README.en.md)
 
-[![Hugging Face Model](docs/badges/model.svg)](https://huggingface.co/sel0000/p1)
-[![Hugging Face Dataset](docs/badges/data.svg)](https://huggingface.co/datasets/sel0000/p1)
+[![Hugging Face Model](docs/badges/model.svg)](https://huggingface.co/sel0000/Multiple-Loops)
+[![Hugging Face Dataset](docs/badges/data.svg)](https://huggingface.co/datasets/sel0000/Multiple-Loops)
 [![26 tasks](docs/badges/tasks.svg)](docs/tasks/ko.md)
 [![Results PDF](docs/badges/report.svg)](results/autonomy/A0912-autonomy.pdf)
 
@@ -136,24 +136,26 @@
 
 GitHub에는 코드와 검증 기록을, Hugging Face에는 학습 가중치와 데이터를 저장합니다. [파일 목록과 SHA-256](release/p1.json)에 두 저장소의 버전을 고정했습니다.
 
-`runtime`, `training`, `legacy`는 로그인 없이 받을 수 있습니다. 데이터셋이 비공개인 동안에는 `demos`, `task`, `extra` 또는 `all`을 받기 전에 읽기 권한이 있는 계정으로 `uvx --from huggingface_hub==1.33.0 hf auth login`을 실행하세요.
+모델과 데이터셋은 모든 그룹을 로그인 없이 받을 수 있습니다.
 
 | 다운로드 그룹 | 내용 | 용량 |
 |---|---|---:|
-| [`runtime`](https://huggingface.co/sel0000/p1/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 기본 추론용 `unified.npz`와 JSON | 0.93 MB |
-| [`training`](https://huggingface.co/sel0000/p1/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 보정 전 모델과 양팔 시간 곡선 | 1.11 MB |
-| [`legacy`](https://huggingface.co/sel0000/p1/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/table) | PocketDP3, ACT, 의도 분류기 등 | 16.93 MB |
-| [`demos`](https://huggingface.co/datasets/sel0000/p1/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 두 LeRobot v3 학습 데이터셋 | 614.91 MB |
-| [`task`](https://huggingface.co/datasets/sel0000/p1/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 원본 참조 영상 26개 | 105.82 MB |
-| [`extra`](https://huggingface.co/datasets/sel0000/p1/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 원시 에피소드와 추가 실행 기록 | 271.27 MB |
+| [`runtime`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 기본 추론용 `unified.npz`와 JSON | 0.93 MB |
+| [`training`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 보정 전 모델과 양팔 시간 곡선 | 1.11 MB |
+| [`legacy`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/table) | PocketDP3, ACT, 의도 분류기 등 | 16.93 MB |
+| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 두 LeRobot v3 학습 데이터셋 | 614.91 MB |
+| [`task`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 원본 참조 영상 26개 | 105.82 MB |
+| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 원시 에피소드와 추가 실행 기록 | 271.27 MB |
+
+<a name="installation"></a>
 
 ## 빠른 시작
 
 Linux x86-64 또는 WSL Ubuntu에서 Python 3.11, `uv`, Git, EGL과 `libseccomp.so.2`를 준비합니다. GitHub와 Hugging Face에 로그인하지 않고도 코드를 받고 기본 시연을 실행할 수 있습니다.
 
 ```bash
-git clone https://github.com/sel00000/p1.git
-cd p1
+git clone https://github.com/sel00000/Multiple-Loops.git
+cd Multiple-Loops
 uv venv --python 3.11 .venv
 uv pip install --python .venv/bin/python -r scripts/requirements-autonomy.txt
 uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_p1.py
@@ -223,7 +225,7 @@ p1은 [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA)의 [양팔 
 | [MuJoCo Menagerie · Robotiq 2F-85](https://github.com/google-deepmind/mujoco_menagerie/tree/c78175e250ba36b0c131b8886bdce64eb77bb22a/robotiq_2f85) · [라이선스](models/mujoco_menagerie/robotiq_2f85/LICENSE) | 그리퍼 형상, 관절, 개폐 구동부를 [조립 모델](models/a0912_2f85_from_urdf.xml)에 반영했습니다. |
 | Portland State Aerospace Society · [OreSat 구조체](https://github.com/oresat/oresat-structure/tree/4c02299f908e8b60afd23ca562b4ec418d51ce56) · [태양전지판](https://github.com/oresat/oresat-solar-hardware/tree/2be97dc431706d57386c4c4c96ae98f98445a45f/solar-module-1u-gaas) | 1U 위성과 패널의 외형을 변환했습니다. [원본 설계, 물리 속성 가정과 이용 조건](models/oresat_1u/README.md) |
 | [Hugging Face · LeRobotDataset v3](https://huggingface.co/docs/lerobot/en/lerobot-dataset-v3) | MuJoCo에서 생성한 전문가 시연을 [단팔 48개](assembly/lerobot_data.py)와 [양팔 96개](assembly/fit_lerobot.py)로 나누어 저장하고 다시 읽어 검증했습니다. |
-| [프로젝트 제공 영상 26개](https://huggingface.co/datasets/sel0000/p1/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 영상에서 색상과 목표 배치를 읽어 [평가 과제](assembly/transfer_cases.py)로 옮겼습니다. 동작 학습에서는 제외했습니다. |
+| [프로젝트 제공 영상 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 영상에서 색상과 목표 배치를 읽어 [평가 과제](assembly/transfer_cases.py)로 옮겼습니다. 동작 학습에서는 제외했습니다. |
 | [RLWRLD · DexBench](https://github.com/RLWRLD/DexBench/tree/dd7630f87bf8ab34a16ee1ab12bf738836060ff8) · [고지](Benchmark/DexBench-main/NOTICE) · [라이선스](Benchmark/DexBench-main/source/dexbench_arena/LICENSE) | v1 채점 코드와 m1·m2 공간 조건을 사용했습니다. [A0912용 변환과 원본 해시](Benchmark/autodex/README.md)를 확인할 수 있습니다. 240회 결과는 로컬 평가입니다. |
 
 ### 학습 방법과 별도 실험

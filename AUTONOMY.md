@@ -11,7 +11,7 @@
 WSL에서 창 없이 네트워크 차단까지 강제하려면 아래처럼 실행한다. 명령별로 별도 프로세스가 시작된다. 작업 이름, 체크포인트 이름이나 정답 좌표를 전달할 필요가 없다.
 
 ```bash
-# p1 저장소 루트에서 실행
+# Multiple Loops 저장소 루트에서 실행
 bash scripts/autonomous_demo.sh --headless
 bash scripts/offline_autonomy.sh -m scripts.assemble '작업대의 부품 세 개를 모두 조립해 줘' --world examples/autonomy/sensors.json --index 913
 bash scripts/offline_autonomy.sh -m scripts.assemble '위성 본체를 결합하고 태양광 패널을 장착한 다음 커넥터를 끼워 줘' --index 0
@@ -47,7 +47,7 @@ bash scripts/offline_autonomy.sh -m scripts.assemble '네 큐브를 교차로 �
 
 ## task 폴더와 마찰 파지
 
-[원본 26개](https://huggingface.co/datasets/sel0000/p1/tree/main/task)는 동영상이다. [과제 정의](assembly/transfer_cases.py)에 부품 색상·층·목표 관계를 수동으로 옮겼다. 각 영상의 SHA-256과 이름은 [기록](results/autonomy/suite/report.json)의 `clips`에 있다. 원본 영상과 같은 초기 상태나 카메라 궤적을 정밀 복원했다는 의미는 없다. 목표는 별도로 렌더링한 RGB-D 또는 사용자가 준 참조 프레임으로 제시한다. 번호별 장면을 선택하고 부품 중심과 장애물은 실제 렌더링한 관측에서 찾는다.
+[원본 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task)는 동영상이다. [과제 정의](assembly/transfer_cases.py)에 부품 색상·층·목표 관계를 수동으로 옮겼다. 각 영상의 SHA-256과 이름은 [기록](results/autonomy/suite/report.json)의 `clips`에 있다. 원본 영상과 같은 초기 상태나 카메라 궤적을 정밀 복원했다는 의미는 없다. 목표는 별도로 렌더링한 RGB-D 또는 사용자가 준 참조 프레임으로 제시한다. 번호별 장면을 선택하고 부품 중심과 장애물은 실제 렌더링한 관측에서 찾는다.
 
 1. 이전 `assembly.autonomous`의 큐브 제어기는 양쪽 손가락 압력을 확인한 뒤 임시 고정을 사용했다. [보조만 제거한 대조군](results/autonomy/constraints.json)에서 20개 큐브 과제 모두 들기 실패, 버튼만 4/4였다. 이전 수치 24/24 및 120초 이내 22/24는 이 보조 경로의 결과다.
 2. [새 제어기](scripts/friction.py)는 보이는 여유 공간을 기준으로 손목을 돌리고, 잡는 높이·개구 폭과 임시 적치 위치를 정한다. 매 이송 뒤 장면을 다시 읽고 지지 관계와 장애물을 계산한다. 80mm 큐브를 85mm 그리퍼로 집는다. 운반 중 2ms 물리 갱신마다 양쪽 패드에 양의 접촉력이 유지돼야 한다. 충돌과 압력 상실을 실패로 기록한다.

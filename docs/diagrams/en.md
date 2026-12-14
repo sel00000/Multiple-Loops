@@ -43,7 +43,7 @@ Each rig retains its own sampling rate. p1 combines the fitted policies, validat
 
 The RGB frames come from single-arm solar panel episode 24 and paired insertion episode 0. Dots mark these frames in order. J1 is the measured first joint angle, using arm 1 for the pair. The two plots use different scales.
 
-[SVG](en/pipeline.svg) · [`assembly/unified_train.py`](../../assembly/unified_train.py) · [`runs/autonomy/unified.json`](https://huggingface.co/sel0000/p1/blob/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy/unified.json) · [`results/campaign/lerobot.json`](../../results/campaign/lerobot.json) · [`results/campaign/lerobot_pair.json`](../../results/campaign/lerobot_pair.json)
+[SVG](en/pipeline.svg) · [`assembly/unified_train.py`](../../assembly/unified_train.py) · [`runs/autonomy/unified.json`](https://huggingface.co/sel0000/Multiple-Loops/blob/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy/unified.json) · [`results/campaign/lerobot.json`](../../results/campaign/lerobot.json) · [`results/campaign/lerobot_pair.json`](../../results/campaign/lerobot_pair.json)
 
 <details><summary>Editable Mermaid flowchart</summary>
 
