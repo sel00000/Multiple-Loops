@@ -24,6 +24,7 @@
 
 <p>
   <a href="#demo">시연</a> &middot;
+  <a href="#시뮬레이션-환경">환경</a> &middot;
   <a href="#installation"><strong>설치</strong></a> &middot;
   <a href="#data">데이터</a> &middot;
   <a href="#training">학습</a> &middot;
@@ -81,12 +82,28 @@
 
 ## 구현과 재현
 
+### 시뮬레이션 환경
+
+아래 PC에서 [단팔·양팔 기본 시연](scripts/autonomous_demo.sh)을 창 없이 실행했습니다. **MuJoCo 물리 계산, 정책 추론, 카메라 렌더링을 모두 CPU에서 처리했습니다.**
+
+| 항목 | 시뮬레이션에 사용한 PC |
+|---|---|
+| 운영체제 | Windows 11 Pro 25H2 |
+| CPU | Intel Core i5-13400 · 10코어 16스레드 |
+| 메모리 | PC 32 GB · WSL 2에서 인식한 메모리 약 15.5 GiB |
+| GPU | NVIDIA GeForce RTX 4060 · VRAM 8 GB |
+| Linux 환경 | WSL 2 · Ubuntu 26.04.1 LTS (x86-64) |
+| 실행 환경 | Python 3.11.18 · MuJoCo 4.1.0 · NumPy 2.4.5 |
+| [헤드리스 렌더링](scripts/offline_autonomy.sh) | EGL · Mesa 26.0.8 · llvmpipe |
+
+RTX 4060은 [OpenDM DM0.5로 한국어 명령을 추가 검증한 실험](results/autonomy/dm05-triplet.json)에 사용했습니다. 기본 시연에는 GPU가 필요 없습니다.
+
 <a id="빠른-시작"></a>
 <a id="installation"></a>
 
 ### 설치
 
-**Linux x86-64 또는 WSL Ubuntu**에서 Git, [uv](https://docs.astral.sh/uv/), EGL, `libseccomp.so.2`를 준비하세요. 아래 명령으로 Python 3.11 환경을 만들고 [MuJoCo 4.1.0과 실행 패키지](scripts/requirements-autonomy.txt)를 설치한 뒤 두 시연을 실행합니다. 로그인이나 GPU 없이 실행할 수 있습니다.
+**Linux x86-64 또는 WSL Ubuntu**에서 Git, [uv](https://docs.astral.sh/uv/), EGL, `libseccomp.so.2`를 준비하세요. 아래 명령으로 Python 3.11 환경을 만들고 [MuJoCo 4.1.0과 실행 패키지](scripts/requirements-autonomy.txt)를 설치한 뒤 두 시연을 실행합니다. 로그인은 필요 없습니다.
 
 ```bash
 git clone https://github.com/sel00000/Multiple-Loops.git

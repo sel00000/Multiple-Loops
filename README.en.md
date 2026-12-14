@@ -24,6 +24,7 @@
 
 <p>
   <a href="#demo">Demo</a> &middot;
+  <a href="#simulation-environment">System</a> &middot;
   <a href="#installation"><strong>Install</strong></a> &middot;
   <a href="#data">Data</a> &middot;
   <a href="#training">Train</a><br>
@@ -79,6 +80,22 @@ When the instruction specifies only a count, such as “assemble all three parts
 | Can it reach the goals from the clips across three layouts? | **72/72** completed, **51/72** within 120 s | [Trial log](results/autonomy/friction.json) · [Scoring](#results) |
 
 ## Implementation and reproduction
+
+### Simulation environment
+
+We ran the [single-arm and dual-arm demos](scripts/autonomous_demo.sh) headlessly on the PC below. **The CPU handled MuJoCo physics, policy inference and camera rendering.**
+
+| Component | Test system |
+|---|---|
+| Host OS | Windows 11 Pro 25H2 |
+| CPU | Intel Core i5-13400 · 10 cores, 16 threads |
+| Memory | 32 GB installed · about 15.5 GiB visible to WSL 2 |
+| GPU | NVIDIA GeForce RTX 4060 · 8 GB VRAM |
+| Linux environment | WSL 2 · Ubuntu 26.04.1 LTS (x86-64) |
+| Runtime | Python 3.11.18 · MuJoCo 4.1.0 · NumPy 2.4.5 |
+| [Headless rendering](scripts/offline_autonomy.sh) | EGL · Mesa 26.0.8 · llvmpipe |
+
+We used the RTX 4060 for the [optional OpenDM DM0.5 check of Korean instructions](results/autonomy/dm05-triplet.json). The default demos run without a GPU.
 
 <a id="quick-start"></a>
 
