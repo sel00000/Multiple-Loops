@@ -88,7 +88,6 @@
 
 | 항목 | 시뮬레이션에 사용한 PC |
 |---|---|
-| 운영체제 | Windows 11 Pro 25H2 |
 | CPU | Intel Core i5-13400 · 10코어 16스레드 |
 | 메모리 | PC 32 GB · WSL 2에서 인식한 메모리 약 15.5 GiB |
 | GPU | NVIDIA GeForce RTX 4060 · VRAM 8 GB |
