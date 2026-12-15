@@ -18,14 +18,6 @@ from .transfer_cases import CASES
 from .transfer_rig import CHECKPOINT
 
 
-def catalog(folder):
-    files = sorted(folder.glob("*.mp4"))
-    by_id = {f.name.split("_", 1)[0]: f for f in files}
-    if len(by_id) != len(files) or set(by_id) != set(CASES):
-        raise ValueError(f"task catalogue mismatch in {folder}: {set(by_id) ^ set(CASES)}")
-    return by_id
-
-
 def video_trial(job):
     from .vision_task import run
 
@@ -91,7 +83,6 @@ def main():
     p.add_argument("experiment", choices=("video", "pair"))
     p.add_argument("--jobs", type=int, default=4)
     p.add_argument("--trials", type=int, default=10)
-    p.add_argument("--task-folder", type=Path, default=ROOT.parent / "task")
     p.add_argument("--dataset", type=Path, default=FOLDER / "lerobot")
     p.add_argument("--output", type=Path, default=ROOT / "results/campaign")
     args = p.parse_args()
@@ -100,8 +91,7 @@ def main():
     args.output.mkdir(exist_ok=True, parents=True)
     report = {"mujoco": mj.__version__}
     if args.experiment == "video":
-        files = catalog(args.task_folder)
-        report.update(clips={k: v.name for k, v in files.items()}, motion_sha256=digest(CHECKPOINT))
+        report.update(motion_sha256=digest(CHECKPOINT))
         jobs = [(k, 0) for k in CASES] + [(k, 8801) for k, c in CASES.items() if c.scored]
         fn = video_trial
     else:

@@ -169,8 +169,8 @@
     "assembly/adapt.py": "0af61f022531c17a637712ea26181d19e85af87352c093ff031569afe3242f69",
     "assembly/apriltag.py": "00737ada10429e19828c616b4e3fb38eb36337ae223a262c3af7e6391a986bf6",
     "assembly/autonomous.py": "7ef3efcbb4d61df95dad684648213aafdd446f1f1b4d6a9b9e2cf59f9c4541d7",
-    "assembly/autonomy_eval.py": "30c600e224123d3a1c0869c3436a26f086ee94d61bcf6e96fed72b7b9a6ce8aa",
-    "assembly/campaign_dual.py": "8dc4028e04dec44ddf77e507545206dc53668e6ad2228c14cfae75479a6543ca",
+    "assembly/autonomy_eval.py": "3d10e70107c1cbf4929fefdddfa0faaae342f1f587a3cb552b811f035211e1dc",
+    "assembly/campaign_dual.py": "f7939ce8d1908fd301b8050394ec21e10873bd411206080bc0dfc4c4448753a4",
     "assembly/campaign_report.py": "a57c01dff5db7c72caf47a379623d0f76cbff046b23a010d779845519ca86559",
     "assembly/carrier.py": "4abb5ce1ab7cb12c9093bcd614c985e740c576213145fa33f2783a8502a5eaf0",
     "assembly/cell_vision.py": "d03f78b001a8ee8491d24b73fb910cd11b9d2ddcd557a9dbaa939cf2fabe338e",
@@ -253,160 +253,108 @@
     "scripts/offline_autonomy.sh": "7ba124eb742b7319b706f8ee0d3aa60cd464f0453b333e5bf884ab52368adb91",
     "scripts/airgap/sitecustomize.py": "4621284f345ddc1eadb02e68203cad650c533d1920d7dd8cc6dd6fc98a90b1ab"
   },
-  "clips": {
+  "cases": {
     "01": {
-      "file": "01_4cube_rearrangement_60fps.mp4",
-      "sha256": "9337ebde2f09dd80b97aefe3a5c8399c0516baa240cc695dca39b57acb44cdc0",
       "title": "4개 교차 재배치",
       "scored": true
     },
     "02": {
-      "file": "02_4cube_stacking_60fps.mp4",
-      "sha256": "ed33db32c1a1826b7f6870beeebfe31bb4a8cb9f415cad37543c8457393d164b",
       "title": "4단 탑",
       "scored": true
     },
     "03": {
-      "file": "03_8cube_T4_rearrangement_60fps.mp4",
-      "sha256": "01c5e07cae0bf92c82a70fa3682bb4ca7e425069d2deb8b01dbd0ad85c4045a4",
       "title": "밀집된 2단 더미 분리",
       "scored": true
     },
     "04": {
-      "file": "04_8cube_T5_stacking_60fps.mp4",
-      "sha256": "a348c611abf2c3f588994207ac091129fe59f88281ac962652aa15af8f369051",
       "title": "2단 탑 네 쌍",
       "scored": true
     },
     "06": {
-      "file": "06_puzzle4x6_T5_24press_60fps.mp4",
-      "sha256": "10d0e320ecc2a354179d736318c17f0e71bbc08700add4d97b1eb710d7c1ee35",
       "title": "4×6 퍼즐 · 24회",
       "scored": true
     },
     "07": {
-      "file": "07_zeroshot_10cube_60fps.mp4",
-      "sha256": "e84cbffec4e6dbb41c3d96e432844b1a3c48b016fc4b5382db66b2199b920cc0",
       "title": "10개 열 재배치",
       "scored": true
     },
     "08": {
-      "file": "08_handpoke_recovery_8cube_60fps.mp4",
-      "sha256": "1c3c612af9ef5e11307e438b6775c0837d38803480fd68344b0580c1d2c43f40",
       "title": "외력 후 재배치",
       "scored": true
     },
     "12": {
-      "file": "12_zeroshot_smiley_12cube_60fps.mp4",
-      "sha256": "ed529e54867b8fff2f85dbc9cd47f49a5859f84f98c680e0e879611e3bab65c7",
       "title": "12개 웃는 얼굴",
       "scored": true
     },
     "14": {
-      "file": "14_zeroshot_12cube_60fps.mp4",
-      "sha256": "32284accca0479e5ff3a08827bfa02781e1bc247b8311b50886eb40bd296e6a2",
       "title": "12개 격자 재배치",
       "scored": true
     },
     "15": {
-      "file": "15_zeroshot_16cube_60fps.mp4",
-      "sha256": "bfe6719358328666c9b14d15eb4b197b045c720d1a97f316369da3eb29c0d5c4",
       "title": "16개 격자 재배치",
       "scored": true
     },
     "16": {
-      "file": "16_zeroshot_8cube_twin_3towers_60fps.mp4",
-      "sha256": "1a8478b0720504ad0639fd5612081b0939ecabf9399186b978529cc938e5efe3",
       "title": "3단 쌍둥이 탑",
       "scored": true
     },
     "17": {
-      "file": "17_zeroshot_8cube_staircase_3221_60fps.mp4",
-      "sha256": "14bff696fd21e48dc358ee01586111928a09d77d8d98ab00dcf8d5fb810903ef",
       "title": "3·2·2·1 계단",
       "scored": true
     },
     "18": {
-      "file": "18_8cube_T2_rearrangement_60fps.mp4",
-      "sha256": "ffef0a9fa4e62f919147c8f61af1d068e0f0e8334674209370ee9f08d9d4e0d0",
       "title": "8개 · 3열 패턴",
       "scored": true
     },
     "19": {
-      "file": "19_8cube_T3_rearrangement_60fps.mp4",
-      "sha256": "4d6dd8f08ea35a7cc1f0b0fee30de5fb6f2205c4974ac94d3b850aff24b6f124",
       "title": "8개 · 엇갈림",
       "scored": true
     },
     "20": {
-      "file": "20_16cube_full_scramble_T2_60fps.mp4",
-      "sha256": "3c9b8a9b14a276f0bdc279b7ca6a8cccdb8e5610f14706b49257bd9ae729edb8",
       "title": "16개 무작위 배치",
       "scored": true
     },
     "24": {
-      "file": "24_honest_failure_16cube_T3_derangement_720p30.mp4",
-      "sha256": "55b24c8bfb1856edfc2120a20857ee3723fd1e08a324cd131d0f3627a6e2c1c4",
       "title": "16개 전 위치 교환",
       "scored": true
     },
     "27": {
-      "file": "27_zeroshot_8cube_brick_pyramid_60fps.mp4",
-      "sha256": "f4a4ddbad3c69b930210b7fbd1a222d7ead3e4e6f614eace7df2fc86d734f0d1",
       "title": "벽돌 피라미드 3·2·1",
       "scored": true
     },
     "32": {
-      "file": "32_4cube_T1_60fps.mp4",
-      "sha256": "40666f019da229b3aedfcf74121b6112863fc4c2dd4cf20f7beb6fcbaa3546fa",
       "title": "4개 · 좌우 간격",
       "scored": true
     },
     "33": {
-      "file": "33_4cube_T2_60fps.mp4",
-      "sha256": "31315df40bc110233020586c12efb26856baf099e53a54d22ba5719ac57d75f2",
       "title": "4개 · 안쪽으로",
       "scored": true
     },
     "34": {
-      "file": "34_4cube_T3_60fps.mp4",
-      "sha256": "f237180ce26f6cb336f39a2dcf36fe5e46597097e026d4b83b55099889792603",
       "title": "4개 · 쌓인 큐브 분리",
       "scored": true
     },
     "35": {
-      "file": "35_8cube_T1_60fps.mp4",
-      "sha256": "07fea76948a31c238da4bd733af3792f39584b26de9a26471bba3372814c8ca3",
       "title": "8개 · 빈칸 패턴",
       "scored": true
     },
     "36": {
-      "file": "36_puzzle4x6_T1_60fps.mp4",
-      "sha256": "586074fa6481506d49fe338863fb878c08bc69a5c830ab4e73ffb68b10bc99ab",
       "title": "4×6 퍼즐 · 혼합색",
       "scored": true
     },
     "37": {
-      "file": "37_puzzle4x6_T2_60fps.mp4",
-      "sha256": "cb444e1372a8454b083f01185b5d121dc7783847754b93a81c900c9db70b73a0",
       "title": "4×6 퍼즐 · 전체 반전",
       "scored": true
     },
     "38": {
-      "file": "38_puzzle4x6_T3_60fps.mp4",
-      "sha256": "0b49fd3924e78a041170dba4d7abea3517b00161056a7b66ac0673c4f5e2cf99",
       "title": "4×6 퍼즐 · 대각선",
       "scored": true
     },
     "41": {
-      "file": "41_random_play_puzzle4x6_15s.mp4",
-      "sha256": "c45ad5c1c280ab8645d1a07a79dde61e6dec394fbde3296c45f72cc4d8655b80",
       "title": "자유 누르기",
       "scored": false
     },
     "W0": {
-      "file": "W0_planning_trails.mp4",
-      "sha256": "0d2c5c0fdb6f50d96770d23b7245f24cf8276a77df6b21c88c69a231047d5159",
       "title": "경로 후보 비교",
       "scored": false
     }

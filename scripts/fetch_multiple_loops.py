@@ -27,7 +27,6 @@ GROUPS = {
     "training": ("model", ("runs/autonomy/", "results/earth_dual/")),
     "legacy": ("model", ("runs/table/", "results/campaign/", "results/fit/")),
     "demos": ("dataset", ("runs/table/lerobot/", "runs/fit/lerobot/")),
-    "task": ("dataset", ("task/",)),
     "extra": ("dataset", ("runs/fit/", "runs/table/train/", "runs/table/live/")),
 }
 
@@ -50,13 +49,12 @@ def plan(root, manifest, requested):
             or not re.fullmatch("[a-f0-9]{64}", item["sha256"])
             or item["bytes"] <= 0
             or name in seen
-            or (group == "task" and (not name.endswith(".mp4") or name.count("/") != 1))
         ):
             raise ValueError(f"Invalid manifest entry {name}")
         seen.add(name)
         if group not in groups:
             continue
-        target = (root.parent if group == "task" else root) / name
+        target = root / name
         if target.resolve() != target or target.is_symlink():
             raise ValueError(f"Refusing linked path {target}")
         jobs.append((item, target, revision))

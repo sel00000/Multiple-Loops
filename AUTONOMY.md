@@ -45,9 +45,9 @@ bash scripts/offline_autonomy.sh -m scripts.assemble '네 큐브를 교차로 �
 
 [기본 시험](results/autonomy/suite/report.json) · [지시문 목록](Benchmark/challenge.json) · [순서 계획](results/autonomy/novel/report.json) · [새 목표 재채점](results/autonomy/novel/unassisted.json) · [실패 학습](results/autonomy/adapt.json). 표의 실험은 일부 시나리오가 겹치므로 성공률을 합산하지 않는다. `mission.held_out()`은 개발 중 오류 분석에 사용했다. 독립 지시는 모델 출력을 보기 전에 별도 파일로 고정했으며 알려진 문법 안에서 작성했다.
 
-## task 폴더와 마찰 파지
+## 평가 과제와 마찰 파지
 
-[원본 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task)는 동영상이다. [과제 정의](assembly/transfer_cases.py)에 부품 색상·층·목표 관계를 수동으로 옮겼다. 각 영상의 SHA-256과 이름은 [기록](results/autonomy/suite/report.json)의 `clips`에 있다. 원본 영상과 같은 초기 상태나 카메라 궤적을 정밀 복원했다는 의미는 없다. 목표는 별도로 렌더링한 RGB-D 또는 사용자가 준 참조 프레임으로 제시한다. 번호별 장면을 선택하고 부품 중심과 장애물은 실제 렌더링한 관측에서 찾는다.
+[과제 정의](assembly/transfer_cases.py)에 부품 색상·층·목표 관계를 수동으로 옮겼다. 과제 이름과 채점 여부는 [기록](results/autonomy/suite/report.json)의 `cases`에 있다. 원본 영상과 같은 초기 상태나 카메라 궤적을 정밀 복원했다는 의미는 없다. 목표는 별도로 렌더링한 RGB-D 또는 사용자가 준 참조 프레임으로 제시한다. 번호별 장면을 선택하고 부품 중심과 장애물은 실제 렌더링한 관측에서 찾는다.
 
 1. 이전 `assembly.autonomous`의 큐브 제어기는 양쪽 손가락 압력을 확인한 뒤 임시 고정을 사용했다. [보조만 제거한 대조군](results/autonomy/constraints.json)에서 20개 큐브 과제 모두 들기 실패, 버튼만 4/4였다. 이전 수치 24/24 및 120초 이내 22/24는 이 보조 경로의 결과다.
 2. [새 제어기](scripts/friction.py)는 보이는 여유 공간을 기준으로 손목을 돌리고, 잡는 높이·개구 폭과 임시 적치 위치를 정한다. 매 이송 뒤 장면을 다시 읽고 지지 관계와 장애물을 계산한다. 80mm 큐브를 85mm 그리퍼로 집는다. 운반 중 2ms 물리 갱신마다 양쪽 패드에 양의 접촉력이 유지돼야 한다. 충돌과 압력 상실을 실패로 기록한다.
@@ -77,7 +77,7 @@ bash scripts/offline_autonomy.sh -m scripts.assemble '네 큐브를 교차로 �
 
 ## 재현 절차
 
-GitHub에서 받은 경우 [다운로드 안내](README.md)에 따라 가중치와 원본 영상을 복원한다. 이전에 만든 로컬 A0912-autonomy.zip을 사용할 경우 새 폴더에 풀고 `Assembly-AI-VLA-main` 안에서 실행한다. 원본 영상은 이 폴더와 같은 높이에 `task`로 둔다. 명령은 Linux x86-64 또는 WSL Ubuntu, Python 3.11, EGL과 libseccomp.so.2를 사용한다. 처음 환경을 설치할 때만 패키지 저장소 또는 로컬 캐시가 필요하다. 아래 결과 경로는 새 경로여야 한다.
+GitHub에서 받은 경우 [다운로드 안내](README.md)에 따라 가중치를 복원한다. 이전에 만든 로컬 A0912-autonomy.zip을 사용할 경우 새 폴더에 풀고 `Assembly-AI-VLA-main` 안에서 실행한다. 명령은 Linux x86-64 또는 WSL Ubuntu, Python 3.11, EGL과 libseccomp.so.2를 사용한다. 처음 환경을 설치할 때만 패키지 저장소 또는 로컬 캐시가 필요하다. 아래 결과 경로는 새 경로여야 한다.
 
 ```bash
 uv venv --python 3.11 .venv

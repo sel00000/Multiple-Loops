@@ -39,7 +39,7 @@
 
 ## 소식
 
-- **2026-12-15**　[모델 가중치](https://huggingface.co/sel0000/Multiple-Loops), [LeRobot 시연 144개](https://huggingface.co/datasets/sel0000/Multiple-Loops), [평가용 원본 영상 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task)를 공개했습니다.
+- **2026-12-15**　[모델 가중치](https://huggingface.co/sel0000/Multiple-Loops), [LeRobot 시연 144개](https://huggingface.co/datasets/sel0000/Multiple-Loops)를 공개했습니다.
 
 <a id="demo"></a>
 
@@ -136,7 +136,6 @@ Multiple-Loops/
 ├── runs/table/lerobot/    단팔 시연 48개
 ├── runs/fit/lerobot/      양팔 시연 96개
 └── results/earth_dual/    dual.npz
-task/                      원본 영상 26개
 VLA/                       PocketDP3, OpenDM
 ```
 
@@ -144,8 +143,8 @@ VLA/                       PocketDP3, OpenDM
 |---|---|---|
 | [기본 시연](#installation) | 생략 | 실행 가중치와 메타데이터 |
 | [학습 재현](#training) | `training demos` | 보정 전 모델, 동작 시간 곡선, LeRobot 시연 |
-| [저장된 평가 검증](#evaluation) | `training task` | 보정 전 모델과 원본 영상 26개 |
-| [전체 복원](#checkpoints) | `all` | 공개 파일 399개와 이전 실험 소스 85개 |
+| [저장된 평가 검증](#evaluation) | `training` | 보정 전 모델 |
+| [전체 복원](#checkpoints) | `all` | 공개 파일 373개와 이전 실험 소스 85개 |
 
 <a id="smoke-tests"></a>
 
@@ -199,7 +198,7 @@ cmp rerun/unified.npz runs/autonomy/unified.npz
 |---|---|---|
 | A0912 공간 변동 시험 240건의 기록과 점수 | `Benchmark.autodex --verify` | 없음 |
 | 같은 조건에서 물리 시뮬레이션 240회 재실행 | `Benchmark.autodex --replay --jobs 4` | 없음 |
-| 기본 시험 기록과 원본 영상 해시 | `assembly.autonomy_eval --verify` | `training task` |
+| 기본 시험 기록과 과제 정의 | `assembly.autonomy_eval --verify` | `training` |
 
 ```bash
 # 저장된 공간 변동 시험 검증
@@ -208,8 +207,8 @@ bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
 # 선택 사항 · 물리 시뮬레이션 240회 재실행
 bash scripts/offline_autonomy.sh -m Benchmark.autodex --replay --jobs 4
 
-# 기본 시험 기록과 원본 영상 대조
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py training task
+# 기본 시험 기록 검증
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py training
 bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 ```
 
@@ -226,11 +225,10 @@ bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 | [`runtime`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 기본 추론용 `unified.npz`와 JSON | 0.93 MB |
 | [`training`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | 보정 전 모델과 양팔 시간 곡선 | 1.11 MB |
 | [`legacy`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/table) | PocketDP3, ACT, 의도 분류기 등 | 16.93 MB |
-| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 두 LeRobot v3 학습 데이터셋 | 614.91 MB |
-| [`task`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 원본 참조 영상 26개 | 105.82 MB |
-| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | 원시 에피소드와 추가 실행 기록 | 271.27 MB |
+| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/0afc347511342cd0e7f1ae2fe0897c63c7c2106e/runs) | 두 LeRobot v3 학습 데이터셋 | 614.91 MB |
+| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/0afc347511342cd0e7f1ae2fe0897c63c7c2106e/runs) | 원시 에피소드와 추가 실행 기록 | 271.27 MB |
 
-전체 복원은 Hugging Face에서 약 1.01 GB를 받고 GitHub에서 [고정 버전의 PocketDP3와 OpenDM 소스](release/vla.json)도 가져옵니다. 두 번째 명령은 네트워크 없이 로컬 파일을 검사합니다.
+전체 복원은 Hugging Face에서 약 905 MB를 받고 GitHub에서 [고정 버전의 PocketDP3와 OpenDM 소스](release/vla.json)도 가져옵니다. 두 번째 명령은 네트워크 없이 로컬 파일을 검사합니다.
 
 ```bash
 uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py all
@@ -360,7 +358,7 @@ ASSEMBLY_PYTHON="$PWD/.venv-train/bin/python" bash scripts/demo.sh both --headle
 | [![벽돌 피라미드 3·2·1](docs/tasks/27/run.webp)](docs/tasks/27/trial.json) | [![16개 전 위치 교환](docs/tasks/24/run.webp)](docs/tasks/24/trial.json) | [![4×6 퍼즐 · 대각선](docs/tasks/38/run.webp)](docs/tasks/38/trial.json) |
 | 149.08 s · 완료 | 204.28 s · 완료 | 19.16 s · 완료 |
 
-[과제별 시작·실행·종료 장면](docs/tasks/ko.md) · [원본 영상 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task) · [전체 로그](results/autonomy/friction.json)
+[과제별 시작·실행·종료 장면](docs/tasks/ko.md) · [전체 로그](results/autonomy/friction.json)
 
 <details><summary>과제 26개 전체 결과 펼치기</summary>
 
@@ -418,7 +416,7 @@ Multiple Loops는 [Assembly-AI-VLA](https://github.com/sel00000/Assembly-AI-VLA)
 | [MuJoCo Menagerie · Robotiq 2F-85](https://github.com/google-deepmind/mujoco_menagerie/tree/c78175e250ba36b0c131b8886bdce64eb77bb22a/robotiq_2f85) · [라이선스](models/mujoco_menagerie/robotiq_2f85/LICENSE) | 그리퍼 형상, 관절, 개폐 구동부를 [조립 모델](models/a0912_2f85_from_urdf.xml)에 반영했습니다. |
 | Portland State Aerospace Society · [OreSat 구조체](https://github.com/oresat/oresat-structure/tree/4c02299f908e8b60afd23ca562b4ec418d51ce56) · [태양전지판](https://github.com/oresat/oresat-solar-hardware/tree/2be97dc431706d57386c4c4c96ae98f98445a45f/solar-module-1u-gaas) | 1U 위성과 패널의 외형을 변환했습니다. [원본 설계, 물리 속성 가정과 이용 조건](models/oresat_1u/README.md) |
 | [Hugging Face · LeRobotDataset v3](https://huggingface.co/docs/lerobot/en/lerobot-dataset-v3) | MuJoCo에서 생성한 전문가 시연을 [단팔 48개](assembly/lerobot_data.py)와 [양팔 96개](assembly/fit_lerobot.py)로 나누어 저장하고 다시 읽어 검증했습니다. |
-| [프로젝트 제공 영상 26개](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 영상에서 색상과 목표 배치를 읽어 [평가 과제](assembly/transfer_cases.py)로 옮겼습니다. 동작 학습에서는 제외했습니다. |
+| 프로젝트 제공 영상 26개 | 영상에서 색상과 목표 배치를 읽어 [평가 과제](assembly/transfer_cases.py)로 옮겼습니다. 동작 학습에서는 제외했습니다. |
 | [RLWRLD · DexBench](https://github.com/RLWRLD/DexBench/tree/dd7630f87bf8ab34a16ee1ab12bf738836060ff8) · [고지](Benchmark/DexBench-main/NOTICE) · [라이선스](Benchmark/DexBench-main/source/dexbench_arena/LICENSE) | v1 채점 코드와 m1·m2 공간 조건을 사용했습니다. [A0912용 변환과 원본 해시](Benchmark/autodex/README.md)를 확인할 수 있습니다. 240회 결과는 로컬 평가입니다. |
 
 ### 학습 방법과 별도 실험

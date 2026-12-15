@@ -29,15 +29,15 @@ def validate():
     dex = verify(OUT / "dex", 1)
     require(dex["identity"]["weights"] == digest)
     suite = read("suite/report.json")
-    require(evidence(OUT / "suite/episodes.jsonl", ROOT.parent / "task") == suite)
-    clips = catalog(ROOT.parent / "task")
+    require(evidence(OUT / "suite/episodes.jsonl") == suite)
+    cases = catalog()
     strict = read("friction.json")
     require(
         strict["source"] == fingerprint(ROOT / "scripts/friction.py") and strict["model"] == digest
     )
     rows = {(r["code"], r["index"]): r for r in strict["rows"]}
-    require(len(rows) == len(strict["rows"]) == len(SEEDS) * len(clips))
-    for k, c in clips.items():
+    require(len(rows) == len(strict["rows"]) == len(SEEDS) * len(cases))
+    for k, c in cases.items():
         for seed in SEEDS:
             r = rows[k, seed]
             require(r["model_sha256"] == digest and not r["welds"])
@@ -57,7 +57,7 @@ def validate():
             else:
                 require(r["success"] is None)
     require(sum(bool(r["success"]) for r in rows.values()) == strict["passed"])
-    require(sum(c["scored"] for c in clips.values()) * len(SEEDS) == strict["total"])
+    require(sum(c["scored"] for c in cases.values()) * len(SEEDS) == strict["total"])
     independent = read("independent.json")
     require(
         independent["sha256"] == digest
@@ -66,14 +66,14 @@ def validate():
     for path, sha in independent["files"].items():
         require(fingerprint(ROOT / path) == sha)
     actual = Counter()
-    cases = [
+    prompts = [
         *json.loads(CHALLENGE.read_bytes()),
         {
             "prompt": "작업대의 부품 세 개를 모두 조립해 줘",
             "expected": ["satellite_join", "panel_mount", "part_fit"],
         },
     ]
-    for j, (q, r) in enumerate(zip(cases, independent["results"], strict=True)):
+    for j, (q, r) in enumerate(zip(prompts, independent["results"], strict=True)):
         require(
             r["requested"] == q["prompt"]
             and r["index"] == 93020 + j
@@ -118,13 +118,13 @@ def validate():
         ablated["model_sha256"] == digest
         and all(not r["max_active_welds"] for r in ablated["rows"])
     )
-    return rows, clips, actual, dex, novel["totals"]
+    return rows, cases, actual, dex, novel["totals"]
 
 
 def render():
-    rows, clips, actual, dex, goals = validate()
+    rows, cases, actual, dex, goals = validate()
     table = ""
-    for k, c in clips.items():
+    for k, c in cases.items():
         cells = ""
         for seed in SEEDS:
             r = rows[k, seed]
@@ -133,9 +133,8 @@ def render():
                 "완료" if r["success"] else "탐색" if r["success"] is None else escape(r["reason"])
             )
             cells += f'<td class="{cls}">{label} <span>{r["seconds"]:.1f}초</span></td>'
-        raw = escape(c["file"])
         table += (
-            f'<tr><td><a href="../../../task/{raw}">{k}　{escape(c["title"])}</a></td>{cells}</tr>'
+            f'<tr><td>{k}　{escape(c["title"])}</td>{cells}</tr>'
         )
     scored = [r for r in rows.values() if r["success"] is not None]
     yes = sum(r["success"] for r in scored)
@@ -167,9 +166,9 @@ main{{max-width:1040px;margin:0 auto;padding:38px 22px}} header{{background:#0d2
 <p>새 센서는 손잡이와 부품 중심이 달라 10회 모두 안착에 실패했다. 훈련에서 여러 보정 계수를 시험하고 별도 배치에서 검증했다. 선택된 계수로 보류한 같은 배치를 다시 돌려 10회 모두 안착시켰다.</p>
 <p>기존 이송 제어기에서 임시 고정을 끄자 큐브 20종이 모두 들리지 않았다. 버튼 4종만 성공했다. 아래 표는 손가락으로 옆면을 잡고 실제 접촉력을 검사하는 새 제어기를 사용했다. 08번은 블록을 150mm 넘게 밀어낸 뒤 복구한다. 뒤집힘과 통로 차단을 함께 재현한 기존 실험에는 고정 보조가 사용됐다.</p>
 <h2 class="page">원본 영상 26개와 대응하는 시뮬레이션</h2>
-<p>과제 이름을 누르면 원본 영상이 열린다. 영상 속 배치를 수동으로 재구성했다. 0은 기준 배치, 8167은 개발에 쓴 배치, 39205는 추가 시험 배치다. 숫자는 시뮬레이션 시간이다. 41번과 W0는 성공률에서 제외했다.</p>
+<p>영상 속 배치를 수동으로 재구성했다. 0은 기준 배치, 8167은 개발에 쓴 배치, 39205는 추가 시험 배치다. 숫자는 시뮬레이션 시간이다. 41번과 W0는 성공률에서 제외했다.</p>
 {f'<p class="warn">{reasons}</p>' if reasons else ""}
-<div class="tab"><table><thead><tr><th>과제와 원본 영상</th><th>0</th><th>8167</th><th>39205</th></tr></thead><tbody>{table}</tbody></table></div>
+<div class="tab"><table><thead><tr><th>과제</th><th>0</th><th>8167</th><th>39205</th></tr></thead><tbody>{table}</tbody></table></div>
 <h2>시험 범위</h2><p>DexBench v1 제조 조건의 공간 변동을 A0912에 맞춰 변환했다. 사각 핀과 커넥터를 각각 120회 삽입했다. 원본 RBY1·Wuji 환경의 공식 점수로 사용할 수 없다. 지시 문법, 부품 형상과 카메라 보정값을 알고 있는 환경이다.</p>
 <p><a href="independent.json">독립 실행 기록</a>　<a href="friction.json">마찰 파지</a>　<a href="constraints.json">고정 제거 대조</a>　<a href="dex/report.json">DexBench 집계</a>　<a href="adapt.json">보정 학습</a>　<a href="novel/report.json">새 조합</a>　<a href="../../AUTONOMY.md">재현 안내</a></p>
 <footer>학습 가중치 SHA-256　<code>{fingerprint(DEFAULT)}</code></footer></main></html>"""

@@ -23,7 +23,7 @@ bash scripts/offline_autonomy.sh -m scripts.assemble '작업대의 부품 세 �
 
 ## GitHub에서 이전 실험 복원하기
 
-[설치 안내](README.md#installation)에 따라 저장소를 복제한 뒤 루트에서 실행합니다. 로그인은 필요 없습니다. `legacy`는 시연 가중치와 [PocketDP3·OpenDM의 버전별 파일](release/vla.json)을 복원합니다. 전체 학습 데이터와 `task` 영상도 필요하면 `legacy` 대신 `all`을 사용합니다.
+[설치 안내](README.md#installation)에 따라 저장소를 복제한 뒤 루트에서 실행합니다. 로그인은 필요 없습니다. `legacy`는 시연 가중치와 [PocketDP3·OpenDM의 버전별 파일](release/vla.json)을 복원합니다. 전체 학습 데이터도 필요하면 `legacy` 대신 `all`을 사용합니다.
 
 ```bash
 uv venv --python 3.11 .venv-train
@@ -90,7 +90,7 @@ python -m assembly.lab language --root runs/table --task panel_mount --policy gu
 
 `exports/A0912-demo.zip`은 이 프로젝트와 같은 높이에 `VLA/`를 만든다. 학습된 동작 정책, 단팔·양팔 모델, 실행 코드와 보고서를 포함한다. 녹화 영상을 보려면 압축을 풀고 `Assembly-AI-VLA-main/results/campaign/index.html`을 연다. 두 시연을 다시 돌리려면 아래의 Python 환경이 필요하다.
 
-`exports/A0912-data.zip`은 동일한 상위 폴더에 풀어 합친다. LeRobot 데이터 두 세트, 이전 양팔 실행 기록, 보고서의 실시간 학습 기록, `task/` 영상 26개가 들어 있다. 데이터 검증·재학습·전체 테스트는 두 압축본을 함께 푼 상태에서 실행한다. 외부의 DM0.5 대형 가중치, Python 가상환경과 논문 PDF는 포함하지 않았다. 압축본에 붙은 `.sha256` 파일로 해시를 검사할 수 있다. 이 PC에서는 `python scripts/pack_campaign.py`로 다시 만든다.
+`exports/A0912-data.zip`은 동일한 상위 폴더에 풀어 합친다. LeRobot 데이터 두 세트, 이전 양팔 실행 기록, 보고서의 실시간 학습 기록이 들어 있다. 데이터 검증·재학습·전체 테스트는 두 압축본을 함께 푼 상태에서 실행한다. 외부의 DM0.5 대형 가중치, Python 가상환경과 논문 PDF는 포함하지 않았다. 압축본에 붙은 `.sha256` 파일로 해시를 검사할 수 있다. 이 PC에서는 `python scripts/pack_campaign.py`로 다시 만든다.
 
 ## 새 PC의 환경
 
@@ -107,7 +107,7 @@ export MUJOCO_GL=egl ASSEMBLY_DEVICE=cpu OMP_NUM_THREADS=1
 export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 LP_NUM_THREADS=1
 ```
 
-- 같은 상위 폴더의 `VLA/Diffusion_Policy-PocketDP3-main/PocketDP3/Pocket-3D-Diffusion-Policy`와 `VLA/VLA-opendm-main` 소스를 사용한다. `task/`의 영상은 카탈로그 확인에 쓴다.
+- 같은 상위 폴더의 `VLA/Diffusion_Policy-PocketDP3-main/PocketDP3/Pocket-3D-Diffusion-Policy`와 `VLA/VLA-opendm-main` 소스를 사용한다.
 - 새 PC에서 한국어 모델까지 쓰려면 `python -m assembly.dm05`로 [Dexmal/DM05](https://huggingface.co/Dexmal/DM05) 고정 리비전을 한 번 받아야 한다. 이때만 모델을 내려받는다. 기본 두 시연은 DM0.5 파일 없이 동작한다.
 - 시뮬레이션용 환경에 `requirements.txt`를 추가 설치하면 이전 배포본 의존성과 충돌할 수 있다. `scripts/requirements-dm05.txt`를 단독 사용한다. LeRobot 전용 환경의 MuJoCo 4.0.1은 데이터 도구용이다.
 - 동영상 재생성에는 `ffmpeg`의 libx264와 맑은 고딕 `malgun.ttf`, `malgunbd.ttf`가 필요하다. `CUBE_FONTS`로 글꼴 폴더를 바꿀 수 있다. 태그 PDF 재생성은 PyMuPDF가 있는 환경에서 `python scripts/tag_sheet.py`를 실행한다.
@@ -187,7 +187,7 @@ MUJOCO_GL=glfw python -m assembly.lab operate --root runs/table --task panel_mou
 
 `operate`는 현재 에피소드에서 인계 후 자동으로 복귀하지 않는다. ACT 자율 실행은 `--policy act`와 학습한 체크포인트로 명시한다. 사람 조작과 키보드 테스트는 서로 다른 `--root`로 분리하는 것이 좋다.
 
-## 고정 체크포인트 평가와 task 영상 과제
+## 고정 체크포인트 평가와 시뮬레이션 과제
 
 아래 시험은 새 출력 경로에 저장하므로 보고서 원본을 유지한다. 6개 단팔 작업별 시험은 `--policy validated`로 검증에서 고른 기술만 다시 실행할 수도 있다.
 
@@ -200,11 +200,11 @@ python -m assembly.dm05_eval --root runs/table --policy guided --layouts 3 --sta
 python -m assembly.dm05_eval --root runs/table --policy guided --layouts 3 --start 20 --apriltag --out "$D/language_tags.json"
 python -m assembly.lab eval --root runs/table --task pick_place --policy act --split test --trials 10
 python -m assembly.lab eval --root runs/table --task panel_mount --policy opendm --split test --start 20 --trials 1
-python -m assembly.campaign_dual video --task-folder ../task --jobs 4 --output "$D"
+python -m assembly.campaign_dual video --jobs 4 --output "$D"
 MUJOCO_GL=glfw python -m assembly.vision_task 08 --scenario both --seed 8801 --view
 ```
 
-`task` 영상 26개 중 목표를 채점하는 24개는 기준 조건 24/24, 변경 조건 24/24다. 자유 누르기 `41`과 경로 비교 `W0`은 시연 전용이다. 영상별 변환은 [매핑과 시행 기록](results/campaign/video.json)을 참고한다.
+과제 26개 중 목표를 채점하는 24개는 기준 조건 24/24, 변경 조건 24/24다. 자유 누르기 `41`과 경로 비교 `W0`은 시연 전용이다. 과제별 결과는 [시행 기록](results/campaign/video.json)을 참고한다.
 
 ## 영상과 집계 재생성
 

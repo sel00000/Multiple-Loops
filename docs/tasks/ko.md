@@ -27,7 +27,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![01 4개 교차 재배치 · 시작](01/start.jpg) | ![01 4개 교차 재배치 · 시뮬레이션](01/run.webp) | ![01 4개 교차 재배치 · 종료](01/end.jpg) |
 
-[원본 참조 · 01_4cube_rearrangement_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/01_4cube_rearrangement_60fps.mp4) · [재실행 로그](01/trial.json) · [WebP](01/run.webp)
+[재실행 로그](01/trial.json) · [WebP](01/run.webp)
 
 ## 02 · 4단 탑
 
@@ -39,7 +39,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![02 4단 탑 · 시작](02/start.jpg) | ![02 4단 탑 · 시뮬레이션](02/run.webp) | ![02 4단 탑 · 종료](02/end.jpg) |
 
-[원본 참조 · 02_4cube_stacking_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/02_4cube_stacking_60fps.mp4) · [재실행 로그](02/trial.json) · [WebP](02/run.webp)
+[재실행 로그](02/trial.json) · [WebP](02/run.webp)
 
 ## 03 · 밀집된 2단 더미 분리
 
@@ -51,7 +51,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![03 밀집된 2단 더미 분리 · 시작](03/start.jpg) | ![03 밀집된 2단 더미 분리 · 시뮬레이션](03/run.webp) | ![03 밀집된 2단 더미 분리 · 종료](03/end.jpg) |
 
-[원본 참조 · 03_8cube_T4_rearrangement_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/03_8cube_T4_rearrangement_60fps.mp4) · [재실행 로그](03/trial.json) · [WebP](03/run.webp)
+[재실행 로그](03/trial.json) · [WebP](03/run.webp)
 
 ## 04 · 2단 탑 네 쌍
 
@@ -63,7 +63,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![04 2단 탑 네 쌍 · 시작](04/start.jpg) | ![04 2단 탑 네 쌍 · 시뮬레이션](04/run.webp) | ![04 2단 탑 네 쌍 · 종료](04/end.jpg) |
 
-[원본 참조 · 04_8cube_T5_stacking_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/04_8cube_T5_stacking_60fps.mp4) · [재실행 로그](04/trial.json) · [WebP](04/run.webp)
+[재실행 로그](04/trial.json) · [WebP](04/run.webp)
 
 ## 06 · 4×6 퍼즐 · 24회
 
@@ -75,7 +75,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![06 4×6 퍼즐 · 24회 · 시작](06/start.jpg) | ![06 4×6 퍼즐 · 24회 · 시뮬레이션](06/run.webp) | ![06 4×6 퍼즐 · 24회 · 종료](06/end.jpg) |
 
-[원본 참조 · 06_puzzle4x6_T5_24press_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/06_puzzle4x6_T5_24press_60fps.mp4) · [재실행 로그](06/trial.json) · [WebP](06/run.webp)
+[재실행 로그](06/trial.json) · [WebP](06/run.webp)
 
 ## 07 · 10개 열 재배치
 
@@ -87,7 +87,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![07 10개 열 재배치 · 시작](07/start.jpg) | ![07 10개 열 재배치 · 시뮬레이션](07/run.webp) | ![07 10개 열 재배치 · 종료](07/end.jpg) |
 
-[원본 참조 · 07_zeroshot_10cube_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/07_zeroshot_10cube_60fps.mp4) · [재실행 로그](07/trial.json) · [WebP](07/run.webp)
+[재실행 로그](07/trial.json) · [WebP](07/run.webp)
 
 ## 08 · 외력 후 재배치
 
@@ -99,7 +99,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![08 외력 후 재배치 · 시작](08/start.jpg) | ![08 외력 후 재배치 · 시뮬레이션](08/run.webp) | ![08 외력 후 재배치 · 종료](08/end.jpg) |
 
-[원본 참조 · 08_handpoke_recovery_8cube_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/08_handpoke_recovery_8cube_60fps.mp4) · [재실행 로그](08/trial.json) · [WebP](08/run.webp)
+[재실행 로그](08/trial.json) · [WebP](08/run.webp)
 
 ## 12 · 12개 웃는 얼굴
 
@@ -111,7 +111,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![12 12개 웃는 얼굴 · 시작](12/start.jpg) | ![12 12개 웃는 얼굴 · 시뮬레이션](12/run.webp) | ![12 12개 웃는 얼굴 · 종료](12/end.jpg) |
 
-[원본 참조 · 12_zeroshot_smiley_12cube_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/12_zeroshot_smiley_12cube_60fps.mp4) · [재실행 로그](12/trial.json) · [WebP](12/run.webp)
+[재실행 로그](12/trial.json) · [WebP](12/run.webp)
 
 ## 14 · 12개 격자 재배치
 
@@ -123,7 +123,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![14 12개 격자 재배치 · 시작](14/start.jpg) | ![14 12개 격자 재배치 · 시뮬레이션](14/run.webp) | ![14 12개 격자 재배치 · 종료](14/end.jpg) |
 
-[원본 참조 · 14_zeroshot_12cube_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/14_zeroshot_12cube_60fps.mp4) · [재실행 로그](14/trial.json) · [WebP](14/run.webp)
+[재실행 로그](14/trial.json) · [WebP](14/run.webp)
 
 ## 15 · 16개 격자 재배치
 
@@ -135,7 +135,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![15 16개 격자 재배치 · 시작](15/start.jpg) | ![15 16개 격자 재배치 · 시뮬레이션](15/run.webp) | ![15 16개 격자 재배치 · 종료](15/end.jpg) |
 
-[원본 참조 · 15_zeroshot_16cube_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/15_zeroshot_16cube_60fps.mp4) · [재실행 로그](15/trial.json) · [WebP](15/run.webp)
+[재실행 로그](15/trial.json) · [WebP](15/run.webp)
 
 ## 16 · 3단 쌍둥이 탑
 
@@ -147,7 +147,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![16 3단 쌍둥이 탑 · 시작](16/start.jpg) | ![16 3단 쌍둥이 탑 · 시뮬레이션](16/run.webp) | ![16 3단 쌍둥이 탑 · 종료](16/end.jpg) |
 
-[원본 참조 · 16_zeroshot_8cube_twin_3towers_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/16_zeroshot_8cube_twin_3towers_60fps.mp4) · [재실행 로그](16/trial.json) · [WebP](16/run.webp)
+[재실행 로그](16/trial.json) · [WebP](16/run.webp)
 
 ## 17 · 3·2·2·1 계단
 
@@ -159,7 +159,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![17 3·2·2·1 계단 · 시작](17/start.jpg) | ![17 3·2·2·1 계단 · 시뮬레이션](17/run.webp) | ![17 3·2·2·1 계단 · 종료](17/end.jpg) |
 
-[원본 참조 · 17_zeroshot_8cube_staircase_3221_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/17_zeroshot_8cube_staircase_3221_60fps.mp4) · [재실행 로그](17/trial.json) · [WebP](17/run.webp)
+[재실행 로그](17/trial.json) · [WebP](17/run.webp)
 
 ## 18 · 8개 · 3열 패턴
 
@@ -171,7 +171,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![18 8개 · 3열 패턴 · 시작](18/start.jpg) | ![18 8개 · 3열 패턴 · 시뮬레이션](18/run.webp) | ![18 8개 · 3열 패턴 · 종료](18/end.jpg) |
 
-[원본 참조 · 18_8cube_T2_rearrangement_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/18_8cube_T2_rearrangement_60fps.mp4) · [재실행 로그](18/trial.json) · [WebP](18/run.webp)
+[재실행 로그](18/trial.json) · [WebP](18/run.webp)
 
 ## 19 · 8개 · 엇갈림
 
@@ -183,7 +183,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![19 8개 · 엇갈림 · 시작](19/start.jpg) | ![19 8개 · 엇갈림 · 시뮬레이션](19/run.webp) | ![19 8개 · 엇갈림 · 종료](19/end.jpg) |
 
-[원본 참조 · 19_8cube_T3_rearrangement_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/19_8cube_T3_rearrangement_60fps.mp4) · [재실행 로그](19/trial.json) · [WebP](19/run.webp)
+[재실행 로그](19/trial.json) · [WebP](19/run.webp)
 
 ## 20 · 16개 무작위 배치
 
@@ -195,7 +195,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![20 16개 무작위 배치 · 시작](20/start.jpg) | ![20 16개 무작위 배치 · 시뮬레이션](20/run.webp) | ![20 16개 무작위 배치 · 종료](20/end.jpg) |
 
-[원본 참조 · 20_16cube_full_scramble_T2_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/20_16cube_full_scramble_T2_60fps.mp4) · [재실행 로그](20/trial.json) · [WebP](20/run.webp)
+[재실행 로그](20/trial.json) · [WebP](20/run.webp)
 
 ## 24 · 16개 전 위치 교환
 
@@ -207,7 +207,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![24 16개 전 위치 교환 · 시작](24/start.jpg) | ![24 16개 전 위치 교환 · 시뮬레이션](24/run.webp) | ![24 16개 전 위치 교환 · 종료](24/end.jpg) |
 
-[원본 참조 · 24_honest_failure_16cube_T3_derangement_720p30.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/24_honest_failure_16cube_T3_derangement_720p30.mp4) · [재실행 로그](24/trial.json) · [WebP](24/run.webp)
+[재실행 로그](24/trial.json) · [WebP](24/run.webp)
 
 ## 27 · 벽돌 피라미드 3·2·1
 
@@ -219,7 +219,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![27 벽돌 피라미드 3·2·1 · 시작](27/start.jpg) | ![27 벽돌 피라미드 3·2·1 · 시뮬레이션](27/run.webp) | ![27 벽돌 피라미드 3·2·1 · 종료](27/end.jpg) |
 
-[원본 참조 · 27_zeroshot_8cube_brick_pyramid_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/27_zeroshot_8cube_brick_pyramid_60fps.mp4) · [재실행 로그](27/trial.json) · [WebP](27/run.webp)
+[재실행 로그](27/trial.json) · [WebP](27/run.webp)
 
 ## 32 · 4개 · 좌우 간격
 
@@ -231,7 +231,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![32 4개 · 좌우 간격 · 시작](32/start.jpg) | ![32 4개 · 좌우 간격 · 시뮬레이션](32/run.webp) | ![32 4개 · 좌우 간격 · 종료](32/end.jpg) |
 
-[원본 참조 · 32_4cube_T1_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/32_4cube_T1_60fps.mp4) · [재실행 로그](32/trial.json) · [WebP](32/run.webp)
+[재실행 로그](32/trial.json) · [WebP](32/run.webp)
 
 ## 33 · 4개 · 안쪽으로
 
@@ -243,7 +243,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![33 4개 · 안쪽으로 · 시작](33/start.jpg) | ![33 4개 · 안쪽으로 · 시뮬레이션](33/run.webp) | ![33 4개 · 안쪽으로 · 종료](33/end.jpg) |
 
-[원본 참조 · 33_4cube_T2_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/33_4cube_T2_60fps.mp4) · [재실행 로그](33/trial.json) · [WebP](33/run.webp)
+[재실행 로그](33/trial.json) · [WebP](33/run.webp)
 
 ## 34 · 4개 · 쌓인 큐브 분리
 
@@ -255,7 +255,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![34 4개 · 쌓인 큐브 분리 · 시작](34/start.jpg) | ![34 4개 · 쌓인 큐브 분리 · 시뮬레이션](34/run.webp) | ![34 4개 · 쌓인 큐브 분리 · 종료](34/end.jpg) |
 
-[원본 참조 · 34_4cube_T3_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/34_4cube_T3_60fps.mp4) · [재실행 로그](34/trial.json) · [WebP](34/run.webp)
+[재실행 로그](34/trial.json) · [WebP](34/run.webp)
 
 ## 35 · 8개 · 빈칸 패턴
 
@@ -267,7 +267,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![35 8개 · 빈칸 패턴 · 시작](35/start.jpg) | ![35 8개 · 빈칸 패턴 · 시뮬레이션](35/run.webp) | ![35 8개 · 빈칸 패턴 · 종료](35/end.jpg) |
 
-[원본 참조 · 35_8cube_T1_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/35_8cube_T1_60fps.mp4) · [재실행 로그](35/trial.json) · [WebP](35/run.webp)
+[재실행 로그](35/trial.json) · [WebP](35/run.webp)
 
 ## 36 · 4×6 퍼즐 · 혼합색
 
@@ -279,7 +279,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![36 4×6 퍼즐 · 혼합색 · 시작](36/start.jpg) | ![36 4×6 퍼즐 · 혼합색 · 시뮬레이션](36/run.webp) | ![36 4×6 퍼즐 · 혼합색 · 종료](36/end.jpg) |
 
-[원본 참조 · 36_puzzle4x6_T1_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/36_puzzle4x6_T1_60fps.mp4) · [재실행 로그](36/trial.json) · [WebP](36/run.webp)
+[재실행 로그](36/trial.json) · [WebP](36/run.webp)
 
 ## 37 · 4×6 퍼즐 · 전체 반전
 
@@ -291,7 +291,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![37 4×6 퍼즐 · 전체 반전 · 시작](37/start.jpg) | ![37 4×6 퍼즐 · 전체 반전 · 시뮬레이션](37/run.webp) | ![37 4×6 퍼즐 · 전체 반전 · 종료](37/end.jpg) |
 
-[원본 참조 · 37_puzzle4x6_T2_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/37_puzzle4x6_T2_60fps.mp4) · [재실행 로그](37/trial.json) · [WebP](37/run.webp)
+[재실행 로그](37/trial.json) · [WebP](37/run.webp)
 
 ## 38 · 4×6 퍼즐 · 대각선
 
@@ -303,7 +303,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![38 4×6 퍼즐 · 대각선 · 시작](38/start.jpg) | ![38 4×6 퍼즐 · 대각선 · 시뮬레이션](38/run.webp) | ![38 4×6 퍼즐 · 대각선 · 종료](38/end.jpg) |
 
-[원본 참조 · 38_puzzle4x6_T3_60fps.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/38_puzzle4x6_T3_60fps.mp4) · [재실행 로그](38/trial.json) · [WebP](38/run.webp)
+[재실행 로그](38/trial.json) · [WebP](38/run.webp)
 
 ## 41 · 자유 누르기
 
@@ -315,7 +315,7 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![41 자유 누르기 · 시작](41/start.jpg) | ![41 자유 누르기 · 시뮬레이션](41/run.webp) | ![41 자유 누르기 · 종료](41/end.jpg) |
 
-[원본 참조 · 41_random_play_puzzle4x6_15s.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/41_random_play_puzzle4x6_15s.mp4) · [재실행 로그](41/trial.json) · [WebP](41/run.webp)
+[재실행 로그](41/trial.json) · [WebP](41/run.webp)
 
 ## W0 · 경로 후보 비교
 
@@ -327,4 +327,4 @@ bash scripts/offline_autonomy.sh -m scripts.task_gallery --out rerun/gallery 02
 |:---:|:---:|:---:|
 | ![W0 경로 후보 비교 · 시작](W0/start.jpg) | ![W0 경로 후보 비교 · 시뮬레이션](W0/run.webp) | ![W0 경로 후보 비교 · 종료](W0/end.jpg) |
 
-[원본 참조 · W0_planning_trails.mp4](https://huggingface.co/datasets/sel0000/Multiple-Loops/blob/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task/W0_planning_trails.mp4) · [재실행 로그](W0/trial.json) · [WebP](W0/run.webp)
+[재실행 로그](W0/trial.json) · [WebP](W0/run.webp)

@@ -62,20 +62,8 @@ def isolated():
             raise RuntimeError("prohibited dependency: " + name)
 
 
-def catalog(folder):
-    paths = sorted(folder.glob("*.mp4"))
-    by_code = {p.name.split("_", 1)[0]: p for p in paths}
-    if len(paths) != 26 or set(by_code) != set(CASES):
-        raise ValueError("task folder does not match the 26 required videos")
-    return {
-        k: {
-            "file": p.name,
-            "sha256": fingerprint(p),
-            "title": CASES[k].title,
-            "scored": CASES[k].scored,
-        }
-        for k, p in by_code.items()
-    }
+def catalog():
+    return {k: {"title": c.title, "scored": c.scored} for k, c in CASES.items()}
 
 
 def suite():
@@ -222,7 +210,7 @@ def summarize(rows):
     return {"models": models, "counts": counts, "failed": failures}
 
 
-def evidence(path, folder):
+def evidence(path):
     rows = [json.loads(line) for line in path.read_bytes().splitlines()]
     files = [
         *sorted((ROOT / "assembly").glob("*.py")),
@@ -237,7 +225,7 @@ def evidence(path, folder):
         "mujoco": mujoco.__version__,
         "offline": True,
         "sources": {p.relative_to(ROOT).as_posix(): fingerprint(p) for p in files},
-        "clips": catalog(folder),
+        "cases": catalog(),
         "rows": len(rows),
         "log_sha256": fingerprint(path),
     }
@@ -245,7 +233,6 @@ def evidence(path, folder):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--task", type=Path, default=ROOT.parent / "task")
     p.add_argument("--jobs", type=int, default=4)
     p.add_argument("--out", type=Path, default=ROOT / "results/autonomy/suite")
     p.add_argument("--verify", action="store_true")
@@ -253,7 +240,6 @@ def main():
     if not 1 <= a.jobs <= 16:
         p.error("expected 1 to 16 workers")
     isolated()
-    catalog(a.task)
     a.out.mkdir(parents=True, exist_ok=True)
     path = a.out / "episodes.jsonl"
     report = a.out / "report.json"
@@ -273,11 +259,11 @@ def main():
                 )
                 if i % 10 == 0:
                     print(i, len(cases), flush=True)
-    result = evidence(path, a.task)
+    result = evidence(path)
     if not a.verify:
         new_log(report, result)
     elif result != json.loads(report.read_bytes()):
-        raise ValueError("changed measurements, model, clips or code")
+        raise ValueError("changed measurements, model, cases or code")
     print(json.dumps(result["counts"], ensure_ascii=False, indent=2))
 
 

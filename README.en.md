@@ -38,7 +38,7 @@
 
 ## News
 
-- **2026-12-15**　The [model weights](https://huggingface.co/sel0000/Multiple-Loops), [144 LeRobot demonstrations](https://huggingface.co/datasets/sel0000/Multiple-Loops) and [26 evaluation clips](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task) are public. All downloads work without signing in.
+- **2026-12-15**　The [model weights](https://huggingface.co/sel0000/Multiple-Loops) and [144 LeRobot demonstrations](https://huggingface.co/datasets/sel0000/Multiple-Loops) are public. All downloads work without signing in.
 
 ## Demo
 
@@ -132,7 +132,6 @@ Multiple-Loops/
 ├── runs/table/lerobot/    48 single-arm demonstrations
 ├── runs/fit/lerobot/      96 dual-arm demonstrations
 └── results/earth_dual/    dual.npz
-task/                      26 reference clips
 VLA/                       PocketDP3, OpenDM
 ```
 
@@ -140,8 +139,8 @@ VLA/                       PocketDP3, OpenDM
 |---|---|---|
 | [Run the demos](#installation) | None | Runtime weights and metadata |
 | [Reproduce training](#training) | `training demos` | Base model, timing curves and LeRobot demonstrations |
-| [Verify the archived suite](#evaluation) | `training task` | Base model and 26 reference videos |
-| [Restore everything](#checkpoints) | `all` | 399 public files and 85 source files for earlier experiments |
+| [Verify the archived suite](#evaluation) | `training` | Base model |
+| [Restore everything](#checkpoints) | `all` | 373 public files and 85 source files for earlier experiments |
 
 ### Smoke tests
 
@@ -191,7 +190,7 @@ A silent `cmp` with exit code 0 means the new checkpoint matches the published w
 |---|---|---|
 | Validate 240 archived A0912 spatial trials and scores | `Benchmark.autodex --verify` | None |
 | Rerun the physics for all 240 trials | `Benchmark.autodex --replay --jobs 4` | None |
-| Verify the main suite and the reference clip hashes | `assembly.autonomy_eval --verify` | `training task` |
+| Verify the main suite and task definitions | `assembly.autonomy_eval --verify` | `training` |
 
 ```bash
 # Check the spatial trial records
@@ -200,8 +199,8 @@ bash scripts/offline_autonomy.sh -m Benchmark.autodex --verify
 # Optional · rerun all 240 spatial trials
 bash scripts/offline_autonomy.sh -m Benchmark.autodex --replay --jobs 4
 
-# Check the main suite and reference clips
-uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py training task
+# Check the main suite
+uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py training
 bash scripts/offline_autonomy.sh -m assembly.autonomy_eval --verify
 ```
 
@@ -218,11 +217,10 @@ Every download includes `runtime`. Each size below counts only the files assigne
 | [`runtime`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | Runtime `unified.npz` and JSON | 0.93 MB |
 | [`training`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/autonomy) | Pre-adaptation model and timing curves | 1.11 MB |
 | [`legacy`](https://huggingface.co/sel0000/Multiple-Loops/tree/39807518ffb9a3d039f3ee73e5c10e0bc4167a19/runs/table) | PocketDP3, ACT, intent head and earlier models | 16.93 MB |
-| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | Two LeRobot v3 training sets | 614.91 MB |
-| [`task`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | 26 original reference videos | 105.82 MB |
-| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/runs) | Raw episodes and supplementary traces | 271.27 MB |
+| [`demos`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/0afc347511342cd0e7f1ae2fe0897c63c7c2106e/runs) | Two LeRobot v3 training sets | 614.91 MB |
+| [`extra`](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/0afc347511342cd0e7f1ae2fe0897c63c7c2106e/runs) | Raw episodes and supplementary traces | 271.27 MB |
 
-A full restore downloads about 1.01 GB from Hugging Face and the [pinned PocketDP3 and OpenDM sources](release/vla.json) from GitHub. The second command checks all files offline.
+A full restore downloads about 905 MB from Hugging Face and the [pinned PocketDP3 and OpenDM sources](release/vla.json) from GitHub. The second command checks all files offline.
 
 ```bash
 uv run --no-project --python 3.11 --with huggingface_hub==1.33.0 python scripts/fetch_multiple_loops.py all
@@ -348,7 +346,7 @@ The controller completed **72 of 72 trials** for 24 scored tasks across three la
 | [![Brick pyramid](docs/tasks/27/run.webp)](docs/tasks/27/trial.json) | [![Swap all 16 cubes](docs/tasks/24/run.webp)](docs/tasks/24/trial.json) | [![Diagonal pattern](docs/tasks/38/run.webp)](docs/tasks/38/trial.json) |
 | 149.08 s · completed | 204.28 s · completed | 19.16 s · completed |
 
-[Start, replay and final frames](docs/tasks/en.md) · [26 original clips](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/main/task) · [Full log](results/autonomy/friction.json)
+[Start, replay and final frames](docs/tasks/en.md) · [Full log](results/autonomy/friction.json)
 
 <details><summary>Expand results for all 26 tasks</summary>
 
@@ -406,7 +404,7 @@ Multiple Loops builds on the [dual-arm experiments](README_4.0.1.md) in [Assembl
 | [MuJoCo Menagerie · Robotiq 2F-85](https://github.com/google-deepmind/mujoco_menagerie/tree/c78175e250ba36b0c131b8886bdce64eb77bb22a/robotiq_2f85) · [License](models/mujoco_menagerie/robotiq_2f85/LICENSE) | Gripper geometry, joints and actuation in the [assembled model](models/a0912_2f85_from_urdf.xml). |
 | Portland State Aerospace Society · [OreSat Structure](https://github.com/oresat/oresat-structure/tree/4c02299f908e8b60afd23ca562b4ec418d51ce56) · [Solar Hardware](https://github.com/oresat/oresat-solar-hardware/tree/2be97dc431706d57386c4c4c96ae98f98445a45f/solar-module-1u-gaas) | The 1U frame and panel geometry come from these designs. See the [original files, physical assumptions and license](models/oresat_1u/README.md). |
 | [Hugging Face · LeRobotDataset v3](https://huggingface.co/docs/lerobot/en/lerobot-dataset-v3) | We wrote and read back [48 single-arm](assembly/lerobot_data.py) and [96 dual-arm](assembly/fit_lerobot.py) expert episodes generated in MuJoCo. |
-| [26 project reference clips](https://huggingface.co/datasets/sel0000/Multiple-Loops/tree/119b15f490e5bb0f20b9fadcb4cff1b32e2bb61f/task) | We transcribed colours and spatial goals into [evaluation tasks](assembly/transfer_cases.py). Motion training excluded these clips. |
+| 26 project reference clips | We transcribed colours and spatial goals into [evaluation tasks](assembly/transfer_cases.py). Motion training excluded these clips. |
 | [RLWRLD · DexBench](https://github.com/RLWRLD/DexBench/tree/dd7630f87bf8ab34a16ee1ab12bf738836060ff8) · [Notice](Benchmark/DexBench-main/NOTICE) · [License](Benchmark/DexBench-main/source/dexbench_arena/LICENSE) | We used the v1 scoring code and transformed m1 and m2 spatial conditions. The 240 trials measure local performance under the [A0912 adaptation](Benchmark/autodex/README.md). |
 
 ### Learning methods and optional experiments

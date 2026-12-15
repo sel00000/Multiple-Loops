@@ -24,11 +24,12 @@ def test_runtime_and_data_are_separate(tmp_path):
     runtime = fetch.plan(root, lock, [])
     assert {p.name for _, p, _ in runtime} == {"unified.npz", "unified.json"}
     jobs = fetch.plan(root, lock, ["all"])
-    assert len(jobs) == len(lock["files"]) == 399
+    assert len(jobs) == len(lock["files"]) == 373
     assert all(ref == lock["revisions"][r["type"]] for r, _, ref in jobs)
-    clips = {p.name: r["sha256"] for r, p, _ in jobs if p.parent == tmp_path / "task"}
+    assert all("task/" not in r["path"] for r, _, _ in jobs)
     archived = json.loads((ROOT / "results/autonomy/suite/report.json").read_bytes())
-    assert clips == {c["file"]: c["sha256"] for c in archived["clips"].values()}
+    assert len(archived["cases"]) == 26
+    assert all(set(c) == {"title", "scored"} for c in archived["cases"].values())
 
 
 @pytest.mark.parametrize("bad", ["task/../Multiple-Loops/a.mp4", "runs/autonomy/../../x", "C:/x", "/tmp/x"])

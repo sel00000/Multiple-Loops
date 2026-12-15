@@ -11,25 +11,21 @@ import pytest
 
 from assembly import apriltag as tags
 from assembly import experience as xp
-from assembly.campaign_dual import catalog
 from assembly.control import Arm
 from assembly.episodes import digest
 from assembly.grounded import GroundedPolicy, text_fit
 from assembly.learning import human_segments
 from assembly.remote import UMI, Authority, Bridge, choose
-from assembly.scene import DT, TASKS, layout
+from assembly.scene import DT, ROOT, TASKS, layout
 from assembly.sensors import Projection
 from assembly.transfer_cases import CASES
 
 
-def test_catalogue_is_exact(tmp_path):
+def test_catalogue_is_exact():
     assert len(CASES) == 26 and sum(int(c.scored) for c in CASES.values()) == 24
-    for key in CASES:
-        (tmp_path / f"{key}_assembly.mp4").touch()
-    assert set(catalog(tmp_path)) == set(CASES)
-    (tmp_path / "08_duplicate.mp4").touch()
-    with pytest.raises(ValueError, match="mismatch"):
-        catalog(tmp_path)
+    archived = json.loads((ROOT / "results/campaign/video.json").read_bytes())
+    ids = [row["code"] for row in archived["trials"] if row["seed"] == 0]
+    assert sorted(ids) == sorted(CASES)
 
 
 def test_reuse_on_validation_only():

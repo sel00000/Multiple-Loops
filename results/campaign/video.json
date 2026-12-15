@@ -1,33 +1,5 @@
 {
   "mujoco": "4.1.0",
-  "clips": {
-    "01": "01_4cube_rearrangement_60fps.mp4",
-    "02": "02_4cube_stacking_60fps.mp4",
-    "03": "03_8cube_T4_rearrangement_60fps.mp4",
-    "04": "04_8cube_T5_stacking_60fps.mp4",
-    "06": "06_puzzle4x6_T5_24press_60fps.mp4",
-    "07": "07_zeroshot_10cube_60fps.mp4",
-    "08": "08_handpoke_recovery_8cube_60fps.mp4",
-    "12": "12_zeroshot_smiley_12cube_60fps.mp4",
-    "14": "14_zeroshot_12cube_60fps.mp4",
-    "15": "15_zeroshot_16cube_60fps.mp4",
-    "16": "16_zeroshot_8cube_twin_3towers_60fps.mp4",
-    "17": "17_zeroshot_8cube_staircase_3221_60fps.mp4",
-    "18": "18_8cube_T2_rearrangement_60fps.mp4",
-    "19": "19_8cube_T3_rearrangement_60fps.mp4",
-    "20": "20_16cube_full_scramble_T2_60fps.mp4",
-    "24": "24_honest_failure_16cube_T3_derangement_720p30.mp4",
-    "27": "27_zeroshot_8cube_brick_pyramid_60fps.mp4",
-    "32": "32_4cube_T1_60fps.mp4",
-    "33": "33_4cube_T2_60fps.mp4",
-    "34": "34_4cube_T3_60fps.mp4",
-    "35": "35_8cube_T1_60fps.mp4",
-    "36": "36_puzzle4x6_T1_60fps.mp4",
-    "37": "37_puzzle4x6_T2_60fps.mp4",
-    "38": "38_puzzle4x6_T3_60fps.mp4",
-    "41": "41_random_play_puzzle4x6_15s.mp4",
-    "W0": "W0_planning_trails.mp4"
-  },
   "motion_sha256": "d1608acce7c3b764b5474b53964ae728ff25c537b349c6de10cb33074fcd679d",
   "trials": [
     {

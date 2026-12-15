@@ -98,9 +98,6 @@ def main():
         ]
         package(a.output, "demo", paths)
     if a.group in ("data", "both"):
-        clips = sorted((BASE / "task").glob("*.mp4"))
-        if len(clips) != 26:
-            raise ValueError("the original 26 task files are required")
         package(
             a.output,
             "data",
@@ -111,7 +108,6 @@ def main():
                 FIT / "bc",
                 FIT / "demo_rgb.npz",
                 *(TABLE / "live/peg_in_hole-1797278428215536226").glob("episode_*"),
-                *clips,
             ],
         )
 

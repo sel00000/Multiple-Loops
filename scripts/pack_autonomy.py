@@ -3,7 +3,7 @@
 import argparse
 from pathlib import Path
 
-from scripts.pack_campaign import BASE, ROOT, package
+from scripts.pack_campaign import ROOT, package
 
 TESTS = (
     "adapt",
@@ -40,9 +40,6 @@ MODULES = (
 
 
 def build(out):
-    clips = sorted((BASE / "task").glob("*.mp4"))
-    if len(clips) != 26:
-        raise ValueError("incomplete video references")
     out.mkdir(exist_ok=True, parents=True)
     files = [
         ROOT / p
@@ -64,7 +61,7 @@ def build(out):
     ]
     files.extend(ROOT / "scripts" / name for name in MODULES)
     files.extend(ROOT / "tests" / f"test_{name}.py" for name in TESTS)
-    package(out, "autonomy", [*files, *clips])
+    package(out, "autonomy", files)
 
 
 if __name__ == "__main__":

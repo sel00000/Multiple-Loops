@@ -136,7 +136,7 @@ Three SPHEREx figures informed the layout of inputs, outputs, parallel paths and
 | L3 | Two LeRobot v3 training sets and `base.npz` | Training split and frame counts by episode |
 | L4 | Calibration trials, `unified.npz` and test records | Require improvement on validation, freeze weights and log separate tests and failures |
 
-MuJoCo generated the training demonstrations. We transcribed the `task/` reference clips into [task definitions](../../assembly/transfer_cases.py). The runtime uses known task names and goal relations. The clips did not train the motion policies.
+MuJoCo generated the training demonstrations. We transcribed the reference clips into [task definitions](../../assembly/transfer_cases.py). The runtime uses known task names and goal relations. The clips did not train the motion policies.
 
 ## Rebuilding the figures
 
