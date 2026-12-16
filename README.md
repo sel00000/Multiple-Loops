@@ -1,9 +1,15 @@
 <div align="center">
 
-<picture>
-  <source media="(max-width: 640px)" srcset="docs/banners/telepix-ko-mobile.webp">
-  <img src="docs/banners/telepix-ko.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship 과제 (로봇 Physical AI 엔지니어)">
-</picture>
+<p>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/banners/telepix-ko-mobile.webp">
+    <img src="docs/banners/telepix-ko.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship 과제 (로봇 Physical AI 엔지니어)">
+  </picture>
+</p>
+
+<p>
+  <a href="README.en.md"><img src="docs/badges/english.svg" width="248" alt="English README"></a>
+</p>
 
 <h1>Multiple Loops</h1>
 
@@ -46,8 +52,7 @@ TelePIX Co., Ltd.
   <a href="#evaluation">평가</a><br>
   <a href="#method">제어 방식</a> &middot;
   <a href="#results">결과</a> &middot;
-  <a href="#출처">출처</a> &middot;
-  <a href="README.en.md">English</a>
+  <a href="#출처">출처</a>
 </p>
 
 </div>

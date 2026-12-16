@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="48" viewBox="0 0 248 48" role="img" aria-label="English README">
+  <title>English README</title>
+  <rect width="248" height="48" rx="10" fill="#2059C9"/>
+  <path fill="#102940" d="M10 0H48V48H10Q0 48 0 38V10Q0 0 10 0"/>
+  <g fill="none" stroke="white" stroke-width="1.8">
+    <circle cx="24" cy="24" r="12"/>
+    <ellipse cx="24" cy="24" rx="5.2" ry="12"/>
+    <path d="M12 24H36"/>
+  </g>
+  <text x="134" y="30" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle">English README</text>
+  <path d="M215 24H231M224 17L231 24L224 31" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

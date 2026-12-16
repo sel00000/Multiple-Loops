@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 640px)" srcset="docs/banners/telepix-en-mobile.webp">
-  <img src="docs/banners/telepix-en.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship Project (Robotics &amp; Physical AI Engineer)">
+  <img src="docs/banners/telepix-en.webp" width="100%" alt="TelePIX Co., Ltd. · Fellowship Application (Robotics &amp; Physical AI Engineer)">
 </picture>
 
 <h1>Multiple Loops</h1>
