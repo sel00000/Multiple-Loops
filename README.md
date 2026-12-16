@@ -18,8 +18,7 @@
 <p>
   <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" width="130" alt="Hugging Face Model"></a>
   <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" width="143" alt="Hugging Face Dataset"></a>
-  <!-- YouTube 영상 주소를 아래 href의 #demo 자리에 넣으세요. -->
-  <a href="#demo"><img src="docs/badges/youtube.svg" width="84" alt="YouTube 시연 영상"></a>
+  <a href="https://youtu.be/l7eEOlSFSLA"><img src="docs/badges/youtube.svg" width="84" alt="YouTube 시연 영상"></a>
   <a href="Final%20Report.pdf"><img src="docs/badges/final-report.svg" width="123" alt="최종 보고서 PDF"></a>
   <a href="docs/tasks/ko.md"><img src="docs/badges/tasks.svg" width="72" alt="26개 과제"></a>
   <a href="results/autonomy/A0912-autonomy.pdf"><img src="docs/badges/report.svg" width="89" alt="결과 보고서 PDF"></a>
