@@ -18,6 +18,9 @@
 <p>
   <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" width="130" alt="Hugging Face Model"></a>
   <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" width="143" alt="Hugging Face Dataset"></a>
+  <!-- Replace #demo below with the YouTube video URL. -->
+  <a href="#demo"><img src="docs/badges/youtube.svg" width="84" alt="YouTube demo"></a>
+  <a href="Final%20Report.pdf"><img src="docs/badges/final-report.svg" width="123" alt="Final Report PDF"></a>
   <a href="docs/tasks/en.md"><img src="docs/badges/tasks.svg" width="72" alt="26 task replays"></a>
   <a href="results/autonomy/A0912-autonomy.pdf"><img src="docs/badges/report.svg" width="89" alt="Results PDF"></a>
 </p>
