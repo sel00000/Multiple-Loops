@@ -13,6 +13,15 @@
 <p>
   <a href="https://github.com/sel00000">Kyung-Bo Kim</a>
   &middot; TelePIX Fellowship 지원
+  
+2027 TelePIX Winter Fellowship
+
+Track 2 | Physical AI
+Can robots learn to assemble precision components by observing humans at work?
+Participants use imitation learning and simulation to develop robotic assembly and inspection techniques and validate them in real-world environments.
+
+TelePIX Co., Ltd. 
+  
 </p>
 
 <p>
