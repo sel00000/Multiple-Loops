@@ -15,6 +15,16 @@
   &middot; TelePIX Fellowship application
 </p>
 
+
+2027 TelePIX Winter Fellowship
+
+Track 2 | Physical AI
+Can robots learn to assemble precision components by observing humans at work?
+Participants use imitation learning and simulation to develop robotic assembly and inspection techniques and validate them in real-world environments.
+
+TelePIX Co., Ltd. 
+
+
 <p>
   <a href="https://huggingface.co/sel0000/Multiple-Loops"><img src="docs/badges/model.svg" width="130" alt="Hugging Face Model"></a>
   <a href="https://huggingface.co/datasets/sel0000/Multiple-Loops"><img src="docs/badges/data.svg" width="143" alt="Hugging Face Dataset"></a>
