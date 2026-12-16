@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://github.com/sel00000">Kyung-Bo Kim</a>
-  &middot; TelePIX Fellowship
+  &middot; TelePIX Fellowship 지원
 </p>
 
 <p>
